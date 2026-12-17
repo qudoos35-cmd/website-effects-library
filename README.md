@@ -11,7 +11,7 @@
 [![Creators](https://img.shields.io/badge/source_creators-3-2ee6c8?style=for-the-badge)](#credits)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 
-[▶ Live demo](index.html) · [📋 All 218 prompts](PROMPTS.md) · [📊 CSV version](prompts.csv) · [⭐ Credits](#credits)
+[▶ Live demo](https://qudoos35-cmd.github.io/website-effects-library/) · [📋 All 218 prompts](PROMPTS.md) · [📊 CSV version](prompts.csv) · [⭐ Credits](#credits)
 
 </div>
 
@@ -30,7 +30,7 @@ This library turns those techniques into two things you can actually use:
 
 <img src="assets/how-it-works.svg" alt="Try it live, copy the prompt, paste and build" width="100%"/>
 
-1. Open [`index.html`](index.html) and play with the effects.
+1. Open the [live demo](https://qudoos35-cmd.github.io/website-effects-library/) (or `index.html`) and play with the effects.
 2. Hit **Copy prompt** on the one you like.
 3. Paste it into your AI builder, replace any `[BRACKETS]`, and ship.
 
