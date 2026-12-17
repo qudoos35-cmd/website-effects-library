@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
+<rect width="1280" height="300" rx="24" fill="#0a2239"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<g><circle cx="170" cy="105" r="46" fill="#0e9f8a"/><text x="170" y="122" font-size="44" font-weight="800" fill="#fff" text-anchor="middle">1</text>
+<text x="170" y="205" font-size="30" font-weight="700" fill="#fff" text-anchor="middle">Try it live</text>
+<text x="170" y="245" font-size="22" fill="#a9c8d8" text-anchor="middle">48 effects in index.html</text></g>
+<path d="M270 105 H420" stroke="#2ee6c8" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 16"/>
+<g><circle cx="540" cy="105" r="46" fill="#0e9f8a"/><text x="540" y="122" font-size="44" font-weight="800" fill="#fff" text-anchor="middle">2</text>
+<text x="540" y="205" font-size="30" font-weight="700" fill="#fff" text-anchor="middle">Copy the prompt</text>
+<text x="540" y="245" font-size="22" fill="#a9c8d8" text-anchor="middle">One click per effect</text></g>
+<path d="M640 105 H790" stroke="#2ee6c8" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 16"/>
+<g><circle cx="910" cy="105" r="46" fill="#0e9f8a"/><text x="910" y="122" font-size="44" font-weight="800" fill="#fff" text-anchor="middle">3</text>
+<text x="910" y="205" font-size="30" font-weight="700" fill="#fff" text-anchor="middle">Paste &amp; build</text>
+<text x="910" y="245" font-size="22" fill="#a9c8d8" text-anchor="middle">Claude · Cursor · v0</text></g>
+</g>
+</svg>
