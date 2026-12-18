@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Website Effects Library — 48 live effects, 218 copy-paste AI prompts" width="100%"/>
+<img src="assets/banner.svg" alt="Website Effects Library — 58 live effects, 296 copy-paste AI prompts" width="100%"/>
 
 # Website Effects Library
 
-**Try 48 premium website effects live in your browser — then copy the exact prompt to build each one with an AI builder.**
+**Try 58 premium website effects live in your browser — then copy the exact prompt to build each one with an AI builder.**
 
-[![Effects](https://img.shields.io/badge/live_effects-48-0e9f8a?style=for-the-badge)](index.html)
-[![Prompts](https://img.shields.io/badge/copy--paste_prompts-218-0a2a44?style=for-the-badge)](PROMPTS.md)
+[![Effects](https://img.shields.io/badge/live_effects-58-0e9f8a?style=for-the-badge)](index.html)
+[![Prompts](https://img.shields.io/badge/copy--paste_prompts-296-0a2a44?style=for-the-badge)](PROMPTS.md)
 [![Creators](https://img.shields.io/badge/source_creators-3-2ee6c8?style=for-the-badge)](#credits)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 
-[▶ Live demo](https://qudoos35-cmd.github.io/website-effects-library/) · [📋 All 218 prompts](PROMPTS.md) · [📊 CSV version](prompts.csv) · [⭐ Credits](#credits)
+[▶ Live demo](https://qudoos35-cmd.github.io/website-effects-library/) · [📋 All 296 prompts](PROMPTS.md) · [📊 CSV version](prompts.csv) · [⭐ Credits](#credits)
 
 </div>
 
@@ -38,21 +38,26 @@ This library turns those techniques into two things you can actually use:
 
 | File | Contents |
 | --- | --- |
-| [`index.html`](index.html) | Interactive demo — 48 live effects, each with explanation + Copy prompt button |
-| [`PROMPTS.md`](PROMPTS.md) | All 218 techniques: what it does, best used on, detailed prompt, pitfalls, source |
+| [`index.html`](index.html) | Interactive demo — 58 live effects, each with explanation + Copy prompt button |
+| [`PROMPTS.md`](PROMPTS.md) | All 296 techniques: what it does, best used on, detailed prompt, pitfalls, source |
 | [`prompts.csv`](prompts.csv) | The same library as CSV for spreadsheets and filtering |
 | [`assets/`](assets/) | Banner and diagram artwork (SVG) |
 
-## The 218 prompts, by category
+## The 296 prompts, by category
 
 | Category | Count | Category | Count |
 | --- | ---: | --- | ---: |
 | UX/UI tips | 34 | Motion principles | 16 |
 | Transitions | 40 | Website effects | 30 |
 | Design polish & details | 27 | E-commerce / collection pages | 10 |
-| Landing-page unslop | 10 | Buttons | 11 |
-| Components | 12 | Glass menus | 3 |
-| Animation principles | 20 | Motion (app) | 5 |
+| Landing-page unslop | 10 | Buttons | 14 |
+| Components | 13 | Glass menus | 3 |
+| Animation principles | 20 | Motion (app) | 7 |
+| Launch checklist | 10 | Dark mode | 7 |
+| Typography | 11 | Footer design | 15 |
+| Unslop (AI-look fixes) | 10 | App UI decisions | 10 |
+| Visual design & layout | 4 | Home-screen fixes | 10 |
+| Homepage selling elements | 4 | | |
 
 ## Starter recipes
 
@@ -70,9 +75,9 @@ Techniques were researched from Instagram Reels by three creators who share thei
 
 | Creator | Prompts | Focus |
 | --- | --- | --- |
-| [@theecommguy](https://www.instagram.com/theecommguy/) — David Feldman | #1–100 | Transitions, website effects, UX/UI & e-commerce design |
-| [@charles.unemployed](https://www.instagram.com/charles.unemployed/) — Charles Liu | #101–177 | Design polish, high-craft transitions, animation principles |
-| [@arshan.adili](https://www.instagram.com/arshan.adili/) | #178–218 | Glass menus, app motion, components & buttons |
+| [@theecommguy](https://www.instagram.com/theecommguy/) — David Feldman | #1–100, #219–246 | Transitions, website effects, UX/UI & e-commerce design |
+| [@charles.unemployed](https://www.instagram.com/charles.unemployed/) — Charles Liu | #101–177, #247–269 | Design polish, high-craft transitions, animation principles |
+| [@arshan.adili](https://www.instagram.com/arshan.adili/) | #178–218, #270–296 | Glass menus, app motion, components & buttons |
 
 ## Contributing
 

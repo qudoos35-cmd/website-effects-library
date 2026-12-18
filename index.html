@@ -787,6 +787,148 @@ footer a{font-weight:600}
 .tip-wrap:hover .tip-box,.tip-wrap:focus-within .tip-box,.tip-wrap.show .tip-box{opacity:1;transform:translate(-50%,0)}
 @media (max-width:520px){.tip-box{transform:translate(-72%,6px)}.tip-wrap:hover .tip-box,.tip-wrap:focus-within .tip-box,.tip-wrap.show .tip-box{transform:translate(-72%,0)}.picker-grid{grid-template-columns:128px 1fr;gap:14px}.gooey-wrap.open .ga-1{transform:translate(calc(-50% - 92px),-96px) scale(1)}.gooey-wrap.open .ga-3{transform:translate(calc(-50% + 92px),-96px) scale(1)}}
 
+
+/* ---------- Batch 4 (49-58) ---------- */
+.b4-tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);border:1px solid rgba(251,191,36,.45);border-radius:999px;padding:5px 11px;margin-bottom:10px}
+/* 49 elevation */
+.elev{width:min(400px,100%);background:#040b16;border:1px solid var(--line2);border-radius:18px;padding:18px;position:relative;min-height:300px;color:#eaf6f5}
+.elev .layer-tag{font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;opacity:.75}
+.elev-card{background:#10263f;border:1px solid rgba(157,184,196,.25);border-radius:16px;padding:16px;margin-top:12px;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.elev-card h4{margin:6px 0 4px;font-size:18px}.elev-card p{margin:0;color:#9db8c4;font-size:14px}
+.elev-pop{position:absolute;left:18px;right:18px;bottom:18px;background:#1d3d5f;border:1px solid rgba(45,212,191,.5);border-radius:16px;padding:16px;box-shadow:0 24px 48px rgba(0,0,0,.55);opacity:0;transform:translateY(14px) scale(.97);pointer-events:none;transition:opacity .3s ease,transform .34s cubic-bezier(.22,1,.36,1)}
+.elev.open .elev-pop{opacity:1;transform:none;pointer-events:auto}
+.elev-pop b{display:block;font-size:16px;margin:4px 0 2px}.elev-pop p{margin:0;color:#c7dde6;font-size:13.5px}
+.elev-legend{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.elev-legend span{font-size:11.5px;font-weight:700;border:1px solid var(--line2);border-radius:999px;padding:4px 10px;color:var(--muted)}
+/* 50 type scale */
+.type-wrap{width:min(420px,100%)}
+.type-ctrl{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.type-ctrl label{font-weight:750;font-size:14px;white-space:nowrap}
+.type-ctrl input[type=range]{flex:1;min-width:0;accent-color:var(--teal);height:36px}
+.type-ctrl output{font-family:ui-monospace,Menlo,monospace;font-weight:800;color:var(--teal);min-width:52px;text-align:right;font-variant-numeric:tabular-nums}
+.type-sample{background:var(--panel2);border:1px solid var(--line2);border-radius:16px;padding:18px}
+.type-sample .ts-cap{color:var(--faint);text-transform:uppercase;letter-spacing:.14em;font-weight:800}
+.type-sample h4{margin:.25em 0 .3em;letter-spacing:-.02em}
+.type-sample p{margin:0;color:var(--muted)}
+.type-sample .ts-meta{margin-top:12px;color:var(--teal);font-weight:700}
+.type-read{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;color:var(--faint);text-align:center;margin:12px 0 0;overflow-wrap:anywhere}
+/* 51 wordmark footer */
+.wordmark{width:100%;background:#04121f;border:1px solid var(--line);border-radius:18px;padding:22px clamp(16px,4vw,34px) 14px;color:#eaf6f5;overflow:hidden}
+.wm-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:18px}
+.wm-cols h5{margin:0 0 8px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#2dd4bf}
+.wm-cols a{display:block;color:#c7dde6;text-decoration:none;font-size:14px;padding:3px 0}
+.wm-cols a:hover{color:#fff;text-decoration:underline}
+.wm-time{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;border-top:1px dashed rgba(157,184,196,.3);padding-top:13px;font-size:14px;color:#9db8c4}
+.wm-time b{color:#fff;font-variant-numeric:tabular-nums;font-family:ui-monospace,Menlo,monospace}
+.wm-big{font-weight:900;letter-spacing:-.035em;line-height:.95;white-space:nowrap;text-align:center;font-size:clamp(38px,10.5vw,96px);color:#eaf6f5;margin-top:14px}
+.wm-big span{color:#2dd4bf}
+/* 52 curtain */
+.curtain{position:relative;width:min(430px,100%);height:340px;border-radius:18px;overflow:hidden;border:1px solid var(--line2);background:#042f2e}
+.curtain-foot{position:absolute;left:0;right:0;bottom:0;height:190px;z-index:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:20px;color:#ecfdf9;background:linear-gradient(140deg,#042f2e,#0d9488)}
+.curtain-foot b{font-size:24px;letter-spacing:-.01em}.curtain-foot p{margin:0;color:#ccfbf1;font-size:14px}
+.curtain-scroll{position:absolute;inset:0;z-index:1;overflow-y:auto;scrollbar-width:thin}
+.curtain-main{background:var(--panel2);min-height:342px;padding:24px;box-shadow:0 18px 36px rgba(0,0,0,.35)}
+.curtain-main h4{margin:0 0 8px;font-size:24px;letter-spacing:-.02em}.curtain-main p{color:var(--muted);margin:0 0 12px;font-size:14.5px}
+.curtain-spacer{height:190px}
+.curtain-hint{display:inline-block;font-size:12.5px;font-weight:800;color:var(--teal);border:1px solid var(--line);border-radius:999px;padding:5px 11px}
+/* 53 live search */
+.lsearch{width:min(400px,100%)}
+.lsearch label{font-weight:750;font-size:14.5px;display:block;margin-bottom:7px}
+.lsearch input{width:100%;font:inherit;font-size:16px;padding:13px 15px;border-radius:999px;min-height:52px;border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink)}
+.lsearch input:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(45,212,191,.22)}
+.ls-count{color:var(--faint);font-size:13px;font-weight:650;margin:10px 2px 0}
+.ls-list{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px;min-height:150px;align-content:start}
+.ls-list li{display:flex;justify-content:space-between;gap:12px;background:var(--panel2);border:1px solid var(--line2);border-radius:12px;padding:11px 14px;font-weight:650;font-size:14.5px}
+.ls-list li span{color:var(--teal);font-weight:800;white-space:nowrap}
+.ls-empty{text-align:center;color:var(--muted);padding:20px 12px;border:1px dashed var(--line);border-radius:12px;font-size:14px}
+/* 54 step + price CTA */
+.flow{width:min(390px,100%);background:var(--panel2);border:1px solid var(--line2);border-radius:18px;overflow:hidden}
+.flow-body{padding:18px 18px 14px;min-height:196px}
+.flow-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.flow-head b{font-size:16px}.flow-head span{color:var(--faint);font-size:13px;font-weight:700;white-space:nowrap}
+.flow-bar{height:7px;border-radius:999px;background:rgba(157,184,196,.24);overflow:hidden;margin:10px 0 16px}
+.flow-bar i{display:block;height:100%;width:33.33%;background:var(--teal);border-radius:999px;transition:width .45s cubic-bezier(.22,1,.36,1)}
+.flow-q{font-weight:800;font-size:18px;margin:0 0 12px}
+.flow-opts{display:grid;gap:9px}
+.flow-opt{display:flex;justify-content:space-between;gap:12px;align-items:center;width:100%;appearance:none;cursor:pointer;font:inherit;font-weight:700;font-size:14.5px;text-align:left;color:var(--ink);background:var(--panel);border:1.5px solid var(--line2);border-radius:13px;padding:13px 15px;min-height:52px}
+.flow-opt span{color:var(--teal);font-weight:850;white-space:nowrap}
+.flow-opt[aria-checked="true"]{border-color:var(--teal);box-shadow:0 0 0 3px rgba(45,212,191,.18)}
+.flow-bar-cta{position:sticky;bottom:0;display:flex;align-items:center;gap:12px;background:var(--panel);border-top:1px solid var(--line);padding:12px 14px calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.flow-price{font-weight:900;font-size:17px;line-height:1.15;font-variant-numeric:tabular-nums}
+.flow-price small{display:block;color:var(--muted);font-weight:550;font-size:11.5px}
+.flow-bar-cta .btn{flex:1;justify-content:center;min-width:0}
+/* 55 focal point */
+.focal{width:min(430px,100%)}
+.focal-head{font-weight:900;letter-spacing:-.03em;line-height:.98;margin:0 0 16px;font-size:clamp(30px,7vw,44px)}
+.focal-head span{color:var(--teal)}
+.focal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.focal-item{background:var(--panel2);border:1px solid var(--line2);border-radius:14px;padding:14px 12px;color:var(--muted);font-size:13.5px;font-weight:650;min-height:96px;transition:background .3s,color .3s,transform .3s}
+.focal-item b{display:block;color:var(--ink);font-size:15px;margin-bottom:3px}
+.focal-item.hot{background:var(--amber);border-color:var(--amber);color:#4a3203;transform:scale(1.045)}
+.focal-item.hot b{color:#2b1d02}
+/* 56 unslop */
+.unslop{width:min(400px,100%)}
+.unslop-card{position:relative;border-radius:18px;padding:24px;overflow:hidden;transition:background .45s ease,color .45s ease,border-color .45s ease;border:1px solid transparent}
+.unslop-card .u-pill{display:inline-block;font-size:11.5px;font-weight:850;letter-spacing:.14em;text-transform:uppercase;border-radius:999px;padding:5px 11px;margin-bottom:12px;transition:all .4s}
+.unslop-card h4{margin:0 0 7px;font-size:24px;letter-spacing:-.02em;line-height:1.15}
+.unslop-card p{margin:0;font-size:14.5px}
+.unslop-card .u-btn{display:inline-block;margin-top:16px;font-weight:800;font-size:14px;border-radius:999px;padding:11px 20px;transition:all .4s}
+.unslop-card .u-blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.75;transition:opacity .4s,transform .45s}
+.unslop.ai .unslop-card{background:linear-gradient(125deg,#7c3aed,#2563eb 55%,#db2777);color:#fff;box-shadow:0 0 34px rgba(124,58,237,.65)}
+.unslop.ai .u-pill{background:rgba(255,255,255,.22);color:#fff}
+.unslop.ai .u-btn{background:#fff;color:#6d28d9;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.unslop.ai .u-blob{width:90px;height:90px;right:-24px;top:-30px;background:rgba(255,255,255,.4)}
+.unslop.clean .unslop-card{background:var(--panel2);color:var(--ink);border-color:var(--line);box-shadow:none}
+.unslop.clean .u-pill{background:rgba(45,212,191,.13);color:var(--teal)}
+.unslop.clean .u-btn{background:var(--teal);color:var(--teal-ink)}
+.unslop.clean .u-blob{opacity:0;transform:scale(.4)}
+.unslop-list{margin:14px 0 0;padding-left:18px;color:var(--muted);font-size:13.5px;display:grid;gap:4px;min-height:66px}
+/* 57 footer gallery */
+.footgal{width:100%}
+.footgal-switch{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.fg-btn{appearance:none;cursor:pointer;font:inherit;font-size:13px;font-weight:750;border-radius:999px;padding:9px 14px;min-height:42px;border:1px solid var(--line2);background:transparent;color:var(--muted)}
+.fg-btn[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:var(--teal-ink)}
+.fg-stage{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line2);padding:26px clamp(18px,4vw,36px);min-height:210px;transition:background .45s ease,color .45s ease}
+.fg-stage h4{margin:0 0 6px;font-size:clamp(24px,5vw,36px);letter-spacing:-.02em;position:relative;z-index:2}
+.fg-stage p{margin:0 0 16px;font-size:14.5px;max-width:32em;position:relative;z-index:2}
+.fg-links{display:flex;flex-wrap:wrap;gap:8px 20px;position:relative;z-index:2}
+.fg-links a{font-weight:750;font-size:14.5px}
+.fg-stage[data-mood="sea"]{background:linear-gradient(180deg,#07332f,#0e7490 70%,#155e75);color:#ecfdf9}
+.fg-stage[data-mood="sea"] a{color:#99f6e4}.fg-stage[data-mood="sea"] p{color:#ccfbf1}
+.fg-stage[data-mood="glow"]{background:radial-gradient(420px 200px at 50% 115%,rgba(45,212,191,.55),transparent 65%),#040b16;color:#eaf6f5}
+.fg-stage[data-mood="glow"] a{color:#2dd4bf}.fg-stage[data-mood="glow"] p{color:#9db8c4}
+.fg-stage[data-mood="ink"]{background:#f4f1e8;color:#17222b;text-align:center}
+.fg-stage[data-mood="ink"] .fg-links{justify-content:center}.fg-stage[data-mood="ink"] p{margin-inline:auto;color:#47636f}
+.fg-stage[data-mood="ink"] a{color:#0f766e}
+.fg-stage[data-mood="ink"]::before{content:"✦ ✦ ✦";display:block;letter-spacing:1.2em;color:#0f766e;margin-bottom:12px}
+.fg-stage[data-mood="grain"]{background:linear-gradient(140deg,#111827,#1f2937);color:#f9fafb}
+.fg-stage[data-mood="grain"] a{color:#fbbf24}.fg-stage[data-mood="grain"] p{color:#d1d5db}
+.fg-stage[data-mood="grain"]::after{content:"";position:absolute;inset:0;opacity:.45;mix-blend-mode:overlay;pointer-events:none;background-image:radial-gradient(rgba(255,255,255,.8) .6px,transparent .8px),radial-gradient(rgba(0,0,0,.8) .6px,transparent .8px);background-size:4px 4px,5px 5px;background-position:0 0,2px 3px}
+/* 58 backdrop picker */
+.backdrop-flex{display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:center;width:100%}
+.bd-phone{position:relative;width:min(250px,78vw);aspect-ratio:9/17;border-radius:34px;overflow:hidden;border:3px solid var(--line);box-shadow:var(--shadow);flex:none}
+.bd-layer{position:absolute;inset:0;opacity:0;transition:opacity .55s ease}
+.bd-layer.on{opacity:1}
+.bd-ui{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:space-between;padding:24px 18px;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.45)}
+.bd-ui .bd-time{font-size:34px;font-weight:850;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.bd-ui .bd-date{font-size:13.5px;font-weight:650;opacity:.92}
+.bd-ui .bd-name{font-weight:800;font-size:15px}
+.bd-ui .bd-sub{font-size:12.5px;opacity:.9}
+.bd-pick{display:grid;gap:12px;min-width:min(260px,100%)}
+.bd-thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.bd-thumb{appearance:none;cursor:pointer;border:3px solid transparent;border-radius:14px;height:74px;padding:0;position:relative;overflow:hidden}
+.bd-thumb[aria-checked="true"]{border-color:var(--teal);box-shadow:0 0 0 3px rgba(45,212,191,.25)}
+.bd-thumb span{position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.55);color:#fff;font-size:11px;font-weight:800;padding:3px 2px}
+.bd-status{color:var(--muted);font-size:14px;margin:0}
+@media (max-width:520px){.wm-cols{grid-template-columns:repeat(2,minmax(0,1fr))}.focal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){
+  .curtain{height:auto;overflow:visible}
+  .curtain-scroll{position:static;overflow:visible}
+  .curtain-main{min-height:0}
+  .curtain-spacer{display:none}
+  .curtain-foot{position:static;height:auto;min-height:150px}
+}
+
 /* ---------- responsive ---------- */
 @media (max-width:860px){
   .hero{grid-template-columns:1fr}
@@ -810,9 +952,9 @@ footer a{font-weight:600}
 
   <header class="hero">
     <div class="hero-main">
-      <span class="kicker"><span class="dot"></span> Live playground · 48 demos · Batch 3 added</span>
+      <span class="kicker"><span class="dot"></span> Live playground · 58 demos · Batch 4 added · 296 prompts from 30 Reels</span>
       <h1>Feel the effect.<br>Then <span class="hl">steal the prompt.</span></h1>
-      <p class="lede">The best website effects and UX tricks, running live on this page — not screenshots. Try each one with your finger or cursor, and when one fits a client site, copy its ready-made prompt straight into your AI builder.</p>
+      <p class="lede">58 live effects distilled from 296 prompts across 30 Reels by @theecommguy, @charles.unemployed and @arshan.adili — running live on this page, not screenshots. Try each one with your finger or cursor, and when one fits a client site, copy its ready-made prompt straight into your AI builder.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#transitions">Start trying ↓</a>
         <button class="btn btn-ghost" id="headerTheme" type="button" aria-label="Toggle light and dark theme">☀️&nbsp; Switch theme</button>
@@ -836,6 +978,7 @@ footer a{font-weight:600}
     <a href="#batch2">Batch 2 · 14</a>
     <a href="#batch3-charles">Batch 3 · Charles · 10</a>
     <a href="#batch3-arshan">Batch 3 · Arshan · 6</a>
+    <a href="#batch4">Batch 4 · New · 10</a>
   </nav>
 
   <!-- ================= TRANSITIONS ================= -->
@@ -1735,6 +1878,222 @@ footer a{font-weight:600}
     </div>
   </section>
 
+  <!-- ================= BATCH 4 ================= -->
+  <section id="batch4">
+    <div class="sec-head">
+      <h2>Batch 4 — 10 more Reels</h2>
+      <p>Effects 49–58, from the newest research round: rows 219–296 of the prompt sheet (296 prompts, 30 Reels total).</p>
+    </div>
+    <div class="grid">
+
+      <article class="card">
+        <div class="card-top"><span class="num">49</span><h3>Dark-mode elevation layers</h3>
+          <button class="copy-btn" type="button" data-copy="elevation">Copy prompt</button></div>
+        <span class="b4-tag" style="margin-top:10px">@charles.unemployed · Batch 4</span>
+        <p class="desc">In dark mode, “higher” means lighter — not just more shadow. The page is darkest, the card sits lighter on it, and the pop-up is lightest of all, so your eye reads the stacking instantly.</p>
+        <div class="stage"><div class="elev" id="elevDemo">
+          <span class="layer-tag">Layer 1 · Page · darkest</span>
+          <div class="elev-card"><span class="layer-tag">Layer 2 · Card</span>
+            <h4>Milltide dashboard</h4><p>This card is one step lighter than the page behind it.</p>
+            <button class="btn btn-primary btn-small" id="elevOpen" type="button" aria-expanded="false" style="margin-top:14px">Open pop-up</button>
+          </div>
+          <div class="elev-pop" id="elevPop" role="dialog" aria-label="Example pop-up">
+            <span class="layer-tag">Layer 3 · Pop-up · lightest</span>
+            <b>Closest to you, so lightest.</b><p>Same hue family, three clear steps. No heavy shadows needed.</p>
+            <button class="btn btn-ghost btn-small" id="elevClose" type="button" style="margin-top:12px">Close</button>
+          </div>
+        </div></div>
+        <div class="elev-legend" aria-hidden="true"><span>1 Page #040B16</span><span>2 Card #10263F</span><span>3 Pop-up #1D3D5F</span></div>
+        <div class="controls"><span class="try"><b>Try:</b> open the pop-up and compare the three shades</span></div>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="num">50</span><h3>Type scale that computes itself</h3>
+          <button class="copy-btn" type="button" data-copy="typescale">Copy prompt</button></div>
+        <span class="b4-tag" style="margin-top:10px">@charles.unemployed · Batch 4</span>
+        <p class="desc">Pick one base size and the whole scale follows: multiply by 1.5 going up, divide by 1.2 going down. At a 16px base you get the classic 11 / 13 / 16 / 24 / 36. Line-height tightens as type grows: 110% headlines, 130% subheads, 160% body.</p>
+        <div class="stage" style="align-items:start"><div class="type-wrap">
+          <div class="type-ctrl"><label for="typeBase">Base size</label>
+            <input type="range" id="typeBase" min="14" max="18" step="1" value="16">
+            <output id="typeBaseOut" for="typeBase">16px</output></div>
+          <div class="type-sample" id="typeSample">
+            <div class="ts-cap" id="tsCap">Milltide · Digital services</div>
+            <h4 id="tsHead">Design that gets you hired</h4>
+            <p id="tsBody">Logos, social media and ATS CVs for UAE businesses — clear prices, agreed upfront, delivered fast.</p>
+            <div class="ts-meta" id="tsMeta">From AED 99 · WhatsApp to start</div>
+          </div>
+          <p class="type-read" id="typeRead" aria-live="polite"></p>
+        </div></div>
+        <div class="controls"><span class="try"><b>Try:</b> slide the base from 14 to 18</span></div>
+      </article>
+
+      <article class="card wide">
+        <div class="card-top"><span class="num">51</span><h3>Oversized wordmark footer + live time</h3>
+          <button class="copy-btn" type="button" data-copy="wordmark">Copy prompt</button></div>
+        <span class="b4-tag" style="margin-top:10px">@arshan.adili · Batch 4</span>
+        <p class="desc">End the page like a signature: useful link columns up top, your city with a live clock, then the brand name stretched huge across the full width. Confident, memorable, zero stock photos.</p>
+        <div class="stage" style="padding:16px"><div class="wordmark">
+          <div class="wm-cols">
+            <div><h5>Services</h5><a href="#batch4">Social media</a><a href="#batch4">Logo &amp; design</a><a href="#batch4">Wedding cards</a></div>
+            <div><h5>Studio</h5><a href="#batch4">ATS CVs</a><a href="#batch4">Typing</a><a href="#batch4">Pricing</a></div>
+            <div><h5>Contact</h5><a href="#batch4">WhatsApp</a><a href="#batch4">Instagram</a><a href="#batch4">milltide.com</a></div>
+          </div>
+          <div class="wm-time"><span>Dubai, UAE</span><span>Local time <b id="dubaiClock">--:--:--</b></span><span>© Milltide</span></div>
+          <div class="wm-big" aria-hidden="true">MILL<span>TIDE</span></div>
+        </div></div>
+        <div class="controls"><span class="try"><b>Try:</b> watch the Dubai clock tick (Asia/Dubai, tabular digits)</span></div>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="num">52</span><h3>Footer reveal curtain</h3>
+          <button class="copy-btn" type="button" data-copy="curtain">Copy prompt</button></div>
+        <span class="b4-tag" style="margin-top:10px">@arshan.adili · Batch 4</span>
+        <p class="desc">The footer hides behind the page like a stage curtain. As you reach the end and keep scrolling, the content lifts away and reveals it underneath — a small “wow” at the exact moment people decide to contact you.</p>
+        <div class="stage"><div class="curtain">
+          <div class="curtain-foot"><b>Milltide</b><p>Ready when you are — WhatsApp to start.</p><span class="curtain-hint">Footer revealed ✓</span></div>
+          <div class="curtain-scroll" id="curtainScroll" tabindex="0" aria-label="Scrollable mini page — scroll to reveal the footer">
+            <div class="curtain-main"><span class="curtain-hint">Mini page · scroll inside ↓</span>
+              <h4 style="margin-top:14px">Your page content</h4>
+              <p>Everything above the footer lives on this layer. It looks completely normal — until you scroll past the end.</p>
+              <p>Keep scrolling inside this little page. The content lifts like a curtain and the footer is waiting behind it, already in place.</p>
+              <p>No fade, no slide-in trick: the footer never moves. Only the content does.</p>
+            </div>
+            <div class="curtain-spacer" aria-hidden="true"></div>
+          </div>
+        </div></div>
+        <div class="controls"><span class="try"><b>Try:</b> scroll inside the mini page to the end</span>
+          <button class="btn btn-ghost btn-small" id="curtainReset" type="button">Reset scroll</button></div>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="num">53</span><h3>Live search results</h3>
+          <button class="copy-btn" type="button" data-copy="livesearch">Copy prompt</button></div>
+        <span class="b4-tag" style="margin-top:10px">@arshan.adili · Batch 4</span>
+        <p class="desc">Results update as you type — no Search button, no page reload. A live count tells you how many matches remain, and a friendly empty state helps when nothing matches.</p>
+        <div class="stage" style="align-items:start"><div class="lsearch">
+          <label for="lsInput">Search Milltide services</label>
+          <input id="lsInput" type="search" placeholder="Try “cv”, “logo”, “wedding”…" autocomplete="off">
+          <p class="ls-count" id="lsCount" aria-live="polite"></p>
+          <ul class="ls-list" id="lsList"></ul>
+        </div></div>
+        <div class="controls"><span class="try"><b>Try:</b> type “cv”, then gibberish for the empty state</span></div>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="num">54</span><h3>Step indicator + bottom price CTA</h3>
+          <button class="copy-btn" type="button" data-copy="stepcta">Copy prompt</button></div>
+        <span class="b4-tag" style="margin-top:10px">@arshan.adili · Batch 4</span>
+        <p class="desc">A booking flow that always answers two questions: “Where am I?” (Step 2 of 3, progress bar) and “What will it cost?” (price + button pinned to the bottom, updating with every choice).</p>
+        <div class="stage" style="align-items:start"><div class="flow">
+          <div class="flow-body">
+            <div class="flow-head"><b id="flowTitle">Choose a service</b><span id="flowStep">Step 1 of 3</span></div>
+            <div class="flow-bar" role="progressbar" aria-label="Booking progress" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1" id="flowBarWrap"><i id="flowBar"></i></div>
+            <p class="flow-q" id="flowQ">What do you need?</p>
+            <div class="flow-opts" id="flowOpts" role="radiogroup" aria-label="Options"></div>
+          </div>
+          <div class="flow-bar-cta">
+            <div class="flow-price"><span id="flowPrice">AED 99</span><small id="flowPriceNote">total, agreed upfront</small></div>
+            <button class="btn btn-primary" id="flowNext" type="button">Continue</button>
+          </div>
+        </div></div>
+        <div class="controls"><span class="try"><b>Try:</b> pick options and watch the bottom price change</span>
+          <button class="btn btn-ghost btn-small" id="flowBack" type="button">Back</button></div>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="num">55</span><h3>One contrasting focal point</h3>
+          <button class="copy-btn" type="button" data-copy="focal">Copy prompt</button></div>
+        <span class="b4-tag" style="margin-top:10px">@theecommguy · Batch 4</span>
+        <p class="desc">When everything shouts, nothing is heard. Keep the grid quiet and give exactly one item the loud colour and bigger scale — the eye lands there first, every time. Move the spotlight and feel your attention follow.</p>
+        <div class="stage" style="align-items:start"><div class="focal">
+          <p class="focal-head">One thing<br><span>shouts.</span></p>
+          <div class="focal-grid" id="focalGrid">
+            <div class="focal-item"><b>Logo design</b>From AED 299</div>
+            <div class="focal-item"><b>Social media</b>From AED 999/mo</div>
+            <div class="focal-item"><b>Wedding cards</b>From AED 99</div>
+            <div class="focal-item"><b>ATS CV</b>From AED 99</div>
+            <div class="focal-item"><b>Typing</b>From AED 25/page</div>
+            <div class="focal-item"><b>LinkedIn</b>Add AED 79</div>
+          </div>
+          <p class="ls-count" id="focalStatus" aria-live="polite"></p>
+        </div></div>
+        <div class="controls"><span class="try"><b>Try:</b> move the spotlight around the grid</span>
+          <button class="btn btn-ghost btn-small" id="focalMove" type="button">Move focal point</button></div>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="num">56</span><h3>Unslop toggle: AI-look vs clean</h3>
+          <button class="copy-btn" type="button" data-copy="unslop">Copy prompt</button></div>
+        <span class="b4-tag" style="margin-top:10px">@theecommguy · Batch 4</span>
+        <p class="desc">The classic AI-generated look — purple-blue gradient, glowing pill, floating blobs — versus the same card in a clean brand style. Flip it and read exactly what changed. Same words, completely different trust level.</p>
+        <div class="stage" style="align-items:start"><div class="unslop ai" id="unslopDemo">
+          <div class="unslop-card"><span class="u-blob" aria-hidden="true"></span>
+            <span class="u-pill" id="unslopPill">✨ AI-powered solutions</span>
+            <h4>Milltide digital services</h4>
+            <p>Social media, design, wedding cards and ATS CVs for UAE businesses.</p>
+            <span class="u-btn">Get started →</span>
+          </div>
+          <ul class="unslop-list" id="unslopList" aria-live="polite"></ul>
+        </div></div>
+        <div class="controls"><span class="try"><b>Try:</b> flip between AI-look and clean</span>
+          <button class="btn btn-primary btn-small" id="unslopToggle" type="button" aria-pressed="false">Clean it up</button></div>
+      </article>
+
+      <article class="card wide">
+        <div class="card-top"><span class="num">57</span><h3>Illustrated footer styles gallery</h3>
+          <button class="copy-btn" type="button" data-copy="footergallery">Copy prompt</button></div>
+        <span class="b4-tag" style="margin-top:10px">@charles.unemployed · Batch 4</span>
+        <p class="desc">Four footer moods, pure CSS/SVG — no images to load: a seascape wash, one accent glow in the dark, pen-and-ink symmetry, and film-grain monochrome. The links stay readable in every mood; that part is non-negotiable.</p>
+        <div class="stage" style="align-items:start"><div class="footgal">
+          <div class="footgal-switch" role="group" aria-label="Footer style">
+            <button class="fg-btn" type="button" data-mood="sea" aria-pressed="true">Seascape wash</button>
+            <button class="fg-btn" type="button" data-mood="glow" aria-pressed="false">Single accent glow</button>
+            <button class="fg-btn" type="button" data-mood="ink" aria-pressed="false">Pen-and-ink symmetry</button>
+            <button class="fg-btn" type="button" data-mood="grain" aria-pressed="false">Film-grain monochrome</button>
+          </div>
+          <div class="fg-stage" id="fgStage" data-mood="sea">
+            <h4 id="fgTitle">Milltide, by the sea</h4>
+            <p id="fgBody">A deep teal wash that fades like water. Calm, coastal, unmistakably Milltide.</p>
+            <nav class="fg-links" aria-label="Footer demo links">
+              <a href="#batch4">Services</a><a href="#batch4">Pricing</a><a href="#batch4">WhatsApp</a><a href="#batch4">Instagram</a>
+            </nav>
+          </div>
+        </div></div>
+        <div class="controls"><span class="try"><b>Try:</b> switch all four moods — links never lose contrast</span></div>
+      </article>
+
+      <article class="card wide">
+        <div class="card-top"><span class="num">58</span><h3>Backdrop picker home screen</h3>
+          <button class="copy-btn" type="button" data-copy="backdrop">Copy prompt</button></div>
+        <span class="b4-tag" style="margin-top:10px">@arshan.adili · Batch 4</span>
+        <p class="desc">Pick a backdrop and the home screen cross-fades to it, while the clock and labels stay perfectly readable on every option. The selected thumbnail gets a ring and a name — never colour alone.</p>
+        <div class="stage"><div class="backdrop-flex">
+          <div class="bd-phone" aria-label="Phone home screen preview">
+            <div class="bd-layer on" data-bd="teal" style="background:linear-gradient(160deg,#042f2e,#0d9488 60%,#155e75)"></div>
+            <div class="bd-layer" data-bd="dusk" style="background:linear-gradient(160deg,#1e1b4b,#7c2d12 65%,#db2777)"></div>
+            <div class="bd-layer" data-bd="sand" style="background:linear-gradient(160deg,#451a03,#b45309 60%,#92400e)"></div>
+            <div class="bd-layer" data-bd="night" style="background:radial-gradient(circle at 70% 20%,#334155,#020617 65%)"></div>
+            <div class="bd-ui">
+              <div><div class="bd-time" id="bdClock">--:--</div><div class="bd-date">Dubai · Asia/Dubai</div></div>
+              <div><div class="bd-name">Milltide</div><div class="bd-sub" id="bdName">Backdrop: Teal tide</div></div>
+            </div>
+          </div>
+          <div class="bd-pick">
+            <div class="bd-thumbs" role="radiogroup" aria-label="Choose a backdrop">
+              <button class="bd-thumb" type="button" role="radio" aria-checked="true" data-bd="teal" data-name="Teal tide" style="background:linear-gradient(160deg,#042f2e,#0d9488)"><span>Teal tide</span></button>
+              <button class="bd-thumb" type="button" role="radio" aria-checked="false" data-bd="dusk" data-name="Dusk" style="background:linear-gradient(160deg,#1e1b4b,#db2777)"><span>Dusk</span></button>
+              <button class="bd-thumb" type="button" role="radio" aria-checked="false" data-bd="sand" data-name="Desert sand" style="background:linear-gradient(160deg,#451a03,#b45309)"><span>Sand</span></button>
+              <button class="bd-thumb" type="button" role="radio" aria-checked="false" data-bd="night" data-name="Night" style="background:radial-gradient(circle at 70% 20%,#334155,#020617)"><span>Night</span></button>
+            </div>
+            <p class="bd-status" id="bdStatus" aria-live="polite">Selected: <b>Teal tide</b> — white text stays readable on all four.</p>
+          </div>
+        </div></div>
+        <div class="controls"><span class="try"><b>Try:</b> tap each backdrop thumbnail</span></div>
+      </article>
+
+    </div>
+  </section>
+
   <footer>
     <div class="foot-grid">
       <div>
@@ -1752,6 +2111,7 @@ footer a{font-weight:600}
           <li><b>@charles.unemployed</b> (Charles Liu) — demos 33–42: <a href="https://www.instagram.com/reel/Dg0WMxQxsHx/" target="_blank" rel="noopener">watch reel 1</a> · <a href="https://www.instagram.com/reel/Dg3BkP1ofYV/" target="_blank" rel="noopener">watch reel 2</a></li>
           <li><b>@arshan.adili</b> (Arshan Adili) — demos 43–48: <a href="https://www.instagram.com/reel/Dg8l2qnSROo/" target="_blank" rel="noopener">watch reel 1</a> · <a href="https://www.instagram.com/reel/Dg80dWayKJY/" target="_blank" rel="noopener">watch reel 2</a></li>
         </ul>
+        <p style="margin-top:12px"><b>Batch 4 (demos 49–58)</b> comes from 10 more Reels by the same three creators — @theecommguy, @charles.unemployed and @arshan.adili — taking the library to <b>296 prompts from 30 Reels</b> (new rows 219–296 in the prompt sheet).</p>
       </div>
       <div>
         <h3>Before you ship an effect</h3>
@@ -1825,7 +2185,17 @@ bendingtab:"Build a bending tab bar for [app navigation]: a highlight pill sits 
 flytocart:"Add a fly-to-cart animation to [shop/product page]: when [Add to cart] is tapped, a small dot/thumbnail of the product lifts from the button and arcs (curved path, rising then falling, 650-800ms ease-in-out, shrinking slightly) into the cart icon, where the count badge pops (scale 1.4 spring) and increments. The button briefly confirms [Added ✓]. The flying element is pointer-events none and removed after landing, rapid adds queue cleanly without breaking the count, screen readers hear 'Added to cart, [n] items' via aria-live, and with reduced motion skip the flight and just pop the badge."+TAIL,
 bookmarkfollow:"Polish the save/follow actions in [feed/profile]: tapping Save fills the bookmark icon from the bottom up (clip-path inset animating 100% to 0, about 500ms ease-out) with the label changing to [Saved]; tapping again drains it. The Follow button flips its label in 3D (rotateX flip, about 450ms) from [+ Follow] to [✓ Following] and swaps to an outline style; unfollowing flips back. Both expose aria-pressed, keep a fixed size so layout never moves, work with keyboard, and swap instantly with reduced motion. State must reflect the real saved/following state, not just the animation."+TAIL,
 paylock:"Make [checkout/payment] double-tap safe: the first tap on [Pay AED amount] immediately locks the button (disabled, label [Processing…] with a subtle spinner, same size), ignores further taps, and on success settles into a locked [Paid ✓] state with a note that it cannot charge twice; on failure it unlocks with a clear error and a retry. Next to it, the [Resend code] button starts a visible countdown ([Resend in 0:30], tabular numbers) during which it is disabled, then re-enables — so users wait instead of spamming. Announce state changes with aria-live, never rely on colour alone, and keep the total amount on the pay button at all times."+UXTAIL,
-pickeraccordion:"Build three everyday components for [booking/FAQ/product page]: (1) a picker wheel for [time/date/quantity] — a vertically scrolling snap list where the centred item is highlighted between two guide lines, neighbours fade/scale down with a mask gradient, scrolling snaps item-by-item, and the selected value is shown as text and announced; support keyboard arrows and touch. (2) An accordion for [FAQs] that expands smoothly (grid-template-rows 0fr to 1fr, about 380ms), chevron rotates, only one open at a time if I ask, aria-expanded correct. (3) A tooltip on [?] next to [price/term] that appears on hover, focus and tap, explains in one short sentence, and dismisses on outside tap/Esc. All tap targets 44px+, works at 360px, instant with reduced motion."+UXTAIL
+pickeraccordion:"Build three everyday components for [booking/FAQ/product page]: (1) a picker wheel for [time/date/quantity] — a vertically scrolling snap list where the centred item is highlighted between two guide lines, neighbours fade/scale down with a mask gradient, scrolling snaps item-by-item, and the selected value is shown as text and announced; support keyboard arrows and touch. (2) An accordion for [FAQs] that expands smoothly (grid-template-rows 0fr to 1fr, about 380ms), chevron rotates, only one open at a time if I ask, aria-expanded correct. (3) A tooltip on [?] next to [price/term] that appears on hover, focus and tap, explains in one short sentence, and dismisses on outside tap/Esc. All tap targets 44px+, works at 360px, instant with reduced motion."+UXTAIL,
+elevation:"Fix the dark-mode layering in [app/site]: use elevation through lightness, not shadows alone. Define three surface steps from one hue family — page background darkest [e.g. #040B16], cards/panels one step lighter [#10263F], pop-ups/menus/modals lightest [#1D3D5F] — and apply them consistently so anything visually 'above' is literally lighter. Keep text contrast at least 4.5:1 on every layer, borders subtle, shadows soft and secondary. Audit every surface (page, card, dropdown, modal, toast) and show me a labelled screenshot of the three layers stacked. Opening a pop-up should fade/scale in over 250-350ms from its trigger."+TAIL,
+typescale:"Build a computed type scale for [site]: one base size [16px] drives everything — step up by multiplying by 1.5 (16 to 24 to 36), step down by dividing by 1.2 (16 to 13 to 11), giving 11/13/16/24/36 at the default base. Expose the base as a single CSS variable so changing it (14-18px) recomputes the whole scale live. Pair sizes with line-heights: headlines 110%, subheads 130%, body 160%. Use the scale for [caption/meta, small text, body, subhead, headline] only — no one-off font sizes anywhere. Check long headlines wrap cleanly at 360px and that nothing overflows at the largest base."+UXTAIL,
+wordmark:"Design an oversized wordmark footer for [site/brand]: top area has [3] tidy link columns (Services / Studio / Contact) with real links, a middle row shows [city, country] plus a LIVE local clock for [Asia/Dubai] updating every second in tabular numbers (HH:MM:SS, correct timezone via Intl.DateTimeFormat, no layout shift as digits change), and below it the brand name [MILLTIDE] stretched huge across the full width (clamp() font-size, tight letter-spacing, one accent-coloured part if the brand allows). It must never cause horizontal scrolling at 360px, links stay 44px-tall tap targets, and the clock pauses when the tab is hidden."+UXTAIL,
+curtain:"Add a footer reveal curtain to [page]: the footer sits fixed/sticky BEHIND the main content (lower z-index, anchored to the bottom of the viewport), and the content layer above it is fully opaque with a bottom margin/spacer exactly the footer's height. As the user scrolls to the end, the content lifts away and reveals the already-in-place footer underneath — the footer itself never animates. Put the contact CTA inside the revealed footer. It must work with mouse wheel, touch scroll and keyboard, the footer links must be reachable/focusable only when revealed (not tabbable while hidden behind content), and with prefers-reduced-motion or no-JS the footer simply appears after the content in normal flow."+HEROTAIL,
+livesearch:"Add live search to [services/products/list]: typing filters the list instantly with a short debounce (about 120-180ms), no Search button and no page reload. Show a result count ('4 of 8 services') announced politely via aria-live, highlight or keep matched items in a stable order, and when nothing matches show a friendly empty state naming the query with a one-tap 'Clear search' that restores the full list. Keep the input focused and editable at all times, support Esc to clear, match on [name + keywords/synonyms, e.g. 'cv' finds 'ATS CV'], and make sure results never jump the layout around at 360px."+UXTAIL,
+stepcta:"Build a [3]-step flow for [booking/quote/checkout] with two always-visible anchors: (1) a step indicator at the top — 'Step N of 3' text plus a progress bar that animates its width (400-500ms ease-out) as steps change, with role=progressbar and correct aria-valuenow; (2) a sticky bottom bar (respecting phone safe-area) showing the live total price in tabular numbers and the primary CTA [Continue / Book now], updating instantly whenever an option changes the price. Options are real radio-style choices with prices shown before selecting, Back preserves every choice, the final step's CTA states the total ('Confirm — AED [amount]'), and nothing important hides below the sticky bar (add page padding)."+UXTAIL,
+focal:"Apply the one-focal-point rule to [section/grid/pricing]: keep every item quiet (neutral surface, muted text) except exactly ONE featured item [the offer you most want chosen], which gets the single contrasting accent colour [amber/brand accent] and exaggerated scale (slightly larger, bolder headline type — headline steps up at least one type-scale level). Nothing else on the screen may use that accent colour. If the featured item can change (e.g. monthly/yearly), animate the accent moving over 250-350ms and announce the change. Check the focal item is still obvious in greyscale by size/weight, not colour alone, and that the grid fits 360px without horizontal scroll."+UXTAIL,
+unslop:"Unslop [page/card/hero]: remove the generic AI-generated look — purple-to-blue gradients, glowing pills/badges, floating blurred blobs, glassmorphism everywhere, emoji sparkles — and restyle it in the clean brand system: flat [brand colour] surfaces, one accent colour used sparingly, real typography hierarchy from the type scale, plain-language headline that says what [service] actually does, and a single clear CTA. Keep every word of real content and every link working; only the styling changes. Show me before/after side by side and list each visual change you made and why. Contrast must improve, not just change."+UXTAIL,
+footergallery:"Design an illustrated footer for [site] in ONE of these moods (ask me which, or show all four as a switchable gallery): (a) seascape wash — layered deep-teal gradient like water; (b) single accent glow — near-black footer with one soft [brand accent] radial glow; (c) pen-and-ink symmetry — light paper background, centred symmetrical layout, fine rules/ornaments; (d) film-grain monochrome — dark greys with a fine noise-grain overlay. Build it with CSS/SVG only (no image files), keep footer links and text at 4.5:1 contrast or better in the chosen mood, tap targets 44px+, and make sure decorative layers are pointer-events none and never cover links. Switching moods cross-fades over about 400ms."+UXTAIL,
+backdrop:"Build a backdrop picker for [app/home screen/profile]: a phone-style preview where choosing a backdrop thumbnail cross-fades the background (450-600ms) while the foreground UI (clock, date, name, labels) stays fixed and readable on EVERY backdrop — darken/scrim busy backdrops as needed so white text keeps 4.5:1 contrast. The selected thumbnail shows a clear ring PLUS its name label (never colour alone), options are real radio buttons with arrow-key support, the choice is announced via aria-live, and the preview clock shows live local time for [Asia/Dubai] in tabular numbers. Works at 360px, instant swap with reduced motion."+TAIL
 };
 document.querySelectorAll("[data-copy]").forEach(function(btn){
   on(btn,"click",function(){
@@ -3093,6 +3463,204 @@ function replayClass(el,cls){
     });
   }
 })();
+/* ============ Batch 4 · 49 elevation ============ */
+(function(){
+  var demo=$("elevDemo"),open=$("elevOpen"),close=$("elevClose");
+  if(!demo||!open)return;
+  on(open,"click",function(){demo.classList.add("open");open.setAttribute("aria-expanded","true");if(close)close.focus()});
+  on(close,"click",function(){demo.classList.remove("open");open.setAttribute("aria-expanded","false");open.focus()});
+  on(demo,"keydown",function(e){if(e.key==="Escape"&&demo.classList.contains("open")){demo.classList.remove("open");open.setAttribute("aria-expanded","false");open.focus()}});
+})();
+
+/* ============ Batch 4 · 50 type scale ============ */
+(function(){
+  var slider=$("typeBase");if(!slider)return;
+  function render(){
+    var base=parseFloat(slider.value);
+    var small=Math.round(base/1.2),cap=Math.round(base/1.2/1.2);
+    var sub=Math.round(base*1.5),head=Math.round(base*1.5*1.5);
+    $("typeBaseOut").textContent=base+"px";
+    var c=$("tsCap");c.style.fontSize=cap+"px";c.style.lineHeight="1.3";
+    var h=$("tsHead");h.style.fontSize=head+"px";h.style.lineHeight="1.1";
+    var b=$("tsBody");b.style.fontSize=base+"px";b.style.lineHeight="1.6";
+    var m=$("tsMeta");m.style.fontSize=small+"px";m.style.lineHeight="1.3";
+    $("typeRead").textContent="Scale: "+cap+" / "+small+" / "+base+" / "+sub+" / "+head+"px · line-height 110% / 130% / 160%";
+  }
+  on(slider,"input",render);render();
+})();
+
+/* ============ Batch 4 · 51 + 58 live Dubai clocks ============ */
+(function(){
+  var clock=$("dubaiClock"),bd=$("bdClock");if(!clock&&!bd)return;
+  var fmtFull,fmtShort;
+  try{
+    fmtFull=new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Dubai",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false});
+    fmtShort=new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Dubai",hour:"2-digit",minute:"2-digit",hour12:false});
+  }catch(e){return}
+  function tick(){
+    if(document.hidden)return;
+    var now=new Date();
+    if(clock)clock.textContent=fmtFull.format(now)+" GST";
+    if(bd)bd.textContent=fmtShort.format(now);
+  }
+  tick();setInterval(tick,1000);
+  on(document,"visibilitychange",tick);
+})();
+
+/* ============ Batch 4 · 52 curtain ============ */
+(function(){
+  var sc=$("curtainScroll"),reset=$("curtainReset");if(!sc)return;
+  on(reset,"click",function(){sc.scrollTo({top:0,behavior:reduced?"auto":"smooth"})});
+})();
+
+/* ============ Batch 4 · 53 live search ============ */
+(function(){
+  var input=$("lsInput"),list=$("lsList"),count=$("lsCount");if(!input)return;
+  var items=[
+    ["Social media management","AED 999/mo","social instagram marketing posts reels"],
+    ["Logo design","from AED 299","logo brand identity design"],
+    ["Digital wedding cards","from AED 99","wedding invitation card invite"],
+    ["ATS CV writing","from AED 99","cv resume ats job career"],
+    ["LinkedIn profile","add AED 79","linkedin profile career job"],
+    ["Cover letter","add AED 49","cover letter job career"],
+    ["Typing & documents","from AED 25/page","typing document letter pdf word"],
+    ["Ad / post design","AED 49","post ad graphic design social"]
+  ];
+  var timer=null;
+  function render(q){
+    q=(q||"").trim().toLowerCase();
+    var hits=items.filter(function(it){return !q||(it[0]+" "+it[2]).toLowerCase().indexOf(q)>-1});
+    list.innerHTML="";
+    if(!hits.length){
+      var li=document.createElement("li");li.className="ls-empty";li.style.display="block";
+      li.innerHTML="No matches for \u201C"+q.replace(/</g,"&lt;")+"\u201D. Try \u201Ccv\u201D, \u201Clogo\u201D or \u201Cwedding\u201D. ";
+      var btn=document.createElement("button");btn.type="button";btn.className="btn btn-ghost btn-small";btn.textContent="Clear search";
+      on(btn,"click",function(){input.value="";render("");input.focus()});
+      li.appendChild(btn);list.appendChild(li);
+    }else{
+      hits.forEach(function(it){
+        var li=document.createElement("li");
+        var name=document.createElement("span");name.style.color="inherit";name.style.whiteSpace="normal";name.textContent=it[0];
+        var price=document.createElement("span");price.textContent=it[1];
+        li.appendChild(name);li.appendChild(price);list.appendChild(li);
+      });
+    }
+    count.textContent=hits.length+" of "+items.length+" services"+(q?" for \u201C"+q+"\u201D":"");
+  }
+  on(input,"input",function(){clearTimeout(timer);timer=setTimeout(function(){render(input.value)},150)});
+  on(input,"keydown",function(e){if(e.key==="Escape"){input.value="";render("")}});
+  render("");
+})();
+
+/* ============ Batch 4 · 54 step + price CTA ============ */
+(function(){
+  var optsHost=$("flowOpts");if(!optsHost)return;
+  var steps=[
+    {title:"Choose a service",q:"What do you need?",opts:[["ATS CV",99],["Logo design",299],["Wedding card",99]]},
+    {title:"Add extras",q:"Anything else?",opts:[["No extras",0],["LinkedIn profile",79],["Cover letter",49]]},
+    {title:"Delivery speed",q:"How fast?",opts:[["Standard (2-3 days)",0],["Rush (24 hours)",50]]}
+  ];
+  var step=0,chosen=[0,0,0];
+  function total(){return steps.reduce(function(sum,s,i){return sum+s.opts[chosen[i]][1]},0)}
+  function render(){
+    var s=steps[step];
+    $("flowTitle").textContent=s.title;
+    $("flowStep").textContent="Step "+(step+1)+" of 3";
+    $("flowQ").textContent=s.q;
+    $("flowBar").style.width=((step+1)/3*100)+"%";
+    $("flowBarWrap").setAttribute("aria-valuenow",String(step+1));
+    optsHost.innerHTML="";
+    s.opts.forEach(function(opt,i){
+      var b=document.createElement("button");b.type="button";b.className="flow-opt";
+      b.setAttribute("role","radio");b.setAttribute("aria-checked",String(chosen[step]===i));
+      var label=document.createElement("span");label.style.color="inherit";label.style.whiteSpace="normal";label.textContent=opt[0];
+      var price=document.createElement("span");price.textContent=opt[1]===0?"Included":"AED "+opt[1];
+      b.appendChild(label);b.appendChild(price);
+      on(b,"click",function(){chosen[step]=i;render()});
+      optsHost.appendChild(b);
+    });
+    $("flowPrice").textContent="AED "+total();
+    $("flowNext").textContent=step===2?("Confirm — AED "+total()):"Continue";
+    $("flowBack").disabled=step===0;
+  }
+  on($("flowNext"),"click",function(){
+    if(step<2){step++;render()}
+    else{$("flowPriceNote").textContent="Demo only — this would WhatsApp Milltide";$("flowNext").textContent="Booked ✓ AED "+total()}
+  });
+  on($("flowBack"),"click",function(){if(step>0){step--;$("flowPriceNote").textContent="total, agreed upfront";render()}});
+  render();
+})();
+
+/* ============ Batch 4 · 55 focal point ============ */
+(function(){
+  var grid=$("focalGrid"),move=$("focalMove");if(!grid||!move)return;
+  var items=[].slice.call(grid.children),idx=1;
+  function render(){
+    items.forEach(function(it,i){it.classList.toggle("hot",i===idx)});
+    $("focalStatus").textContent="Focal point: "+items[idx].querySelector("b").textContent+" — the only loud colour on screen.";
+  }
+  on(move,"click",function(){idx=(idx+1)%items.length;render()});
+  render();
+})();
+
+/* ============ Batch 4 · 56 unslop ============ */
+(function(){
+  var demo=$("unslopDemo"),btn=$("unslopToggle");if(!demo||!btn)return;
+  var aiNotes=["Purple-blue-pink gradient everywhere","Glowing pill badge + sparkle emoji","Floating blurred blob in the corner","Generic \u201CAI-powered solutions\u201D label"];
+  var cleanNotes=["Flat brand surface, one teal accent","Plain label that says what it is","No blobs, no glow, no gradient","Same words — now it looks trustworthy"];
+  function render(clean){
+    demo.className="unslop "+(clean?"clean":"ai");
+    btn.textContent=clean?"Show AI-look":"Clean it up";
+    btn.setAttribute("aria-pressed",String(clean));
+    $("unslopPill").textContent=clean?"Milltide · UAE":"\u2728 AI-powered solutions";
+    var list=$("unslopList");list.innerHTML="";
+    (clean?cleanNotes:aiNotes).forEach(function(n){var li=document.createElement("li");li.textContent=n;list.appendChild(li)});
+  }
+  on(btn,"click",function(){render(!demo.classList.contains("clean"))});
+  render(false);
+})();
+
+/* ============ Batch 4 · 57 footer gallery ============ */
+(function(){
+  var stage=$("fgStage");if(!stage)return;
+  var copy={
+    sea:["Milltide, by the sea","A deep teal wash that fades like water. Calm, coastal, unmistakably Milltide."],
+    glow:["One light in the dark","Near-black footer, a single teal glow rising from the bottom edge. Premium and quiet."],
+    ink:["Pen, ink, symmetry","Paper-white, centred and symmetrical, with fine rules — like a printed invitation."],
+    grain:["Film-grain monochrome","Charcoal greys under a fine grain, one amber link colour. Cinematic, still readable."]
+  };
+  document.querySelectorAll(".fg-btn").forEach(function(btn){
+    on(btn,"click",function(){
+      var mood=btn.getAttribute("data-mood");
+      stage.setAttribute("data-mood",mood);
+      $("fgTitle").textContent=copy[mood][0];
+      $("fgBody").textContent=copy[mood][1];
+      document.querySelectorAll(".fg-btn").forEach(function(b){b.setAttribute("aria-pressed",String(b===btn))});
+    });
+  });
+})();
+
+/* ============ Batch 4 · 58 backdrop picker ============ */
+(function(){
+  var thumbs=[].slice.call(document.querySelectorAll(".bd-thumb"));if(!thumbs.length)return;
+  function select(thumb,focus){
+    var key=thumb.getAttribute("data-bd"),name=thumb.getAttribute("data-name");
+    document.querySelectorAll(".bd-layer").forEach(function(l){l.classList.toggle("on",l.getAttribute("data-bd")===key)});
+    thumbs.forEach(function(t){t.setAttribute("aria-checked",String(t===thumb));t.tabIndex=t===thumb?0:-1});
+    $("bdName").textContent="Backdrop: "+name;
+    $("bdStatus").innerHTML="Selected: <b>"+name+"</b> — white text stays readable on all four.";
+    if(focus)thumb.focus();
+  }
+  thumbs.forEach(function(thumb,i){
+    thumb.tabIndex=i===0?0:-1;
+    on(thumb,"click",function(){select(thumb,false)});
+    on(thumb,"keydown",function(e){
+      if(e.key==="ArrowRight"||e.key==="ArrowDown"){e.preventDefault();select(thumbs[(i+1)%thumbs.length],true)}
+      if(e.key==="ArrowLeft"||e.key==="ArrowUp"){e.preventDefault();select(thumbs[(i-1+thumbs.length)%thumbs.length],true)}
+    });
+  });
+})();
+
 })();
 </script>
 </body>

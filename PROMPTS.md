@@ -1,4 +1,4 @@
-# Website Effects Prompt Library — 218 techniques
+# Website Effects Prompt Library — 296 techniques
 
 Copy any prompt into your AI builder (Claude, Cursor, v0...). Techniques researched from Instagram Reels by @theecommguy, @charles.unemployed and @arshan.adili; summaries and prompts written for this library.
 
@@ -3271,4 +3271,1174 @@ Copy any prompt into your AI builder (Claude, Cursor, v0...). Techniques researc
 
 **Source reel:** @arshan.adili — 11 buttons not AI slop
 (14 Dec 2026)
+
+## 219 · Search Console setup
+
+**Category:** Launch / SEO
+
+**What it does (plain English):** Verifying the site in Google Search Console so it can appear in organic search and you can see how it shows up.
+
+**Best used on:** Any new website/store at launch
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a launch-checklist step for [SITE URL]: verify ownership in Google Search Console, submit [SITEMAP URL], and confirm the homepage is indexable (no noindex, robots.txt allows crawling). Show a status card that fades in over 200ms when verification passes; respect prefers-reduced-motion by showing it instantly, keep the card fully readable on a 360px mobile screen, and make any 're-check' button keyboard-focusable with a visible focus ring.
+
+**Watch out for:** Verifying the wrong property (www vs non-www) and leaving staging noindex tags live.
+
+**Source reel:** @theecommguy — Ten launch-day essentials before a new site goes live
+(14 Nov 2026)
+
+## 220 · Site-speed test before launch
+
+**Category:** Launch / Performance
+
+**What it does (plain English):** Measuring load speed because slow pages quietly reduce sales/conversions.
+
+**Best used on:** Homepage and product/landing pages pre-launch
+
+**Copy-paste prompt (replace [BRACKETS]):** Run a speed audit on [PAGE URL] and fix the top issues until [TARGET, e.g. LCP under 2.5s on mobile]. Lazy-load below-fold images, defer non-critical scripts, and reserve space for images so layout doesn't shift. Any loading skeleton should pulse gently over 300ms, stop entirely under prefers-reduced-motion, work on small mobile viewports without horizontal scroll, and never trap keyboard focus while content loads.
+
+**Watch out for:** Testing only on fast desktop Wi-Fi — test throttled mobile too.
+
+**Source reel:** @theecommguy — Ten launch-day essentials before a new site goes live
+(14 Nov 2026)
+
+## 221 · Conversion tracking
+
+**Category:** Launch / Analytics
+
+**What it does (plain English):** Setting up analytics to measure purchases and key actions.
+
+**Best used on:** Stores and lead-gen sites
+
+**Copy-paste prompt (replace [BRACKETS]):** Install conversion tracking for [PLATFORM] on [SITE]: fire events for [KEY ACTIONS, e.g. add-to-cart, checkout started, purchase] with value and currency, then verify each event in the platform's test/debug view before launch. If you add a consent banner, slide it in over 250ms, show it instantly under prefers-reduced-motion, keep accept/decline buttons at least 44px tall on mobile, and return focus on dismiss.
+
+**Watch out for:** Double-counting purchases and tracking without consent where required.
+
+**Source reel:** @theecommguy — Ten launch-day essentials before a new site goes live
+(14 Nov 2026)
+
+## 222 · Compress images to modern formats
+
+**Category:** Launch / Performance
+
+**What it does (plain English):** Shrinking image files and serving WebP/AVIF instead of heavy originals.
+
+**Best used on:** Product photos, hero images, galleries
+
+**Copy-paste prompt (replace [BRACKETS]):** Convert all images on [PAGE/SECTION] to WebP with a JPG/PNG fallback, resize to displayed dimensions (max [WIDTH]px), compress under [TARGET KB] each without visible quality loss. Add width/height attributes to prevent layout shift, fade images in over 200ms, disable fade under prefers-reduced-motion, serve smaller mobile variants via srcset, and keep meaningful alt text.
+
+**Watch out for:** Over-compressing product detail shots; forgetting fallback for older browsers.
+
+**Source reel:** @theecommguy — Ten launch-day essentials before a new site goes live
+(14 Nov 2026)
+
+## 223 · Email capture with an incentive
+
+**Category:** Launch / Conversion
+
+**What it does (plain English):** Offering a newsletter signup with a discount so visitors return and buy later.
+
+**Best used on:** Homepage footer, popup, checkout
+
+**Copy-paste prompt (replace [BRACKETS]):** Add an email capture block to [LOCATION] offering [INCENTIVE, e.g. X% off first order], one field and one button labelled [BUTTON TEXT]. If using a popup, animate in over 250ms with slight scale-up, show instantly under prefers-reduced-motion, make it dismissible with a large mobile tap target, trap focus while open, close on Escape, return focus to trigger.
+
+**Watch out for:** Showing popup immediately on arrival; not honouring the promised discount.
+
+**Source reel:** @theecommguy — Ten launch-day essentials before a new site goes live
+(14 Nov 2026)
+
+## 224 · Collect and show reviews
+
+**Category:** Launch / Trust
+
+**What it does (plain English):** Gathering genuine customer reviews because they help close the sale.
+
+**Best used on:** Product pages, homepage, checkout
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a reviews section to [PAGE] showing [NUMBER] real reviews with star rating, reviewer name and date, plus overall average near [PRODUCT TITLE/PRICE]. Animate cards in with 200ms fade on scroll, disable under prefers-reduced-motion, stack one column on mobile, and make review controls reachable and clearly labelled for keyboard users.
+
+**Watch out for:** Inventing or cherry-picking reviews — only genuine ones; disclose incentives.
+
+**Source reel:** @theecommguy — Ten launch-day essentials before a new site goes live
+(14 Nov 2026)
+
+## 225 · Heatmap tool
+
+**Category:** Launch / Analytics
+
+**What it does (plain English):** Installing a heatmap tool to see where people click and drop off.
+
+**Best used on:** Homepage, landing and product pages after launch
+
+**Copy-paste prompt (replace [BRACKETS]):** Install [HEATMAP TOOL] on [SITE] limited to [KEY PAGES], masking all form inputs and personal data by default. If an admin link appears as floating button, fade in over 200ms, keep static under prefers-reduced-motion, never overlap the mobile buy button, and keep it out of regular visitors' tab order.
+
+**Watch out for:** Recording sensitive fields; slowing the page — check speed after installing.
+
+**Source reel:** @theecommguy — Ten launch-day essentials before a new site goes live
+(14 Nov 2026)
+
+## 226 · A/B testing
+
+**Category:** Launch / Conversion
+
+**What it does (plain English):** Showing different page versions to different visitors and keeping the winner.
+
+**Best used on:** Headlines, heroes, CTAs, pricing blocks
+
+**Copy-paste prompt (replace [BRACKETS]):** Set up an A/B test on [ELEMENT] on [PAGE]: variant A [CURRENT], variant B [NEW], split 50/50, measure [PRIMARY METRIC] for at least [DURATION/SAMPLE SIZE] before declaring a winner. Both variants render without layout shift or flicker, behave identically under prefers-reduced-motion, look correct on mobile, and keep same focus order/accessible names.
+
+**Watch out for:** Stopping early on a fluke; testing too many changes at once.
+
+**Source reel:** @theecommguy — Ten launch-day essentials before a new site goes live
+(14 Nov 2026)
+
+## 227 · FAQ section that answers objections
+
+**Category:** Launch / Conversion
+
+**What it does (plain English):** Answering common questions on the page so doubts don't stop the sale.
+
+**Best used on:** Product pages, pricing pages, homepage
+
+**Copy-paste prompt (replace [BRACKETS]):** Add an FAQ accordion to [PAGE] answering [REAL CUSTOMER QUESTIONS] in plain language, one open at a time. Expand/collapse with smooth 250ms height transition, instant under prefers-reduced-motion, tap targets at least 44px on mobile, real buttons with aria-expanded, focus stays on question button after toggling.
+
+**Watch out for:** FAQs nobody asked while skipping real objections (shipping, returns, price).
+
+**Source reel:** @theecommguy — Ten launch-day essentials before a new site goes live
+(14 Nov 2026)
+
+## 228 · Test checkout on a phone
+
+**Category:** Launch / Mobile UX
+
+**What it does (plain English):** Completing a real test purchase on mobile because most shoppers are on phones.
+
+**Best used on:** Any store before launch and after checkout changes
+
+**Copy-paste prompt (replace [BRACKETS]):** Test full checkout on [SITE] on a real phone at [VIEWPORT, e.g. 390px]: add [PRODUCT], apply [DISCOUNT CODE], pay with test method, confirm order email. Fix cut-off buttons, zooming fields, unclear errors; errors fade in 200ms, instant under prefers-reduced-motion, sit next to their field on mobile, and move focus to first error.
+
+**Watch out for:** Only testing desktop, or autofill hiding field problems.
+
+**Source reel:** @theecommguy — Ten launch-day essentials before a new site goes live
+(14 Nov 2026)
+
+## 229 · Exaggerate scale for emphasis
+
+**Category:** Visual Design
+
+**What it does (plain English):** Making key text/image much bigger so design stands out instead of looking flat.
+
+**Best used on:** Hero headlines, posters, promo banners
+
+**Copy-paste prompt (replace [BRACKETS]):** Redesign [SECTION/BANNER] so [MAIN WORD/IMAGE] is dramatically larger — at least 2-3x supporting text — cropping boldly at edges if needed, keeping [SUPPORTING DETAILS] small and quiet. Scale hero from 98% to 100% over 300ms on load, skip under prefers-reduced-motion, ensure oversized type wraps cleanly on mobile, keep heading/focus order logical.
+
+**Watch out for:** Scale so extreme the offer/CTA becomes unreadable.
+
+**Source reel:** @theecommguy — Four small design tweaks that change how a layout feels
+(30 Oct 2026)
+
+## 230 · Design the layout, don't just place text
+
+**Category:** Layout
+
+**What it does (plain English):** Giving plain content hierarchy (sizes, alignment, spacing) so it reads as designed.
+
+**Best used on:** Event/service sections, cards, landing blocks
+
+**Copy-paste prompt (replace [BRACKETS]):** Rebuild [PLAIN TEXT BLOCK] with hierarchy: [HEADLINE] largest, [KEY DETAIL] medium strong contrast, [SECONDARY DETAILS] small muted, consistent grid, generous spacing. Reveal lines with 150ms staggered fades, all at once under prefers-reduced-motion, stack one column on mobile, preserve semantic heading levels.
+
+**Watch out for:** Hierarchy by size alone with poor contrast on small text.
+
+**Source reel:** @theecommguy — Four small design tweaks that change how a layout feels
+(30 Oct 2026)
+
+## 231 · One contrasting focal point
+
+**Category:** Visual Design
+
+**What it does (plain English):** Changing a single repeated element's colour so eye lands where you want.
+
+**Best used on:** Grids of icons/products, feature lists, galleries
+
+**Copy-paste prompt (replace [BRACKETS]):** In [GRID/ROW] of [REPEATED ELEMENTS] on [SECTION], keep all in [BASE COLOUR] except [FEATURED ITEM] in [CONTRAST COLOUR], with short label explaining why it matters. Subtle 200ms pulse/lift on hover/tap, removed under prefers-reduced-motion, contrast works on mobile in bright light, featured item also identifiable by text not colour alone.
+
+**Watch out for:** Highlighting so many items nothing stands out.
+
+**Source reel:** @theecommguy — Four small design tweaks that change how a layout feels
+(30 Oct 2026)
+
+## 232 · Break the grid to fix boring
+
+**Category:** Layout
+
+**What it does (plain English):** Offsetting/overlapping elements so static composition feels dynamic.
+
+**Best used on:** Heroes, image+text blocks, testimonials
+
+**Copy-paste prompt (replace [BRACKETS]):** Recompose [SECTION] so [IMAGE/ELEMENT] offsets from grid — overlapping [TEXT BLOCK/CARD] edge by [AMOUNT]px, off-centre — while text stays fully readable. Slide into offset over 350ms on scroll, static under prefers-reduced-motion, clean stacked layout on mobile, focus outlines fully visible despite overlap.
+
+**Watch out for:** Overlaps hiding buttons/text on smaller screens.
+
+**Source reel:** @theecommguy — Four small design tweaks that change how a layout feels
+(30 Oct 2026)
+
+## 233 · Replace purple-blue gradients
+
+**Category:** Unslop / Colour
+
+**What it does (plain English):** Swapping default purple-to-blue gradient for brand-drawn colour treatment.
+
+**Best used on:** Hero backgrounds, buttons, dividers
+
+**Copy-paste prompt (replace [BRACKETS]):** Remove purple-blue gradient from [SECTION], replace with [BRAND COLOUR TREATMENT] using [BRAND COLOURS]. Transition background changes over 300ms where interactive, instant under prefers-reduced-motion, verify text contrast on mobile, keep focus outlines visible against new background.
+
+**Watch out for:** Replacing one generic gradient with another.
+
+**Source reel:** @theecommguy — Fifteen visual giveaways that a site was AI-built
+(11 Oct 2026)
+
+## 234 · Tone down excessive rounded corners
+
+**Category:** Unslop / Shape
+
+**What it does (plain English):** Reducing oversized radii so cards/buttons look intentional, not template-default.
+
+**Best used on:** Cards, buttons, inputs, image frames
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit [PAGE], reduce radii to consistent system: [SMALL]px inputs/buttons, [MEDIUM]px cards, square where brand is sharper. Hover 150ms background change not shape morph, disable transitions under prefers-reduced-motion, tap targets at least 44px on mobile, focus rings follow new corner shape.
+
+**Watch out for:** Mixing many radii randomly — consistency is the point.
+
+**Source reel:** @theecommguy — Fifteen visual giveaways that a site was AI-built
+(11 Oct 2026)
+
+## 235 · Move beyond default Inter
+
+**Category:** Unslop / Typography
+
+**What it does (plain English):** Choosing a typeface pairing with character instead of default template font.
+
+**Best used on:** Headings especially; body stays readable
+
+**Copy-paste prompt (replace [BRACKETS]):** Replace default font on [SITE] with [HEADING FONT] headings and [BODY FONT] text, only weights used, font-display swap. Headline reveal max 250ms, disabled under prefers-reduced-motion, fluid scale on mobile without overflow, at least 16px body, clear focus states on links.
+
+**Watch out for:** Decorative fonts hurting readability or load with too many weights.
+
+**Source reel:** @theecommguy — Fifteen visual giveaways that a site was AI-built
+(11 Oct 2026)
+
+## 236 · Retire pill-shaped everything
+
+**Category:** Unslop / Shape
+
+**What it does (plain English):** Using pill buttons/badges sparingly instead of every element a capsule.
+
+**Best used on:** CTAs, tags, nav items
+
+**Copy-paste prompt (replace [BRACKETS]):** Restyle buttons on [PAGE]: primary CTA [SHAPE], secondary as underlined text links, pills only for [TAGS/FILTERS]. Hover/press feedback 150ms, instant under prefers-reduced-motion, mobile tap targets at least 44px, distinct focus outline not clipped by shape.
+
+**Watch out for:** Primary and secondary actions looking equally important.
+
+**Source reel:** @theecommguy — Fifteen visual giveaways that a site was AI-built
+(11 Oct 2026)
+
+## 237 · Cut glowing effects
+
+**Category:** Unslop / Effects
+
+**What it does (plain English):** Removing neon glows that signal a generated template.
+
+**Best used on:** Dark heroes, feature cards, CTAs
+
+**Copy-paste prompt (replace [BRACKETS]):** Remove glow halos from [ELEMENTS] on [PAGE]; emphasise with [CONTRAST/SPACING/SINGLE ACCENT]. Hover lift max 200ms soft neutral shadow, removed under prefers-reduced-motion, reads clearly on mobile, glow never only indicator of focus/selection.
+
+**Watch out for:** Dark sections going flat — replace glow with hierarchy.
+
+**Source reel:** @theecommguy — Fifteen visual giveaways that a site was AI-built
+(11 Oct 2026)
+
+## 238 · Use bento grids with intent
+
+**Category:** Unslop / Layout
+
+**What it does (plain English):** Avoiding default bento feature layout unless content fits varied cells.
+
+**Best used on:** Feature sections, dashboards, portfolios
+
+**Copy-paste prompt (replace [BRACKETS]):** Rebuild feature section on [PAGE] as [ALTERNATIVE LAYOUT] unless each bento cell holds genuinely different content. Stagger entrances 150ms on scroll, all immediate under prefers-reduced-motion, single column mobile in reading order, keyboard focus follows logical order.
+
+**Watch out for:** Bento cells stuffed with filler to fill grid.
+
+**Source reel:** @theecommguy — Fifteen visual giveaways that a site was AI-built
+(11 Oct 2026)
+
+## 239 · Use frosted glass sparingly
+
+**Category:** Unslop / Effects
+
+**What it does (plain English):** Limiting backdrop-blur panels to where they aid readability over imagery.
+
+**Best used on:** Nav over photos, overlay cards
+
+**Copy-paste prompt (replace [BRACKETS]):** Keep frosted glass only on [ELEMENT] over imagery, semi-opaque fallback without backdrop-filter, enough opacity for contrast. Fade in 200ms on scroll, static under prefers-reduced-motion, test performance/readability on mid-range mobile, links focusable with visible outlines.
+
+**Watch out for:** Blur over busy images unreadable; mobile performance.
+
+**Source reel:** @theecommguy — Fifteen visual giveaways that a site was AI-built
+(11 Oct 2026)
+
+## 240 · Right-size oversized headlines
+
+**Category:** Unslop / Typography
+
+**What it does (plain English):** Scaling giant headlines to fit message instead of maximum size.
+
+**Best used on:** Heroes, section titles
+
+**Copy-paste prompt (replace [BRACKETS]):** Set headline on [SECTION] fluid between [MIN]px and [MAX]px fitting [HEADLINE TEXT] in at most [NUMBER] lines, line-height 1.05-1.15. Animate 300ms fade/rise, instant under prefers-reduced-motion, no overflow/orphan lines on mobile, real heading element for screen readers.
+
+**Watch out for:** Headlines so big CTA falls below fold on mobile.
+
+**Source reel:** @theecommguy — Fifteen visual giveaways that a site was AI-built
+(11 Oct 2026)
+
+## 241 · Drop floating 3D shapes
+
+**Category:** Unslop / Visual Design
+
+**What it does (plain English):** Removing decorative floating 3D blobs that add no meaning.
+
+**Best used on:** Hero backgrounds, empty corners
+
+**Copy-paste prompt (replace [BRACKETS]):** Remove floating 3D shapes from [SECTION], replace interest with [REAL PRODUCT IMAGE/CUSTOM ILLUSTRATION/BRAND PATTERN]. Any remaining decorative idle animation slow/subtle, fully stopped under prefers-reduced-motion, hidden/shrunk on mobile never covering text, aria-hidden.
+
+**Watch out for:** Leaving awkward empty space — rebalance layout.
+
+**Source reel:** @theecommguy — Fifteen visual giveaways that a site was AI-built
+(11 Oct 2026)
+
+## 242 · Replace generic stock photos
+
+**Category:** Unslop / Imagery
+
+**What it does (plain English):** Swapping obvious stock for real product/team/customer photos.
+
+**Best used on:** Hero, about, testimonials, features
+
+**Copy-paste prompt (replace [BRACKETS]):** Replace stock on [PAGE] with [REAL PHOTOS], consistent crops, WebP under [TARGET KB], descriptive alt text. Fade in 200ms on load, disabled under prefers-reduced-motion, mobile srcset variants, linked images have accessible names and visible focus.
+
+**Watch out for:** Using customer photos without permission.
+
+**Source reel:** @theecommguy — Fifteen visual giveaways that a site was AI-built
+(11 Oct 2026)
+
+## 243 · Keyword-rich SEO footer
+
+**Category:** Ecommerce / SEO
+
+**What it does (plain English):** Footer block with relevant keyword-rich text/links about what store sells.
+
+**Best used on:** Ecommerce homepages, category-heavy stores
+
+**Copy-paste prompt (replace [BRACKETS]):** Add SEO footer above main footer on [HOMEPAGE]: short paragraph + grouped links covering [MAIN CATEGORIES/KEYWORDS], written naturally for humans first. Link groups expandable on mobile 250ms accordion, instant under prefers-reduced-motion, tap targets 44px, real buttons aria-expanded, focus stays on toggle.
+
+**Watch out for:** Keyword stuffing / duplicate boilerplate reading as spam.
+
+**Source reel:** @theecommguy — Homepage elements that help a store sell
+(30 Aug 2026)
+
+## 244 · Social proof on the homepage
+
+**Category:** Ecommerce / Trust
+
+**What it does (plain English):** Showing real customers/community/reviews prominently to build trust.
+
+**Best used on:** Homepage hero area, below hero, product sections
+
+**Copy-paste prompt (replace [BRACKETS]):** Add social-proof strip to [LOCATION] showing [REAL PROOF] only verifiable figures/quotes. Numbers count up 400ms on scroll, final numbers immediate under prefers-reduced-motion, wraps cleanly on mobile, plain text not images of text for screen readers.
+
+**Watch out for:** Unverifiable claims like invented member counts.
+
+**Source reel:** @theecommguy — Homepage elements that help a store sell
+(30 Aug 2026)
+
+## 245 · Clear CTA above the fold
+
+**Category:** Ecommerce / Conversion
+
+**What it does (plain English):** One obvious next action visible immediately on landing.
+
+**Best used on:** Homepage hero, landing pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Redesign hero on [PAGE] so [PRIMARY ACTION] visible without scrolling on desktop and 390px mobile, one primary button [BUTTON TEXT], no competing equal actions. 200ms hover/press, instant under prefers-reduced-motion, button at least 48px mobile, early in focus order with strong focus ring.
+
+**Watch out for:** Three competing CTAs diluting main action.
+
+**Source reel:** @theecommguy — Homepage elements that help a store sell
+(30 Aug 2026)
+
+## 246 · Bestsellers up top
+
+**Category:** Ecommerce
+
+**What it does (plain English):** Leading homepage with proven best-sellers instead of only new arrivals.
+
+**Best used on:** Store homepages, collection landings
+
+**Copy-paste prompt (replace [BRACKETS]):** Add bestsellers section near top of [HOMEPAGE]: [NUMBER] proven products image/name/price/rating linking to product pages. Cards 200ms staggered fade on scroll, instant under prefers-reduced-motion, swipeable row or 2-column grid mobile large tap targets, each card single clear link accessible name visible focus.
+
+**Watch out for:** Calling products bestsellers without sales data.
+
+**Source reel:** @theecommguy — Homepage elements that help a store sell
+(30 Aug 2026)
+
+## 247 · Front layers are lighter
+
+**Category:** @charles.unemployed — Dark Mode
+
+**What it does (plain English):** In dark mode, surfaces in front get lighter backgrounds, creating depth without mainly shadows.
+
+**Best used on:** App shells, dashboards, settings, cards
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply dark-mode elevation to [PAGE/APP]: surface tokens for [BACKGROUND], [CARD], [POP-UP/SHEET] each foreground layer visibly lighter than behind. Animate layer changes 200ms ease-out; mobile preserve layer order/contrast at 360px; focus rings visible on every surface; prefers-reduced-motion instant switch.
+
+**Watch out for:** Steps too subtle, or so large cards look washed out.
+
+**Source reel:** @charles.unemployed — Dark-mode depth through lighter foreground layers
+(13 Dec 2026)
+
+## 248 · Darkest page background
+
+**Category:** @charles.unemployed — Dark Mode
+
+**What it does (plain English):** Base page/app background is darkest layer in hierarchy.
+
+**Best used on:** Page backgrounds, app canvases
+
+**Copy-paste prompt (replace [BRACKETS]):** Set dark-mode background of [PAGE] to darkest token [BACKGROUND COLOR], reserve lighter greys for content on top. Transition 250ms; mobile check contrast in bright light; focus visible on darkest surface; disable transition under prefers-reduced-motion.
+
+**Watch out for:** Pure black everywhere harsh edges; keep token consistent.
+
+**Source reel:** @charles.unemployed — Dark-mode depth through lighter foreground layers
+(13 Dec 2026)
+
+## 249 · Cards one step lighter
+
+**Category:** @charles.unemployed — Dark Mode
+
+**What it does (plain English):** Cards/grouped content one lightness step above background read as raised.
+
+**Best used on:** Cards, grouped lists, panels
+
+**Copy-paste prompt (replace [BRACKETS]):** Style [CARD/GROUPED LIST] dark mode one clear step lighter than [PAGE BACKGROUND] token [CARD COLOR]. 180ms ease-out transition theme/hover; mobile padding/tap targets 44px; focus-within visible; remove transitions under prefers-reduced-motion.
+
+**Watch out for:** Nested cards need another step lighter.
+
+**Source reel:** @charles.unemployed — Dark-mode depth through lighter foreground layers
+(13 Dec 2026)
+
+## 250 · Pop-ups and sheets are lightest
+
+**Category:** @charles.unemployed — Dark Mode
+
+**What it does (plain English):** Dialogs/pop-ups/bottom sheets closest to user get lightest background.
+
+**Best used on:** Modals, popovers, bottom sheets, menus
+
+**Copy-paste prompt (replace [BRACKETS]):** Give [MODAL/SHEET/MENU] lightest dark token [OVERLAY COLOR] brighter than cards beneath. Entry 220ms fade-rise exit 160ms; mobile bottom sheet safe-area padding; trap focus, visible ring, return focus on close; reduced-motion instant no movement.
+
+**Watch out for:** Too light looks like light mode; keep text contrast.
+
+**Source reel:** @charles.unemployed — Dark-mode depth through lighter foreground layers
+(13 Dec 2026)
+
+## 251 · Do not simply invert light mode
+
+**Category:** @charles.unemployed — Dark Mode
+
+**What it does (plain English):** Dark mode rebuilt by re-mapping lightness by depth, not flipping colors.
+
+**Best used on:** Theme systems, token audits, AI UIs
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit dark theme of [SITE/APP], rebuild by elevation: list surfaces [COMPONENT LIST], rank by forwardness, assign progressively lighter backgrounds page to card to pop-up. Cross-fade 300ms; verify 360px hierarchy; focus distinct both themes; instant under prefers-reduced-motion.
+
+**Watch out for:** Brand/accent colors need separate dark values.
+
+**Source reel:** @charles.unemployed — Dark-mode depth through lighter foreground layers
+(13 Dec 2026)
+
+## 252 · Metaphorical light-source consistency
+
+**Category:** @charles.unemployed — Dark Mode
+
+**What it does (plain English):** Higher elements closer to imaginary light source, brightness increases with elevation.
+
+**Best used on:** Design systems, multi-layer interfaces
+
+**Copy-paste prompt (replace [BRACKETS]):** Create elevation scale for [DESIGN SYSTEM]: each step [LEVEL 0] to [LEVEL 3 DIALOG] brighter than last, document tokens, animate level changes 200ms. Mobile collapse decorative layers before brightness order; focus rings above surface; reduced-motion no elevation animation.
+
+**Watch out for:** Heavy drop shadows in dark mode look muddy.
+
+**Source reel:** @charles.unemployed — Dark-mode depth through lighter foreground layers
+(13 Dec 2026)
+
+## 253 · Grouped settings-list hierarchy
+
+**Category:** @charles.unemployed — Dark Mode
+
+**What it does (plain English):** Settings screen: dark page, lighter grouped rows, lightest pop-up.
+
+**Best used on:** Settings, account, preference panels
+
+**Copy-paste prompt (replace [BRACKETS]):** Build dark [SETTINGS/ACCOUNT] screen for [APP]: page darkest, groups lighter rounded cards, confirmation pop-up lightest. Group expansion 200ms ease-out; mobile full-width groups 44px rows; focus visible on card; disable expansion under prefers-reduced-motion.
+
+**Watch out for:** Strong row dividers fight layered-surface effect.
+
+**Source reel:** @charles.unemployed — Dark-mode depth through lighter foreground layers
+(13 Dec 2026)
+
+## 254 · Pick one base font size
+
+**Category:** @charles.unemployed — Typography
+
+**What it does (plain English):** Every text size derived from single base instead of guessed individually.
+
+**Best used on:** Websites, apps, design systems, landings
+
+**Copy-paste prompt (replace [BRACKETS]):** Set type system for [SITE/APP] from base [BASE SIZE e.g. 16px] body, derive every heading/label/caption — no arbitrary sizes. Breakpoint transitions 200ms; mobile body at base or larger; focus ring visible every size; disable transitions under prefers-reduced-motion.
+
+**Watch out for:** One-off sizes creeping via components; enforce tokens.
+
+**Source reel:** @charles.unemployed — A type scale derived from one base size
+(16 Dec 2026)
+
+## 255 · Scale up by multiplying by 1.5
+
+**Category:** @charles.unemployed — Typography
+
+**What it does (plain English):** Each larger step previous x1.5, clearly separated headings.
+
+**Best used on:** Headings, hero text, section titles
+
+**Copy-paste prompt (replace [BRACKETS]):** Generate heading sizes for [PAGE] from [BASE SIZE] x1.5 each step (16 body, 24 subheading, 36 headline) applied to [HEADING ELEMENTS]. Responsive change 250ms; mobile cap largest step wrap cleanly 360px; heading links visible focus; remove transitions reduced-motion.
+
+**Watch out for:** 1.5 grows fast; display sizes may need exception.
+
+**Source reel:** @charles.unemployed — A type scale derived from one base size
+(16 Dec 2026)
+
+## 256 · Scale down by dividing by 1.2
+
+**Category:** @charles.unemployed — Typography
+
+**What it does (plain English):** Smaller text steps down gently /1.2, captions/metadata readable.
+
+**Best used on:** Captions, metadata, labels, footnotes
+
+**Copy-paste prompt (replace [BRACKETS]):** Derive small sizes for [PAGE] dividing [BASE SIZE] by 1.2 per step (16 to ~13 to ~11) for [CAPTIONS/METADATA/LABELS]. Transitions 180ms; mobile essential info never below smallest step; small interactive text focus ring + 44px tap; honor reduced-motion.
+
+**Watch out for:** Smallest step metadata only, not body/labels.
+
+**Source reel:** @charles.unemployed — A type scale derived from one base size
+(16 Dec 2026)
+
+## 257 · Five-step scale: 11 / 13 / 16 / 24 / 36
+
+**Category:** @charles.unemployed — Typography
+
+**What it does (plain English):** Five balanced sizes easy to tell apart at a glance.
+
+**Best used on:** Cards, articles, product pages, content layouts
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply five-step scale to [LAYOUT]: 11px [FINE PRINT], 13px [METADATA], 16px [BODY], 24px [SUBHEADING], 36px [HEADLINE], only these five. Layout change 220ms; mobile same steps headlines wrap not shrink below 24px; visible focus; disable animation reduced-motion.
+
+**Watch out for:** Adjacent steps interchangeable = hierarchy needs weight/spacing fix.
+
+**Source reel:** @charles.unemployed — A type scale derived from one base size
+(16 Dec 2026)
+
+## 258 · Headline line-height at 110%
+
+**Category:** @charles.unemployed — Typography
+
+**What it does (plain English):** Large headlines tight 110% leading read as one block.
+
+**Best used on:** Hero headlines, article/section titles
+
+**Copy-paste prompt (replace [BRACKETS]):** Set [HEADLINE] [HEADLINE SIZE] line-height 110%, check 2-3 line wraps. Reveal 300ms fade-rise; mobile descenders/ascenders never collide 360px; headline link focus ring offset; no movement reduced-motion.
+
+**Watch out for:** Tall-ascender fonts/scripts may need more than 110%.
+
+**Source reel:** @charles.unemployed — A type scale derived from one base size
+(16 Dec 2026)
+
+## 259 · Subheading line-height at 130%
+
+**Category:** @charles.unemployed — Typography
+
+**What it does (plain English):** Subheadings between headline tightness and body looseness at 130%.
+
+**Best used on:** Subheadings, standfirsts, card titles
+
+**Copy-paste prompt (replace [BRACKETS]):** Style [SUBHEADING] [SUBHEADING SIZE] line-height 130% between 110% headline and 160% body on [PAGE]. Reveal 250ms ease-out; mobile readable measure avoid orphan words; subheading links focusable; remove reveal reduced-motion.
+
+**Watch out for:** Body leading on subheadings disconnects from headings.
+
+**Source reel:** @charles.unemployed — A type scale derived from one base size
+(16 Dec 2026)
+
+## 260 · Body line-height at 160%
+
+**Category:** @charles.unemployed — Typography
+
+**What it does (plain English):** Body text generous 160% leading for comfortable reading.
+
+**Best used on:** Paragraphs, articles, descriptions, help
+
+**Copy-paste prompt (replace [BRACKETS]):** Set body on [PAGE] [BASE SIZE] line-height 160%, max line length [65-75 CHARACTERS]. Reveal 200ms if needed; mobile keep 160% margins at least 16px; inline links distinguishable beyond color strong focus ring; honor reduced-motion.
+
+**Watch out for:** 160% wastes space in dense tables/menus.
+
+**Source reel:** @charles.unemployed — A type scale derived from one base size
+(16 Dec 2026)
+
+## 261 · Hierarchy you can tell apart instantly
+
+**Category:** @charles.unemployed — Typography
+
+**What it does (plain English):** Scale applied to card makes title/metadata/body instantly distinguishable — the test.
+
+**Best used on:** Content cards, listings, articles, dashboards
+
+**Copy-paste prompt (replace [BRACKETS]):** Rebuild [CONTENT CARD] only type scale: [TITLE] 24/36px, [METADATA] 13/11px, [BODY] 16px 160% leading, check each level at a glance. Hover lift 180ms; mobile stack without shrinking body; logical focus order visible ring; disable hover reduced-motion.
+
+**Watch out for:** Size alone insufficient; weight/color/spacing reinforce.
+
+**Source reel:** @charles.unemployed — A type scale derived from one base size
+(16 Dec 2026)
+
+## 262 · Line-and-wash seascape footer
+
+**Category:** @charles.unemployed — Footer Design
+
+**What it does (plain English):** Blue line-and-wash beach illustration calm airy closing scene.
+
+**Best used on:** Travel, wellness, hospitality, coastal brands
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer for [SITE] wide line-and-wash [COASTAL SCENE] layered [BLUE PALETTE] behind links. Fade in 350ms viewport entry; mobile simpler band crop links readable 360px; focus rings visible over artwork; static under prefers-reduced-motion.
+
+**Watch out for:** Pale wash behind small links fails contrast; scrim link area.
+
+**Source reel:** @charles.unemployed — Eight illustrated footer styles worth scrolling for
+(14 Dec 2026)
+
+## 263 · Long-exposure light-trail footer
+
+**Category:** @charles.unemployed — Footer Design
+
+**What it does (plain English):** Circular light trails around central subject one clear focal point.
+
+**Best used on:** Portfolios, photography, night/event brands
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer for [SITE] long-exposure [CENTRAL SUBJECT] circled by light trails framing [LOGO/CTA]. Reveal 400ms fade scroll; mobile portrait crop subject/trails intact; links darkened band visible focus; disable reveal reduced-motion.
+
+**Watch out for:** Busy trails behind text destroy legibility.
+
+**Source reel:** @charles.unemployed — Eight illustrated footer styles worth scrolling for
+(14 Dec 2026)
+
+## 264 · Mega footer with load-bearing illustration
+
+**Category:** @charles.unemployed — Footer Design
+
+**What it does (plain English):** Large illustrated scene playfully mirrors weight of many footer links.
+
+**Best used on:** Marketplaces, travel, logistics, link-heavy sites
+
+**Copy-paste prompt (replace [BRACKETS]):** Mega footer for [SITE] [LINK COLUMNS] above wide illustration [CARRIERS/JOURNEY SCENE] visually carrying link load. Columns 250ms staggered fade; mobile accordions above shortened band; every link focusable visible focus; remove stagger reduced-motion.
+
+**Watch out for:** Links still need grouping/headings.
+
+**Source reel:** @charles.unemployed — Eight illustrated footer styles worth scrolling for
+(14 Dec 2026)
+
+## 265 · Single accent-color glow footer
+
+**Category:** @charles.unemployed — Footer Design
+
+**What it does (plain English):** One accent glow on dark scene only color, eye goes straight there.
+
+**Best used on:** Dark brands, launches, cinematic pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Dark footer for [SITE] single [ACCENT COLOR] glow on [FOCAL OBJECT] only saturated color, [PRIMARY CTA] beside it. Glow fade in 350ms then hold still; mobile glow+CTA first footer viewport; CTA focus contrasts dark+glow; static reduced-motion.
+
+**Watch out for:** Second accent breaks single focal point.
+
+**Source reel:** @charles.unemployed — Eight illustrated footer styles worth scrolling for
+(14 Dec 2026)
+
+## 266 · Symmetrical pen-and-ink footer
+
+**Category:** @charles.unemployed — Footer Design
+
+**What it does (plain English):** Symmetrical pen-and-ink illustration balanced composed ending.
+
+**Best used on:** Editorial, heritage, outdoor, craft brands
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer for [SITE] symmetrical pen-and-ink [MOUNTAIN/TOWN SCENE] centered behind/below links fine line [INK COLOR]. Fade 300ms scroll; mobile scale without cropping symmetry; links plain band clear focus; static reduced-motion.
+
+**Watch out for:** Fine detail mush at small sizes; simplify mobile.
+
+**Source reel:** @charles.unemployed — Eight illustrated footer styles worth scrolling for
+(14 Dec 2026)
+
+## 267 · Blue-hour cinematic footer
+
+**Category:** @charles.unemployed — Footer Design
+
+**What it does (plain English):** Figure by water at blue hour quiet story-like cinematic mood.
+
+**Best used on:** Storytelling, games, film, premium portfolios
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer for [SITE] blue-hour [SOLITARY FIGURE] beside [WATER/LANDSCAPE] deep blues, links calm lower band. Cross-fade 400ms entry; mobile vertical crop figure/horizon; link contrast/focus over dark; disable fade reduced-motion.
+
+**Watch out for:** Mood image must not slow page; compress lazy-load.
+
+**Source reel:** @charles.unemployed — Eight illustrated footer styles worth scrolling for
+(14 Dec 2026)
+
+## 268 · Engraving-style footer
+
+**Category:** @charles.unemployed — Footer Design
+
+**What it does (plain English):** Engraved scene vintage print texture cross-hatched shading.
+
+**Best used on:** Heritage, transport, publishing, seasonal
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer for [SITE] engraving-style [TRAIN/VEHICLE] in [LANDSCAPE] cross-hatching limited [INK/PAPER] palette beneath link columns. Reveal 300ms scroll; mobile simplified bolder lines no moire; links off artwork/paper band visible focus; honor reduced-motion.
+
+**Watch out for:** Dense hatching behind text vibrates; separate bands.
+
+**Source reel:** @charles.unemployed — Eight illustrated footer styles worth scrolling for
+(14 Dec 2026)
+
+## 269 · Film-grain monochrome footer
+
+**Category:** @charles.unemployed — Footer Design
+
+**What it does (plain English):** Black-white grainy subject in mist raw photographic energy.
+
+**Best used on:** Fashion, sport, wildlife, bold editorial
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer for [SITE] full-bleed B/W film-grain [SUBJECT IN MOTION] in mist, links darkest calmest area. Fade 350ms entry; mobile crop motion direction links not covering subject; white text/focus contrast over grain; static reduced-motion.
+
+**Watch out for:** Grain plus small text legibility trap; test actual size.
+
+**Source reel:** @charles.unemployed — Eight illustrated footer styles worth scrolling for
+(14 Dec 2026)
+
+## 270 · Oversized wordmark footer
+
+**Category:** @arshan.adili — Footers
+
+**What it does (plain English):** Brand name huge across footer width memorable brand stamp.
+
+**Best used on:** Landings, portfolios/agencies, app marketing
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer for [BRAND] wordmark spans nearly full container clamp() scaling cropped slightly baseline [BRAND COLOR] on [BACKGROUND]. Reveal translateY(12px) to 0 opacity 300ms ease-out viewport, disabled reduced-motion. Mobile one line no horizontal scroll, legal links above normal size, logo link visible focus ring.
+
+**Watch out for:** Giant type pushing legal/contact links or overflow.
+
+**Source reel:** @arshan.adili — Footers that build trust at the end of a page
+(15 Dec 2026)
+
+## 271 · Final big download / CTA button in footer
+
+**Category:** @arshan.adili — Footers
+
+**What it does (plain English):** One last large unmissable conversion action at page bottom.
+
+**Best used on:** App landings, SaaS, product pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer CTA block for [PRODUCT] headline [HEADLINE] one large pill [CTA LABEL] to [URL] min 56px tall. Hover/active scale 1.02/0.98 180ms, remove scale reduced-motion. Mobile full-width padding tap at least 48px, clear focus outline offset.
+
+**Watch out for:** One CTA only — competing buttons dilute decision.
+
+**Source reel:** @arshan.adili — Footers that build trust at the end of a page
+(15 Dec 2026)
+
+## 272 · City + live local time in footer
+
+**Category:** @arshan.adili — Footers
+
+**What it does (plain English):** Where team based + current local time feels real reachable.
+
+**Best used on:** Agencies, studios, freelancers, remote teams
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer [BRAND] show '[CITY, COUNTRY] — [HH:MM] local time' Intl.DateTimeFormat timeZone [IANA TIMEZONE] update 30s no layout shift tabular numbers. Fade 200ms first render, none reduced-motion. Mobile stack under columns text at least 14px, contact link visible focus.
+
+**Watch out for:** Wrong timezone destroys trust.
+
+**Source reel:** @arshan.adili — Footers that build trust at the end of a page
+(15 Dec 2026)
+
+## 273 · One-line who-made-it credit
+
+**Category:** @arshan.adili — Footers
+
+**What it does (plain English):** Short human maker line replaces generic corporate filler.
+
+**Best used on:** Indie apps, small brands, cafes, creator products
+
+**Copy-paste prompt (replace [BRACKETS]):** One-line maker credit [BRAND] footer '[HUMAN LINE]' warm tone near copyright. Opacity 0-1 250ms scroll view, instant reduced-motion. Mobile wrap max two lines contrast AA, profile links focus underlines/rings.
+
+**Watch out for:** Vague lines read template filler; be specific.
+
+**Source reel:** @arshan.adili — Footers that build trust at the end of a page
+(15 Dec 2026)
+
+## 274 · Clear link columns
+
+**Category:** @arshan.adili — Footers
+
+**What it does (plain English):** Labelled link columns scan Product/Company/Legal instantly.
+
+**Best used on:** Multi-page marketing, SaaS, ecommerce
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer link columns [BRAND] headings [PRODUCT/COMPANY/RESOURCES/LEGAL] 4-6 links each left-aligned generous leading. Hover color/underline 150ms, instant reduced-motion. Mobile 2-column then single, tap targets 44px, distinct focus style every link.
+
+**Watch out for:** Overfull columns look SEO spam; curate.
+
+**Source reel:** @arshan.adili — Footers that build trust at the end of a page
+(15 Dec 2026)
+
+## 275 · One-box email signup
+
+**Category:** @arshan.adili — Footers
+
+**What it does (plain English):** Single email field + button captures subscribers near-zero friction.
+
+**Best used on:** Newsletters, waitlists, content brands
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer newsletter [BRAND]: headline [PROMISE], one email input visible label not placeholder-only, submit [LABEL]. Inline success/error 200ms fade/slide, disabled reduced-motion; validate blur/submit. Mobile stack input full-width button type=email autocomplete, strong focus rings.
+
+**Watch out for:** State frequency/privacy; placeholder not only label.
+
+**Source reel:** @arshan.adili — Footers that build trust at the end of a page
+(15 Dec 2026)
+
+## 276 · Footer that rises from under the page
+
+**Category:** @arshan.adili — Footers
+
+**What it does (plain English):** Footer revealed uncovered beneath main content premium curtain effect.
+
+**Best used on:** Award landings, portfolios, launches
+
+**Copy-paste prompt (replace [BRACKETS]):** Reveal footer [BRAND]: content solid background higher z-index bottom shadow; footer sticky bottom-0 height [FOOTER HEIGHT] revealed scrolling away. Fade within 300ms remove parallax reduced-motion. Mobile if footer taller than viewport static fallback; links keyboard logical visible focus never trapped.
+
+**Watch out for:** Tall footers break mobile; static fallback required.
+
+**Source reel:** @arshan.adili — Footers that build trust at the end of a page
+(15 Dec 2026)
+
+## 277 · Main button in thumb reach at the bottom
+
+**Category:** @arshan.adili — App UI / Buttons
+
+**What it does (plain English):** Primary action bottom bar where thumbs naturally rest.
+
+**Best used on:** Mobile flows, checkout, onboarding, booking
+
+**Copy-paste prompt (replace [BRACKETS]):** For [SCREEN] in [APP] primary button [LABEL] sticky bottom bar safe-area padding full-width margins at least 52px. Press scale 0.98 150ms remove reduced-motion. Mobile content scrolls clear bar bottom padding, clear focus ring keyboard/switch.
+
+**Watch out for:** Covering content/system gestures; safe-area insets.
+
+**Source reel:** @arshan.adili — Ten small app-UI decisions that feel premium
+(14 Dec 2026)
+
+## 278 · Button labels that say what happens
+
+**Category:** @arshan.adili — App UI / Buttons
+
+**What it does (plain English):** Verb labels confirm exact outcome instead of vague OK.
+
+**Best used on:** Dialogs, forms, settings, destructive confirms
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit buttons [APP/FLOW] rename vague: '[VERB + OBJECT]' instead OK/Yes, '[Cancel]' secondary. Dialog animation 200ms ease-out instant reduced-motion. Mobile labels wrap/stack not truncate, focus rings logical tab order safe action first destructive.
+
+**Watch out for:** Localization length; don't truncate meaning.
+
+**Source reel:** @arshan.adili — Ten small app-UI decisions that feel premium
+(14 Dec 2026)
+
+## 279 · One main button per screen
+
+**Category:** @arshan.adili — App UI / Buttons
+
+**What it does (plain English):** Single dominant primary action next step obvious.
+
+**Best used on:** Onboarding, paywalls, forms, empty states
+
+**Copy-paste prompt (replace [BRACKETS]):** Redesign [SCREEN] [APP] only [PRIMARY ACTION] filled primary; demote [SECONDARY] text/ghost lower weight. Transitions 150-200ms none reduced-motion beyond color. Mobile primary first/full-width secondary tap 44px, focus order visual priority visible focus.
+
+**Watch out for:** Equal choices exception — don't fake hierarchy.
+
+**Source reel:** @arshan.adili — Ten small app-UI decisions that feel premium
+(14 Dec 2026)
+
+## 280 · Visible step indicator (Step 1 of 3)
+
+**Category:** @arshan.adili — App UI / UX
+
+**What it does (plain English):** Progress through multi-step flow how much left.
+
+**Best used on:** Signup, checkout, wizards, surveys
+
+**Copy-paste prompt (replace [BRACKETS]):** Progress header [FLOW] [APP]: 'Step [N] of [TOTAL]' thin bar fill [N/TOTAL]%. Animate width 300ms ease-out step change instant reduced-motion. Mobile pinned under app bar tap targets intact, aria-valuenow/label, Back/Continue focusable visible rings.
+
+**Watch out for:** Honest step counts; surprise steps break trust.
+
+**Source reel:** @arshan.adili — Ten small app-UI decisions that feel premium
+(14 Dec 2026)
+
+## 281 · Price anchored at bottom near CTA
+
+**Category:** @arshan.adili — App UI / UX
+
+**What it does (plain English):** Total price beside bottom action cost+commitment together.
+
+**Best used on:** Booking, checkout, paywalls, product detail
+
+**Copy-paste prompt (replace [BRACKETS]):** On [SCREEN] [APP] sticky bottom bar '[TOTAL PRICE] [PERIOD/TAX NOTE]' left [CTA LABEL] right. Options change cross-fade price 200ms tabular numbers instant reduced-motion. Mobile stack price above full-width button, announce changes screen readers, focus on CTA.
+
+**Watch out for:** Show real total fees/taxes; teaser price backfires.
+
+**Source reel:** @arshan.adili — Ten small app-UI decisions that feel premium
+(14 Dec 2026)
+
+## 282 · Use standard/native date picker
+
+**Category:** @arshan.adili — App UI / Forms
+
+**What it does (plain English):** Platform picker people know instead custom calendar.
+
+**Best used on:** Booking, scheduling, DOB, delivery forms
+
+**Copy-paste prompt (replace [BRACKETS]):** Replace custom date [FORM] native date input/platform picker [DATE PURPOSE] visible label format hint [FORMAT]. Custom sheet max 250ms removed reduced-motion. Mobile picker not obscured keyboard, input font at least 16px prevent iOS zoom, focus ring error aria-describedby.
+
+**Watch out for:** Validate range; show chosen date plain language.
+
+**Source reel:** @arshan.adili — Ten small app-UI decisions that feel premium
+(14 Dec 2026)
+
+## 283 · Grey out locked items instead of hiding
+
+**Category:** @arshan.adili — App UI / UX
+
+**What it does (plain English):** Locked/premium muted visible what exists/what unlocks.
+
+**Best used on:** Freemium, feature lists, settings, libraries
+
+**Copy-paste prompt (replace [BRACKETS]):** In [APP] [LIST/SCREEN] locked [ITEMS] visible muted reduced opacity lock icon '[UNLOCK LABEL]' tapping explains unlock. Unlock opacity/color 300ms instant reduced-motion. Mobile locked rows at least 48px tappable explanation, icon+text not color alone, unlock keyboard focusable aria-disabled truly disabled.
+
+**Watch out for:** Too grey fails contrast/looks broken.
+
+**Source reel:** @arshan.adili — Ten small app-UI decisions that feel premium
+(14 Dec 2026)
+
+## 284 · Preview before posting/publishing
+
+**Category:** @arshan.adili — App UI / UX
+
+**What it does (plain English):** See exactly how post/listing appears before commit.
+
+**Best used on:** Social posting, listings, profiles, email campaigns
+
+**Copy-paste prompt (replace [BRACKETS]):** Preview step [CREATE FLOW] [APP] [POST/LISTING] exactly as others see, [EDIT] and [PUBLISH]. Transition 250ms fade/slide instant reduced-motion. Mobile true device width, Publish bottom thumb zone, focus preview heading entry return Edit, focus rings throughout.
+
+**Watch out for:** Preview must match real rendering.
+
+**Source reel:** @arshan.adili — Ten small app-UI decisions that feel premium
+(14 Dec 2026)
+
+## 285 · Live results as user types
+
+**Category:** @arshan.adili — App UI / Search
+
+**What it does (plain English):** Search/filter updates instantly instead waiting submit.
+
+**Best used on:** Search, filters, username check, calculators
+
+**Copy-paste prompt (replace [BRACKETS]):** Make [SEARCH/FILTER] [APP] live typing debounced ~200ms subtle 150ms fade changed results clear empty '[NO RESULTS]'. Disable animation reduced-motion reserve space/skeletons no jumping. Mobile input visible above keyboard inputmode/search, aria-live result counts, focus rows without stealing input focus.
+
+**Watch out for:** Debounce/cancel stale; never move focus/scroll typing.
+
+**Source reel:** @arshan.adili — Ten small app-UI decisions that feel premium
+(14 Dec 2026)
+
+## 286 · Make whole row tappable
+
+**Category:** @arshan.adili — App UI / Components
+
+**What it does (plain English):** Tap target entire list row not small chevron.
+
+**Best used on:** Settings, menus, message/product lists, nav rows
+
+**Copy-paste prompt (replace [BRACKETS]):** In [APP] [LIST] each entire row one link/button min height 52px title [TITLE] subtitle [SUBTITLE] trailing chevron. Pressed background 150ms no scale reduced-motion. Mobile nested actions separate targets spacing, full-row focus outline keyboard.
+
+**Watch out for:** Nested interactive inside row invalid/confusing.
+
+**Source reel:** @arshan.adili — Ten small app-UI decisions that feel premium
+(14 Dec 2026)
+
+## 287 · Drop label above title
+
+**Category:** @arshan.adili — Home Screen / Typography
+
+**What it does (plain English):** Remove eyebrow/kicker above hero title when adds no information.
+
+**Best used on:** App homes, landing heroes, onboarding
+
+**Copy-paste prompt (replace [BRACKETS]):** On [APP] home hero remove eyebrow above [TITLE] title leads tighten top spacing hierarchy size/weight. Fold info into [SUBTITLE] if carried. Entrance fade 250ms removed reduced-motion. Mobile title clears status/app bar, single h1 semantic, hero CTA focus unaffected.
+
+**Watch out for:** Keep eyebrows carrying real context.
+
+**Source reel:** @arshan.adili — Fixing a generic-looking app home screen
+(12 Dec 2026)
+
+## 288 · Cut fluff text that doesn't explain app
+
+**Category:** @arshan.adili — Home Screen / Copy
+
+**What it does (plain English):** Delete vague marketing keeping what product does.
+
+**Best used on:** Home heroes, store screenshots, landings
+
+**Copy-paste prompt (replace [BRACKETS]):** Rewrite [APP] hero: title [TITLE], one sentence [WHAT IT DOES + FOR WHOM], delete filler. Title+sentence+CTA only. Entrance 300ms fade/stagger instant reduced-motion. Mobile value prop above fold body at least 16px, CTA focus rings.
+
+**Watch out for:** Don't cut proof/specifics, only empty adjectives.
+
+**Source reel:** @arshan.adili — Fixing a generic-looking app home screen
+(12 Dec 2026)
+
+## 289 · Swap default font
+
+**Category:** @arshan.adili — Home Screen / Typography
+
+**What it does (plain English):** Replace framework-default typeface deliberate brand font.
+
+**Best used on:** Template/AI-built apps/sites
+
+**Copy-paste prompt (replace [BRACKETS]):** Replace default font [APP] [BRAND FONT] headings [BODY FONT] UI, font-display swap subset weights. Avoid layout shift fallback metrics; swap fade max 200ms none reduced-motion. Mobile legibility 14-16px tabular numbers prices/stats, focus outlines clear.
+
+**Watch out for:** Licensing/performance; two weights beat six.
+
+**Source reel:** @arshan.adili — Fixing a generic-looking app home screen
+(12 Dec 2026)
+
+## 290 · Maximum three text sizes per screen
+
+**Category:** @arshan.adili — Home Screen / Typography
+
+**What it does (plain English):** Three type sizes hierarchy weight/color not size chaos.
+
+**Best used on:** Homes, dashboards, cards, onboarding
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit [SCREEN] [APP] consolidate three sizes [TITLE]/[BODY]/[CAPTION] weight/color sub-hierarchy. Production respects reduced-motion. Mobile smallest at least 12px preferably 13-14, body leading at least 1.4, interactive focus not size-dependent.
+
+**Watch out for:** Data-dense may need fourth deliberate exception.
+
+**Source reel:** @arshan.adili — Fixing a generic-looking app home screen
+(12 Dec 2026)
+
+## 291 · Let best photo fill screen
+
+**Category:** @arshan.adili — Home Screen / Imagery
+
+**What it does (plain English):** Full-bleed hero photo instead small boxed image instant quality.
+
+**Best used on:** Travel, food, property, fitness, lifestyle apps
+
+**Copy-paste prompt (replace [BRACKETS]):** Make [APP] home hero full-bleed [PHOTO SUBJECT] object-fit cover gradient scrim text contrast title/CTA lower third. Optional scale 1.05 to 1 400ms load static reduced-motion. Mobile responsive srcset crop, text AA over scrim, button focus rings visible photo.
+
+**Watch out for:** Image weight/focal point; compress test crops.
+
+**Source reel:** @arshan.adili — Fixing a generic-looking app home screen
+(12 Dec 2026)
+
+## 292 · Spread title, text, and button out
+
+**Category:** @arshan.adili — Home Screen / Layout
+
+**What it does (plain English):** Deliberate vertical spacing hero elements not clustered.
+
+**Best used on:** Home heroes, onboarding, paywalls, empty states
+
+**Copy-paste prompt (replace [BRACKETS]):** Re-space [APP] hero title [TITLE] top, text [SUBTITLE] generous gap, CTA [LABEL] anchored lower breathing room spacing scale 24/32/48. Stagger 250-350ms instant reduced-motion. Mobile CTA thumb reach content on-screen short viewports, focus order visual order.
+
+**Watch out for:** Flexible gaps survive small phones.
+
+**Source reel:** @arshan.adili — Fixing a generic-looking app home screen
+(12 Dec 2026)
+
+## 293 · Keep tab bar simple
+
+**Category:** @arshan.adili — Home Screen / Navigation
+
+**What it does (plain English):** Few clearly labelled tabs familiar icons.
+
+**Best used on:** Mobile apps 3-5 sections
+
+**Copy-paste prompt (replace [BRACKETS]):** Simplify [APP] tab bar [3-5 TABS] icon+label active color+weight not color alone. Indicator 200ms instant reduced-motion. Mobile safe-area each tab at least 48px, screen-reader labels aria-current active, focus rings keyboard.
+
+**Watch out for:** Don't hide core sections in More for minimalism.
+
+**Source reel:** @arshan.adili — Fixing a generic-looking app home screen
+(12 Dec 2026)
+
+## 294 · Short launch animation
+
+**Category:** @arshan.adili — Home Screen / Motion
+
+**What it does (plain English):** Splash brief app feels fast not theatrical.
+
+**Best used on:** Mobile apps, PWAs, intro sites
+
+**Copy-paste prompt (replace [BRACKETS]):** Shorten [APP] launch max ~400ms logo fade/scale seamless home background never blocking ready content. Reduced-motion static splash no scale. Mobile splash background matches first screen no flash, focus main heading/CTA after launch focus visible.
+
+**Watch out for:** Never delay usable content for branding.
+
+**Source reel:** @arshan.adili — Fixing a generic-looking app home screen
+(12 Dec 2026)
+
+## 295 · Ease text in when screen opens
+
+**Category:** @arshan.adili — Home Screen / Motion
+
+**What it does (plain English):** Fade/slide hero text gently instead popping abruptly.
+
+**Best used on:** Homes, onboarding, landing heroes
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate [APP] hero title/subtitle/CTA fade translateY(8px to 0) stagger 60ms total max 400ms ease-out. Reduced-motion final position instantly. Mobile no layout shift/delayed CTA tappability, readable first frame, focus works during/after.
+
+**Watch out for:** Subtle beats showy.
+
+**Source reel:** @arshan.adili — Fixing a generic-looking app home screen
+(12 Dec 2026)
+
+## 296 · Let users pick backdrop/background
+
+**Category:** @arshan.adili — Home Screen / Personalization
+
+**What it does (plain English):** Selectable backgrounds home feels personal.
+
+**Best used on:** Lifestyle, travel, wellness, creator apps, dashboards
+
+**Copy-paste prompt (replace [BRACKETS]):** Backdrop picker [APP] home curated [OPTIONS] from [SETTINGS/EDIT] applied hero 300ms cross-fade persisted user. Removed reduced-motion. Mobile thumbnails at least 56px selected ring+label not color alone, contrast every option, keyboard operable focus aria-pressed/selected.
+
+**Watch out for:** Every backdrop text/CTA contrast AA; curate.
+
+**Source reel:** @arshan.adili — Fixing a generic-looking app home screen
+(12 Dec 2026)
 
