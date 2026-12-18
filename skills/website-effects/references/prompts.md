@@ -1,0 +1,4444 @@
+# Website Effects Prompt Library — 296 techniques
+
+Copy any prompt into your AI builder (Claude, Cursor, v0...). Techniques researched from Instagram Reels by @theecommguy, @charles.unemployed and @arshan.adili; summaries and prompts written for this library.
+
+## 1 · Dark-mode wipe
+
+**Category:** Transitions
+
+**What it does (plain English):** Switching theme spreads from the toggle like ink, instead of the whole page flashing.
+
+**Best used on:** Header theme toggle, any site with light/dark mode
+
+**Copy-paste prompt (replace [BRACKETS]):** When I click the theme toggle in [header], animate the new theme as a circular wipe that starts exactly at the toggle button and expands to cover the screen in about 500-700ms with a soft ease-out. Use the View Transitions API if available, with a clean instant-switch fallback. The toggle icon should morph sun/moon during the wipe. Text must stay readable at every moment and the page must not scroll, jump, or reload. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Flash of wrong theme on load; wipe starting from screen centre instead of the button.
+
+**Source reel:** @theecommguy — 10 more high-craft transitions
+(16 Dec 2026)
+
+## 2 · Number odometer
+
+**Category:** Transitions
+
+**What it does (plain English):** Stats count by rolling each digit into place like a mechanical counter, not swapping numbers.
+
+**Best used on:** Stats band, pricing, dashboard counters, cart totals
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate the numbers in [stats section] like an odometer: each digit rolls vertically into its final value, digits finish left-to-right with a tiny stagger, total duration 800-1200ms, ease-out so it settles gently. Trigger once when the section scrolls into view. Keep commas/decimals fixed in place, use tabular numbers so width never changes, and show the final value immediately if the user prefers reduced motion. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Layout shift from changing digit widths; counting again on every scroll.
+
+**Source reel:** @theecommguy — 10 more high-craft transitions
+(16 Dec 2026)
+
+## 3 · Text decode
+
+**Category:** Transitions
+
+**What it does (plain English):** Headline letters scramble through random characters, then resolve into the real words.
+
+**Best used on:** Hero headline, section titles, launch/coming-soon pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a text-decode effect to [hero headline]: on load, letters scramble through random characters and resolve left-to-right into the real headline over 900-1200ms. Keep spaces and punctuation fixed, keep the headline's final size from the first frame so nothing shifts, and run it once only. Screen readers must read the real headline once, not the scrambled text (use aria-label). Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Running on every headline; scrambling so long it delays reading the message.
+
+**Source reel:** @theecommguy — 10 more high-craft transitions
+(16 Dec 2026)
+
+## 4 · Drag lift
+
+**Category:** Transitions
+
+**What it does (plain English):** A dragged card lifts off the list, its shadow grows, and other items part to show where it will land.
+
+**Best used on:** Kanban boards, reorderable lists, playlists, task lists
+
+**Copy-paste prompt (replace [BRACKETS]):** Make items in [list/board] draggable to reorder: on pick-up the card scales to about 1.03, lifts with a deeper soft shadow, and follows the pointer with slight lag/spring. The other items smoothly part to open a gap at the drop position. On release it settles into place with a short spring, no bounce overshoot. Support keyboard reordering (focus, arrow keys, Enter to drop) and touch drag without scrolling the page. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Drag fighting with page scroll on mobile; no keyboard alternative.
+
+**Source reel:** @theecommguy — 10 more high-craft transitions
+(16 Dec 2026)
+
+## 5 · Avatar fan-out
+
+**Category:** Transitions
+
+**What it does (plain English):** A stack of overlapping profile photos spreads apart on hover to show each person.
+
+**Best used on:** Team section, testimonial/social-proof strip, 'joined by' row
+
+**Copy-paste prompt (replace [BRACKETS]):** In [social-proof row], show [5] overlapping circular avatars. On hover or keyboard focus, fan them apart smoothly (200-300ms, gentle spring) so every face is fully visible, with name/role tooltip on the hovered one. On touch devices, tapping toggles the fan. The row must reserve its full expanded width so surrounding text never moves. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Hover-only with no tap/focus path; row pushing other content sideways.
+
+**Source reel:** @theecommguy — 10 more high-craft transitions
+(16 Dec 2026)
+
+## 6 · Toast stack
+
+**Category:** Transitions
+
+**What it does (plain English):** Multiple notifications pile into a neat stack and expand on hover instead of covering the screen.
+
+**Best used on:** Form success messages, cart confirmations, app notifications
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a toast system for [site/app]: new toasts slide in at [bottom-right], older ones compress behind into a visible stack (slightly scaled and offset). Hovering or focusing the stack expands it so each toast is readable; each has a close button and auto-dismisses after 5s, pausing while hovered. Limit to 3 visible, queue the rest. Announce toasts politely to screen readers (aria-live) without stealing focus. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Toasts covering the buy/checkout button on mobile; auto-dismiss too fast to read.
+
+**Source reel:** @theecommguy — 10 more high-craft transitions
+(16 Dec 2026)
+
+## 7 · Swipe actions
+
+**Category:** Transitions
+
+**What it does (plain English):** Swiping a row sideways reveals actions (archive, delete) that stretch in behind it.
+
+**Best used on:** Inbox/message lists, cart items, admin lists on mobile
+
+**Copy-paste prompt (replace [BRACKETS]):** Add swipe actions to rows in [list]: swiping left slides the row and reveals [Archive] and [Delete] buttons that stretch/grow in behind it, snapping open past a threshold and springing closed otherwise. A full swipe can trigger the primary action only with an Undo toast. Buttons must also be reachable by tap/keyboard without swiping, and vertical scrolling must never trigger the swipe. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Hidden actions nobody discovers; accidental deletes with no undo.
+
+**Source reel:** @theecommguy — 10 more high-craft transitions
+(16 Dec 2026)
+
+## 8 · Checkmark draw
+
+**Category:** Transitions
+
+**What it does (plain English):** On success, a circle closes and the tick draws itself, confirming completion.
+
+**Best used on:** Form submit success, order confirmation, onboarding steps
+
+**Copy-paste prompt (replace [BRACKETS]):** On successful [form/order], show a success state where a circle stroke draws closed, then the checkmark draws itself inside it, total 600-800ms with ease-out, followed by the success message fading in. Replace the button content in place so the layout does not jump. Keep the message as real text for screen readers, not only the animation. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Animation replaying on every render; success shown before the server confirms.
+
+**Source reel:** @theecommguy — 10 more high-craft transitions
+(16 Dec 2026)
+
+## 9 · Carousel depth
+
+**Category:** Transitions
+
+**What it does (plain English):** Side cards in a carousel shrink and blur slightly; the centre card stays sharp and largest.
+
+**Best used on:** Testimonials, product gallery, portfolio slider
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a carousel for [testimonials/products] where the centre card is full size and sharp, side cards scale to about 0.88 and blur 2-3px with reduced opacity. Moving between cards animates 350-450ms with ease-out; support swipe, arrows, dots, and keyboard arrows. Only the centre card's links/buttons are focusable. Pause any auto-play on hover/focus and never auto-play with reduced motion. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Blur making side-card text look broken; auto-play moving while user reads.
+
+**Source reel:** @theecommguy — 10 more high-craft transitions
+(16 Dec 2026)
+
+## 10 · Delete collapse
+
+**Category:** Transitions
+
+**What it does (plain English):** Deleting a row folds it away smoothly and the list closes the gap, with Undo.
+
+**Best used on:** Cart items, saved items, admin tables, to-do lists
+
+**Copy-paste prompt (replace [BRACKETS]):** When an item in [list/cart] is deleted, fade and collapse its height to zero over 250-350ms while items below slide up to close the gap — no sudden jump. Show an Undo toast for at least 5 seconds that restores the item in its original position. Update totals/counts at the same time. If the list becomes empty, show a helpful empty state with a next action. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Deleting instantly with no undo; totals updating late or not at all.
+
+**Source reel:** @theecommguy — 10 more high-craft transitions
+(16 Dec 2026)
+
+## 11 · Toggle squash
+
+**Category:** Transitions
+
+**What it does (plain English):** A switch knob stretches as it slides, then lands round — small physical detail that feels premium.
+
+**Best used on:** Settings toggles, pricing monthly/yearly switch, filters
+
+**Copy-paste prompt (replace [BRACKETS]):** Style the toggle in [settings/pricing] so the knob stretches horizontally as it slides (squash-and-stretch) and settles back to a perfect circle at the end, 250-350ms with a soft spring, slight overshoot only. Colour of the track cross-fades at the same time. It must work as a real switch: keyboard Space/Enter, visible focus ring, aria-checked state, and a text label that does not rely on colour alone. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Overshoot so big it looks cartoonish; toggle too small to tap (min 44px target).
+
+**Source reel:** @theecommguy — 10 high-craft transitions
+(15 Dec 2026)
+
+## 12 · Hold to confirm
+
+**Category:** Transitions
+
+**What it does (plain English):** Dangerous actions need a press-and-hold; releasing early drains the progress back. Safer than a popup.
+
+**Best used on:** Delete account, cancel order, destructive admin actions
+
+**Copy-paste prompt (replace [BRACKETS]):** For [delete/cancel action], replace the confirm popup with hold-to-confirm: pressing and holding the button fills it with colour/progress over about 1.2 seconds; completing the hold triggers the action, releasing early drains the fill back smoothly and cancels. Show helper text 'Press and hold to confirm'. Provide an accessible alternative for keyboard/switch users (e.g. type-to-confirm or a standard confirm dialog). Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Using it for normal actions (annoying); no alternative for users who cannot hold.
+
+**Source reel:** @theecommguy — 10 high-craft transitions
+(15 Dec 2026)
+
+## 13 · Magnetic button
+
+**Category:** Transitions
+
+**What it does (plain English):** The main button leans toward the cursor as it approaches; the label leans a little further.
+
+**Best used on:** Hero CTA, premium landing pages (desktop only)
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a magnetic effect to the main CTA in [hero]: when the cursor comes within about 80px, the button translates toward it by up to 6-8px with spring smoothing, and the label moves slightly more for depth. On mouse-leave it springs back to centre. Desktop pointer only — disable on touch and with reduced motion. The button must stay fully clickable and never move away from the cursor. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Button dodging clicks; applying it to every button on the page.
+
+**Source reel:** @theecommguy — 10 high-craft transitions
+(15 Dec 2026)
+
+## 14 · Tab pill glide
+
+**Category:** Transitions
+
+**What it does (plain English):** The highlight pill behind tabs stretches — front edge moves first, back edge catches up.
+
+**Best used on:** Pricing tabs, category filters, dashboard tabs
+
+**Copy-paste prompt (replace [BRACKETS]):** Build tabs for [section] with a sliding pill behind the active label: when switching, the pill's leading edge moves first and the trailing edge catches up, giving a stretchy glide of 300-400ms. Content below cross-fades or slides a few px in the direction of travel. Full keyboard support: arrow keys move between tabs, focus ring visible, aria-selected correct. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Pill covering label text contrast; content height jumping between tabs.
+
+**Source reel:** @theecommguy — 10 high-craft transitions
+(15 Dec 2026)
+
+## 15 · Skeleton handoff
+
+**Category:** Transitions
+
+**What it does (plain English):** Loading placeholder shimmer itself reveals the real content — no hard swap or flash.
+
+**Best used on:** Product grids, dashboards, any data that loads after the page
+
+**Copy-paste prompt (replace [BRACKETS]):** While [products/data] load, show skeleton placeholders that match the final layout's exact sizes. When data arrives, cross-fade each skeleton into its real content (200-300ms, slight stagger) instead of a hard swap. Reserve image aspect-ratio boxes so nothing shifts. If loading takes over 3 seconds show a short status message; if it fails show a retry, not an endless shimmer. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Skeletons a different size from real content causing layout shift.
+
+**Source reel:** @theecommguy — 10 high-craft transitions
+(15 Dec 2026)
+
+## 16 · Button to progress
+
+**Category:** Transitions
+
+**What it does (plain English):** The submit button itself becomes the progress bar, then turns back with a result.
+
+**Best used on:** Checkout/pay buttons, upload, form submit
+
+**Copy-paste prompt (replace [BRACKETS]):** On submit of [form/checkout], morph the button into a progress bar: it keeps its position, label changes to [Processing...], and a fill sweeps across showing real progress if available (otherwise an indeterminate sweep). On success it shows a checkmark + [Done]; on failure it shakes lightly, returns to normal, and shows the error next to the form. Disable double-submit while processing but keep the button's size fixed so layout never moves. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Fake progress that finishes before the real action; user stuck with no error path.
+
+**Source reel:** @theecommguy — 10 high-craft transitions
+(15 Dec 2026)
+
+## 17 · Origin-aware menu
+
+**Category:** Transitions
+
+**What it does (plain English):** Menus grow out of the button you clicked, so users see where they came from.
+
+**Best used on:** Dropdowns, profile menus, mobile nav, popovers
+
+**Copy-paste prompt (replace [BRACKETS]):** Make the menu in [header/profile] origin-aware: it scales/fades in from the exact corner of the button that opened it (transform-origin at the trigger), 180-250ms ease-out, and closes back into the same point. Clicking outside or pressing Esc closes it and returns focus to the button. On mobile it becomes a full-width sheet sliding from the bottom instead. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Menu scaling from screen centre; focus lost after closing.
+
+**Source reel:** @theecommguy — 10 high-craft transitions
+(15 Dec 2026)
+
+## 18 · Search expand
+
+**Category:** Transitions
+
+**What it does (plain English):** The search icon unrolls into a full input field and slides aside, keeping context.
+
+**Best used on:** Header search, shop/catalogue search
+
+**Copy-paste prompt (replace [BRACKETS]):** In [header], show search as an icon button; clicking it expands it into a full input field (width animates 250-350ms ease-out) with the icon sliding to the left inside the field and a close (x) appearing. Auto-focus the input, Esc closes and returns focus to the icon. On mobile, expand to a full-width bar under the header. Keep the header height fixed so the page does not jump. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Expansion pushing nav items off-screen; input not focused after opening.
+
+**Source reel:** @theecommguy — 10 high-craft transitions
+(15 Dec 2026)
+
+## 19 · Velocity tilt
+
+**Category:** Transitions
+
+**What it does (plain English):** A dragged element tilts/swings based on how fast you drag it, like it has weight.
+
+**Best used on:** Draggable cards, chat bubbles, playful product cards
+
+**Copy-paste prompt (replace [BRACKETS]):** When dragging [card/bubble], tilt it based on horizontal drag velocity: fast movement tilts up to about 8-10 degrees, slowing down eases it back to level with spring physics, like a hanging sign. Rotation origin at the top centre. Cap the tilt, smooth it so it never jitters, and disable with reduced motion. Dragging must still work precisely — tilt is visual only. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Tilt making drop position hard to judge; jitter from unsmoothed velocity.
+
+**Source reel:** @theecommguy — 10 high-craft transitions
+(15 Dec 2026)
+
+## 20 · Liquid heart
+
+**Category:** Transitions
+
+**What it does (plain English):** Like/favourite heart fills like a glass of liquid, sloshes, then settles.
+
+**Best used on:** Wishlist/favourite buttons, like buttons, reactions
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate the favourite heart on [product cards]: on tap, liquid rises inside the heart outline like filling a glass, surface sloshes slightly, then settles full in brand colour over 500-700ms, with a tiny scale pop at the end. Tapping again drains it. State must be clear without animation too (filled vs outline + aria-pressed + label 'Saved'/'Save'). Keep the tap target at least 44px. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Cute animation but unclear saved state; heart too small to tap accurately.
+
+**Source reel:** @theecommguy — 10 high-craft transitions
+(15 Dec 2026)
+
+## 21 · Sticky action bar
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** The main action (Add to cart / Book / Enquire) stays visible while scrolling long pages.
+
+**Best used on:** Product pages, service pages, long landing pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a sticky action bar to [product/service page]: when the main [Add to cart / Enquire] button scrolls out of view, a slim bar slides in at [bottom on mobile / top under header on desktop] showing thumbnail, name, price, and the same action button. It hides again when the original button or footer is visible. It must not cover content (add page padding), must respect phone safe-area, and the button does exactly the same action. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Bar covering footer links or chat widget; two different prices/actions shown.
+
+**Source reel:** @theecommguy — 10 design tips for better UX/UI
+(13 Dec 2026)
+
+## 22 · One primary button
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Each screen has one obvious main action; everything else looks secondary.
+
+**Best used on:** Every page, especially hero, pricing, checkout
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit [page] so there is exactly one primary button per screen/section: solid brand colour, strongest contrast, verb-led label like [Get my quote]. All other actions become outline or text buttons. If two actions compete (e.g. Call vs WhatsApp), make the one most users should take primary and demote the other. Keep button sizes and corner radius consistent across the site. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Five equally loud buttons; primary colour also used for decoration.
+
+**Source reel:** @theecommguy — 10 design tips for better UX/UI
+(13 Dec 2026)
+
+## 23 · Total price upfront
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Show the full price including fees/delivery early — no surprises at checkout.
+
+**Best used on:** Pricing, checkout, booking, service quotes
+
+**Copy-paste prompt (replace [BRACKETS]):** On [pricing/checkout], show the total price upfront wherever a price appears: item + delivery + fees + taxes, with a small breakdown line underneath. If the total depends on options, update it live as options change and label it 'Total'. Never reveal a new mandatory charge for the first time on the final step. In the UAE context, state clearly whether VAT is included. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** 'From' prices that double at checkout; VAT status unclear.
+
+**Source reel:** @theecommguy — 10 design tips for better UX/UI
+(13 Dec 2026)
+
+## 24 · Live preview
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Users see their choices applied instantly — colour, text, design — before buying.
+
+**Best used on:** Wedding cards, logo/design services, product customisers, CV builder
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a live preview to [customiser/form]: every change (text, colour, style, photo) updates the preview instantly without a reload or 'Apply' button. Keep the preview visible while editing (sticky on desktop, collapsible on mobile). Show a realistic mockup (e.g. card on a phone) and let users zoom. Debounce heavy updates so typing stays smooth. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Preview lagging or resetting; preview hidden below the form on mobile.
+
+**Source reel:** @theecommguy — 10 design tips for better UX/UI
+(13 Dec 2026)
+
+## 25 · Forgiving search
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Search understands typos and synonyms, and never dead-ends on 'no results'.
+
+**Best used on:** Shop search, blog, help centre, directory
+
+**Copy-paste prompt (replace [BRACKETS]):** Make search on [site] forgiving: tolerate typos (fuzzy matching), understand synonyms (e.g. 'CV' = 'resume', 'logo' = 'branding'), suggest completions as the user types, and rank by relevance. On zero results, show 'Did you mean...?', closest matches, and popular categories — never a blank dead end. Show result count and keep the query editable. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Exact-match-only search; no-results page with no next step.
+
+**Source reel:** @theecommguy — 10 design tips for better UX/UI
+(13 Dec 2026)
+
+## 26 · Icons need labels
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Icons alone are guesswork — pair every icon with a short text label.
+
+**Best used on:** Navigation, toolbars, feature lists, dashboard menus
+
+**Copy-paste prompt (replace [BRACKETS]):** Review [navigation/toolbar]: every icon gets a short visible text label underneath or beside it (e.g. cart icon + 'Cart'). Keep labels to 1-2 words, same style throughout. Tooltips alone are not enough because touch users never see them. Decorative icons next to headings can stay label-free if the heading already says it. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Icon-only nav users must guess; inconsistent icon styles.
+
+**Source reel:** @theecommguy — 10 design tips for better UX/UI
+(13 Dec 2026)
+
+## 27 · Inline validation
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Form errors appear next to the field as you finish it, not after submitting everything.
+
+**Best used on:** Contact forms, checkout, signup, quote forms
+
+**Copy-paste prompt (replace [BRACKETS]):** Add inline validation to [form]: when a user leaves a field, check it immediately and show a specific message under that field ('Enter a valid UAE mobile number, e.g. 05x xxx xxxx') with a red border and icon; correct fields get a subtle green tick. Validate on blur, re-validate as they fix it, and on submit move focus to the first error with a summary at top. Never clear what the user typed. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Error only after submit; vague 'invalid input' messages; clearing the form.
+
+**Source reel:** @theecommguy — 10 design tips for better UX/UI
+(13 Dec 2026)
+
+## 28 · Address autocomplete
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Typing an address suggests full addresses; picking one fills city/area fields.
+
+**Best used on:** Checkout, delivery, booking forms (UAE areas/buildings)
+
+**Copy-paste prompt (replace [BRACKETS]):** Add address autocomplete to [checkout/delivery form]: as the user types, suggest matching addresses/areas; selecting one fills street, area, city, and emirate fields, which stay editable. Support UAE formats (building, area, landmark) since postcodes are not standard here. Always allow fully manual entry if suggestions fail, and do not block checkout on autocomplete errors. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Forcing a suggestion that does not match; postcode required in UAE.
+
+**Source reel:** @theecommguy — 10 design tips for better UX/UI
+(13 Dec 2026)
+
+## 29 · Smart defaults
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Pre-fill the most common choice so most users just confirm instead of deciding.
+
+**Best used on:** Forms, filters, booking, settings
+
+**Copy-paste prompt (replace [BRACKETS]):** Set smart defaults on [form/filters]: pre-select the most common option (e.g. country = UAE, delivery = standard, quantity = 1, date = next available), pre-fill known user details, and remember last choices. Defaults must be clearly visible and easy to change, and never pre-tick marketing consent or paid extras. Measure: most users should be able to submit changing nothing except their own details. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Pre-ticked paid extras/consent; defaults that are wrong for most users.
+
+**Source reel:** @theecommguy — 10 design tips for better UX/UI
+(13 Dec 2026)
+
+## 30 · Recently viewed
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Show items the user looked at earlier so they can jump back without searching again.
+
+**Best used on:** Shops, listings, portfolio/service pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a 'Recently viewed' strip to [shop/site]: remember the last [8] products/pages viewed (local storage for guests, account for logged-in), show them on the homepage and product pages with image, name, and price, most recent first, excluding the current item. Provide a clear/remove option. It must load instantly and not slow the page. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Showing the current item in its own strip; strip pushing main content down late (layout shift).
+
+**Source reel:** @theecommguy — 10 design tips for better UX/UI
+(13 Dec 2026)
+
+## 31 · Exploded view
+
+**Category:** Website Effects
+
+**What it does (plain English):** Scrolling pulls a product apart into labelled layers, then it snaps back together.
+
+**Best used on:** Product hero for gadgets, packaging, layered services
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a scroll-driven exploded view for [product] in [hero section]: as the user scrolls, the product image/model separates into [4-6] labelled layers that drift apart with leader lines and short labels, then reassemble at the end of the section. Pin the section during the animation, keep total scroll length under about 2 screens, and provide a static labelled diagram fallback for mobile and reduced motion. Labels must stay readable and never overlap the product. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Huge 3D files slowing load; labels unreadable on mobile; scroll hijacking.
+
+**Source reel:** @theecommguy — 10 website effects
+(7 Dec 2026)
+
+## 32 · Before / after hero
+
+**Category:** Website Effects
+
+**What it does (plain English):** Dragging a divider wipes between two versions — perfect for transformations.
+
+**Best used on:** Design/CV/photo services, renovation, makeovers, redesigns
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a before/after hero for [service]: two aligned images (before = dull/old, after = polished/new) with a draggable vertical divider; dragging wipes between them in real time. Add small 'Before'/'After' labels, start at 50%, support touch drag and keyboard arrows on the handle, and hint with a one-time gentle nudge animation. Images must be same size/crop so the wipe lines up exactly. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Misaligned images making the wipe look broken; handle too small on mobile.
+
+**Source reel:** @theecommguy — 10 website effects
+(7 Dec 2026)
+
+## 33 · Liquid distortion
+
+**Category:** Website Effects
+
+**What it does (plain English):** Sections ripple and melt into each other on scroll, then snap back sharp.
+
+**Best used on:** Creative/agency landing pages, campaign microsites
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a liquid distortion transition between [hero] and [next section]: on scroll, the boundary ripples like liquid and the outgoing section melts/distorts briefly, then everything snaps back to sharp, readable content. Keep the effect under about 600ms, never distort body text while it is being read, and disable entirely with reduced motion or on low-end devices (detect and fall back to a clean fade). Test performance — target smooth 60fps. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Distorted text hurting readability; heavy WebGL draining mobile battery.
+
+**Source reel:** @theecommguy — 10 website effects
+(7 Dec 2026)
+
+## 34 · Particle portrait
+
+**Category:** Website Effects
+
+**What it does (plain English):** A photo becomes thousands of tiny 3D points that react to the cursor.
+
+**Best used on:** About/team hero, creative portfolios, event pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Turn [portrait/hero image] into a particle portrait: sample the image into thousands of small points that form the picture, gently dispersing near the cursor and springing back when it moves away. Keep the face/subject recognisable at rest, cap particle count for performance (fewer on mobile), pause when off-screen, and show the normal photo as fallback for reduced motion / no WebGL. The real photo must still be available for accessibility (alt text). Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Unrecognisable face; fan-spinning GPU use; no fallback image.
+
+**Source reel:** @theecommguy — 10 website effects
+(7 Dec 2026)
+
+## 35 · Dither explosion
+
+**Category:** Website Effects
+
+**What it does (plain English):** An image made of tiny dots bursts into streaks of light as you scroll.
+
+**Best used on:** Campaign heroes, product launches, editorial features
+
+**Copy-paste prompt (replace [BRACKETS]):** Create a dither explosion for [hero image]: render it as tiny dots (halftone/dither style); on scroll the dots burst outward into light streaks and the section transitions to [next content], then reverses cleanly scrolling back up. Keep headline text outside the effect so it stays sharp. Provide a static image fallback for reduced motion and ensure the page is fully usable if the effect fails to load. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Effect hiding the product/message; scroll direction confusion.
+
+**Source reel:** @theecommguy — 10 website effects
+(7 Dec 2026)
+
+## 36 · Magnetic type
+
+**Category:** Website Effects
+
+**What it does (plain English):** Headline letters push away from the cursor, then spring back into place.
+
+**Best used on:** Playful hero headlines, creative/agency sites
+
+**Copy-paste prompt (replace [BRACKETS]):** Make [hero headline] magnetic type: individual letters push away from the cursor within a radius of about 100px, with spring physics so they wobble slightly and settle back into perfect alignment when the cursor leaves. The headline must be fully readable at rest and selectable/accessible as normal text (real text, aria-label for the whole line). Desktop only; static on touch and reduced motion. Keep displacement small (max ~12px) so words never break apart. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Letters scattering so far the headline is unreadable; broken text selection/SEO.
+
+**Source reel:** @theecommguy — 10 website effects
+(7 Dec 2026)
+
+## 37 · Spotlight reveal
+
+**Category:** Website Effects
+
+**What it does (plain English):** The cursor is a flashlight revealing a hidden version of the page underneath.
+
+**Best used on:** Dark hero sections, 'hidden quality' storytelling, portfolios
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a spotlight reveal in [hero]: a top layer (e.g. plain/dark version) covers a hidden layer (colourful/detailed version); moving the cursor reveals the hidden layer inside a soft-edged circular spotlight that follows smoothly with slight lag. On touch, reveal follows the finger or auto-animates a slow sweep. All key text/CTA must be visible without the spotlight — it is a delight layer, not where information hides. Reduced motion: show the revealed version statically. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Hiding essential content behind the effect; spotlight lagging/jittery.
+
+**Source reel:** @theecommguy — 10 website effects
+(7 Dec 2026)
+
+## 38 · Gravity headline
+
+**Category:** Website Effects
+
+**What it does (plain English):** Headline letters fall, bounce, and can be flicked around like physical objects.
+
+**Best used on:** Fun campaign pages, 404 pages, kids/creative brands
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a gravity headline to [campaign/404 page]: headline letters drop in with physics, bounce once or twice on an invisible floor, and settle into a readable line; users can grab and flick letters, which then spring back into place after a moment. Keep it to one short headline, ensure the final resting state is perfectly aligned and readable, and provide static text for reduced motion, SEO, and screen readers. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Letters never settling into readable text; physics engine bloating the page.
+
+**Source reel:** @theecommguy — 10 website effects
+(7 Dec 2026)
+
+## 39 · Infinite zoom
+
+**Category:** Website Effects
+
+**What it does (plain English):** Scrolling zooms into the page; each section is hidden inside the previous one.
+
+**Best used on:** Storytelling landing pages, product journeys, portfolios
+
+**Copy-paste prompt (replace [BRACKETS]):** Build an infinite-zoom scroll experience for [landing page]: scrolling zooms into [hero visual], and the next section appears inside a detail of it, continuing through [3-4] sections, each nested in the last. Keep zoom smooth and tied 1:1 to scroll (no hijack), show a progress indicator, allow skipping via nav, and provide a normal stacked-sections version for mobile, reduced motion, and SEO content. Total experience under about 4 screens of scroll. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Users feeling trapped/lost; content invisible to search engines; motion sickness.
+
+**Source reel:** @theecommguy — 10 website effects
+(7 Dec 2026)
+
+## 40 · Split-flap headline
+
+**Category:** Website Effects
+
+**What it does (plain English):** The key word flips through options like an airport departure board.
+
+**Best used on:** Hero headlines with rotating audience/benefit words
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a split-flap effect to [hero headline]: the key word flips like an airport departure board, cycling [word1 / word2 / word3] every 2.5-3 seconds, each letter flipping top-to-bottom with a slight stagger. Reserve the width of the longest word so the line never reflows. Pause when the tab is hidden or user prefers reduced motion (show first word statically). Screen readers get one stable sentence, not every flip. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Line reflowing as word lengths change; flipping so fast it cannot be read.
+
+**Source reel:** @theecommguy — 10 website effects
+(7 Dec 2026)
+
+## 41 · Text before assets
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Names, prices and text render first; images load into reserved spaces after.
+
+**Best used on:** Product grids, listings, slow connections, mobile-first sites
+
+**Copy-paste prompt (replace [BRACKETS]):** Optimise [listing/grid page] so text renders before assets: product names, prices, and buttons appear immediately; images load lazily into fixed aspect-ratio boxes with a soft placeholder colour, fading in when ready. Prioritise the hero image, lazy-load everything below the fold, and compress/resize images for mobile. Success test: on a slow 4G connection the page is readable and tappable within 2 seconds with zero layout shift. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Images pushing text down as they load (CLS); everything waiting on one big hero file.
+
+**Source reel:** @theecommguy — 10 more UX/UI tips
+(6 Dec 2026)
+
+## 42 · Undo, don't confirm
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Let users act instantly and undo, instead of 'Are you sure?' popups for everything.
+
+**Best used on:** Delete/remove actions, cart, settings, admin
+
+**Copy-paste prompt (replace [BRACKETS]):** Replace confirmation popups in [app/site] with undo: the action happens instantly, a toast appears ('Item removed — Undo') for at least 5-8 seconds, and Undo restores the exact previous state. Keep confirm dialogs only for truly irreversible or high-cost actions (payment, permanent account deletion). Keyboard users must be able to reach Undo before it expires. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Undo window too short; using undo for irreversible actions.
+
+**Source reel:** @theecommguy — 10 more UX/UI tips
+(6 Dec 2026)
+
+## 43 · Highlight differences only
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Comparison tables highlight only where options differ, so eyes go straight there.
+
+**Best used on:** Pricing comparison, product compare, plan tables
+
+**Copy-paste prompt (replace [BRACKETS]):** In the comparison table on [pricing/compare page], highlight only the cells where options actually differ (subtle background + bold), and grey or de-emphasise rows that are identical across all options. Add a toggle 'Show differences only' that hides identical rows. Keep the recommended column clearly marked, and make the table work on mobile (see Readable mobile tables). Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Highlighting everything so nothing stands out; hiding rows users need.
+
+**Source reel:** @theecommguy — 10 more UX/UI tips
+(6 Dec 2026)
+
+## 44 · Show password rules upfront
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** List password requirements before typing, ticking off live as they are met.
+
+**Best used on:** Signup, account creation, password reset
+
+**Copy-paste prompt (replace [BRACKETS]):** On [signup/reset form], show password rules upfront under the field (e.g. 8+ characters, one number, one capital) as a checklist that ticks green live as each rule is met. Add a show/hide eye toggle, allow paste, and support password managers (correct autocomplete attributes). Errors must say which rule failed, not just 'weak password'. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Rules revealed one error at a time; blocking paste/password managers.
+
+**Source reel:** @theecommguy — 10 more UX/UI tips
+(6 Dec 2026)
+
+## 45 · Mark optional fields
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Label optional fields as '(optional)' so users know what they can skip.
+
+**Best used on:** All forms, especially checkout and long quote forms
+
+**Copy-paste prompt (replace [BRACKETS]):** Review [form]: mark every optional field with '(optional)' in its label, and keep required fields unmarked (or mark required with * plus a legend — pick one system and be consistent). Better still, question every optional field: remove it or move it after submit. Fewer fields = more completions, especially on mobile. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Asking for optional info that could be collected later; mixed marking systems.
+
+**Source reel:** @theecommguy — 10 more UX/UI tips
+(6 Dec 2026)
+
+## 46 · Descriptive button text
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Buttons say what happens next ('Send my quote'), never vague 'Submit'/'Click here'.
+
+**Best used on:** Every CTA, form, checkout step
+
+**Copy-paste prompt (replace [BRACKETS]):** Rewrite button labels on [site/form] to describe the outcome: 'Send my quote request', 'Pay AED [amount]', 'Download my CV', 'Book this date' instead of Submit/OK/Click here. Keep labels under about 4 words where possible, start with a verb, and make the final checkout button include the total. Screen-reader users tabbing through buttons should understand each one out of context. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Clever labels that hide what happens; label changing between steps.
+
+**Source reel:** @theecommguy — 10 more UX/UI tips
+(6 Dec 2026)
+
+## 47 · Format hints upfront
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Show the expected format (date, phone) before typing, with a real example.
+
+**Best used on:** Forms with phone, date, card, or ID fields
+
+**Copy-paste prompt (replace [BRACKETS]):** Add format hints to [form] fields before the user types: placeholder or helper text with a real example ('05x xxx xxxx' for UAE mobile, 'DD/MM/YYYY' for dates), the correct mobile keyboard (tel/number/date input types), and auto-formatting spaces as they type where safe. Accept common variations (with/without country code, spaces, dashes) instead of rejecting them. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Rejecting valid formats; hints that disappear and leave users guessing.
+
+**Source reel:** @theecommguy — 10 more UX/UI tips
+(6 Dec 2026)
+
+## 48 · Visible keyboard focus
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Tabbing through the site always shows a clear focus outline on the current element.
+
+**Best used on:** Whole site — accessibility and power users
+
+**Copy-paste prompt (replace [BRACKETS]):** Ensure visible keyboard focus across [site]: tabbing shows a clear, high-contrast focus ring (at least 2px, offset from the element) on every link, button, input, and interactive card, in a logical order that matches the visual layout. Never remove outlines without replacing them. Test the full journey (nav, form, checkout) using only Tab/Shift+Tab/Enter/Esc and fix any traps or invisible stops. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** outline:none with no replacement; focus order jumping around the page.
+
+**Source reel:** @theecommguy — 10 more UX/UI tips
+(6 Dec 2026)
+
+## 49 · Contrast in every state
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Text stays readable in hover, disabled, placeholder and error states — not just default.
+
+**Best used on:** Whole site, especially buttons, forms, footers
+
+**Copy-paste prompt (replace [BRACKETS]):** Check contrast in every state on [site]: default, hover, active, disabled, placeholder, error, and text over images/gradients. Body text at least 4.5:1, large text 3:1 (WCAG AA). Disabled buttons must still be readable enough to understand; placeholders are not labels. Fix footer grey-on-grey and light text on photos with overlays. Report each failing pair with before/after colours. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Passing default state but failing hover/disabled; placeholder used as label.
+
+**Source reel:** @theecommguy — 10 more UX/UI tips
+(6 Dec 2026)
+
+## 50 · Readable mobile tables
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Tables become sticky-column scrollers or stacked cards on phones — no pinching.
+
+**Best used on:** Pricing tables, specs, order history, dashboards
+
+**Copy-paste prompt (replace [BRACKETS]):** Make tables on [page] readable on mobile: either (a) horizontal scroll with the first column sticky and a visible scroll hint/shadow, or (b) transform each row into a stacked card with label:value pairs. Keep font at least 14px, tap targets 44px, and the most important column visible without scrolling. Test at 360px wide — no pinch-zoom, no cut-off prices. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Shrinking desktop table until text is tiny; prices cut off off-screen.
+
+**Source reel:** @theecommguy — 10 more UX/UI tips
+(6 Dec 2026)
+
+## 51 · Main button in the same spot
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** The primary action always sits in the same place on every screen, so thumbs learn where to tap without looking.
+
+**Best used on:** Checkout, multi-step forms, product and booking pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit [flow/pages] and fix the primary button to one consistent position on every screen: [full-width at the bottom on mobile / bottom-right on desktop], same size, colour and label style throughout. Secondary actions (Back, Cancel) go in the opposite corner, visually quieter. The button must not move when content length, validation messages or keyboard state changes — use a sticky bar with safe-area padding if the page scrolls. Keep the label honest per step (e.g. 'Continue', then 'Pay AED [amount]' on the final step). Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Sticky bar covering content or the chat widget; button meaning changing silently between steps.
+
+**Source reel:** @theecommguy — 10 UX/UI tips
+(29 Nov 2026)
+
+## 52 · Labels above inputs
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Field labels sit above the box and stay visible while typing, instead of disappearing placeholders.
+
+**Best used on:** All forms: checkout, contact, signup, quote requests
+
+**Copy-paste prompt (replace [BRACKETS]):** Redesign [form] so every field has a permanent text label above its input, left-aligned, close to its field with clear spacing between field groups. Placeholders may only show an example format (e.g. '05x xxx xxxx'), never the label itself. Labels stay visible while typing, after autofill, and when an error shows. Connect each label to its input in code (for/id) so screen readers and tap-to-focus work, and mark optional fields '(optional)'. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Floating labels that shrink into unreadable text; label spacing making it unclear which field it belongs to.
+
+**Source reel:** @theecommguy — 10 UX/UI tips
+(29 Nov 2026)
+
+## 53 · Errors that explain the fix
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Error messages tell the user exactly how to fix the problem, not just that something is wrong.
+
+**Best used on:** Forms, checkout, login, payment fields
+
+**Copy-paste prompt (replace [BRACKETS]):** Rewrite every error message in [form] to explain the fix: 'Enter a valid email like name@example.com' instead of 'Invalid input'; 'Password needs at least 8 characters' instead of 'Weak password'; 'This date is in the past — pick a future date'. Show each message under its field with an icon, keep everything the user typed, move focus to the first error on submit, and clear the message as soon as the field is corrected. Never blame the user ('you entered wrong...') and never show raw system codes. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Vague messages forcing guesswork; errors only in a banner at the top, far from the field.
+
+**Source reel:** @theecommguy — 10 UX/UI tips
+(29 Nov 2026)
+
+## 54 · Preserve scroll position on back
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Going back returns users to exactly where they were in a list, not dumped at the top.
+
+**Best used on:** Product grids, search results, listings, galleries
+
+**Copy-paste prompt (replace [BRACKETS]):** Fix back-navigation in [shop/listing]: when a user opens an item and presses Back, restore the exact scroll position, applied filters, sort order and loaded items they left — do not reset to the top or reload page 1. Use browser history state / session storage, restore before paint so there is no visible jump, and return keyboard focus to the item they opened. Test the full loop: scroll deep, open item, back, repeat with filters on. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Restoring scroll but losing filters; page jumping after images load (reserve image boxes).
+
+**Source reel:** @theecommguy — 10 UX/UI tips
+(29 Nov 2026)
+
+## 55 · Show progress in multi-step flows
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Users always see where they are ('Step 2 of 3') and what remains, so they don't abandon halfway.
+
+**Best used on:** Checkout, booking, onboarding, quote/brief forms
+
+**Copy-paste prompt (replace [BRACKETS]):** Add clear progress to [multi-step flow]: show 'Step [x] of [total]' plus named steps (e.g. Details → Payment → Done) with completed steps ticked and tappable to go back without losing entered data. Keep the indicator in the same spot on every step, update it instantly, and never add surprise extra steps. On mobile, compress to 'Step 2 of 3 — Payment' with a slim progress bar. Announce step changes to screen readers. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Progress bar that goes backwards; steps that cannot be revisited; hidden extra steps at the end.
+
+**Source reel:** @theecommguy — 10 UX/UI tips
+(29 Nov 2026)
+
+## 56 · Obvious selected states
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** The chosen option is unmistakable — checkmark, border and label together, never colour alone.
+
+**Best used on:** Size/colour pickers, plan selectors, filters, quiz options
+
+**Copy-paste prompt (replace [BRACKETS]):** Make selected states in [picker/options] obvious without relying on colour: selected item gets a 2px brand border, a visible checkmark badge, slightly bolder label, and aria-pressed/aria-checked in code. Unselected items stay clearly tappable, disabled ones explain why (e.g. 'Sold out'). Test in greyscale: the selection must still be obvious. Keep tap targets at least 44px and show the current selection in words near the action button (e.g. 'Size: Large'). Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Colour-only selection invisible to colour-blind users; checkmark covering the product image.
+
+**Source reel:** @theecommguy — 10 UX/UI tips
+(29 Nov 2026)
+
+## 57 · Separate destructive actions
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Delete/cancel sits far from Save/Confirm, so a slip of the thumb can't destroy work.
+
+**Best used on:** Settings, admin, cart, account pages
+
+**Copy-paste prompt (replace [BRACKETS]):** In [settings/admin page], physically separate destructive actions from safe ones: [Delete/Cancel] goes in its own zone (bottom of page or opposite corner), styled as a quiet red text/outline button, never beside the primary [Save] button and never the same size/colour. Add spacing so a mis-tap cannot hit it. Pair it with Undo where possible, or hold-to-confirm / type-to-confirm for irreversible actions. Check mobile layout too — stacked buttons must not put Delete directly under Save's thumb path. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Delete as a big red primary button; confirm popup users tap through on autopilot.
+
+**Source reel:** @theecommguy — 10 UX/UI tips
+(29 Nov 2026)
+
+## 58 · Empty states that teach
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** An empty screen explains what goes here and gives one clear next step, instead of a blank dead end.
+
+**Best used on:** Empty cart, no results, new accounts, dashboards, saved items
+
+**Copy-paste prompt (replace [BRACKETS]):** Design empty states for [cart/search/dashboard]: a simple illustration or icon, one line explaining what belongs here, and ONE primary next action (e.g. 'Your cart is empty — Browse bestsellers', 'No saved items yet — tap the heart on any product'). For no search results, add 'Did you mean...?' plus popular categories. Keep the normal navigation visible so users are never trapped, and make the empty state load instantly with the page. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Blank page or sad-face only with no action; five competing buttons in an empty state.
+
+**Source reel:** @theecommguy — 10 UX/UI tips
+(29 Nov 2026)
+
+## 59 · Explain disabled buttons
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** If a button can't be tapped, the page says why and what to do to enable it.
+
+**Best used on:** Forms, checkout, booking date pickers, configurators
+
+**Copy-paste prompt (replace [BRACKETS]):** Fix disabled buttons in [form/flow]: instead of a greyed-out mystery button, either keep the button tappable and show what's missing on tap (scroll to and highlight the first incomplete field), or show a short reason directly under it ('Select a date to continue', 'Add your mobile number to continue') that updates live as fields are completed. The reason must be real text screen readers can reach. Never disable without explanation, and never rely on low-contrast grey text alone. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Users tapping a dead button with no feedback; reason text that never updates.
+
+**Source reel:** @theecommguy — 10 UX/UI tips
+(29 Nov 2026)
+
+## 60 · Readable line length
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Body text lines stay around 45–75 characters, so eyes don't lose their place reading across the page.
+
+**Best used on:** Blog, service pages, about pages, terms, long descriptions
+
+**Copy-paste prompt (replace [BRACKETS]):** Set readable line length on [page/article]: limit body-text containers to about 45–75 characters per line (roughly 600–720px at 16–18px font), left-aligned, line-height 1.5–1.7, with clear paragraph spacing. Headlines can be wider; captions and tables can differ. On mobile keep at least 16px body text with comfortable side padding. Check long pages (terms, guides) too — narrow column, sticky contents list if the page is long. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Full-width text walls on desktop; tiny font to fit more words per line.
+
+**Source reel:** @theecommguy — 10 UX/UI tips
+(29 Nov 2026)
+
+## 61 · Quick add to cart from the grid
+
+**Category:** E-commerce / Collection Pages
+
+**What it does (plain English):** Shoppers add to cart straight from the collection grid, without opening every product page.
+
+**Best used on:** Shop collection/category pages, bestseller grids
+
+**Copy-paste prompt (replace [BRACKETS]):** Add quick-add to every product card on [collection page]: a clear 'Add to cart' button on the card (always visible on mobile, reveal on hover/focus on desktop) that adds the item and confirms in place (button briefly becomes 'Added ✓', cart count updates, mini-cart or toast with 'View cart'). If the product has required options (size/colour), quick-add opens a small option picker on the card instead of guessing. Never navigate away from the grid, and keep the shopper's scroll position and filters untouched. Keep the grid fast (lazy-load images, no layout shift), prices/ratings/badges must use real data only, test at 360px mobile width with 44px tap targets, and preserve scroll position and filters when shoppers go back. Apply it to [collection page] only and keep the rest of the site unchanged.
+
+**Watch out for:** Quick-add guessing a size; confirmation that yanks users to the cart page.
+
+**Source reel:** @theecommguy — 10 collection page upgrades
+(27 Nov 2026)
+
+## 62 · Star ratings on every card
+
+**Category:** E-commerce / Collection Pages
+
+**What it does (plain English):** Each product card shows its star rating and review count, building trust before the click.
+
+**Best used on:** Product grids, search results, recommendation strips
+
+**Copy-paste prompt (replace [BRACKETS]):** Show ratings on every product card in [grid]: stars plus review count in brackets, e.g. '★★★★★ (128)', placed consistently under the product name and above the price. Use real review data only — products with no reviews show nothing or 'New', never invented stars. Stars must have a text equivalent for screen readers ('Rated 4.8 out of 5, 128 reviews') and stay legible at small sizes without crowding the price. Keep the grid fast (lazy-load images, no layout shift), prices/ratings/badges must use real data only, test at 360px mobile width with 44px tap targets, and preserve scroll position and filters when shoppers go back. Apply it to [collection page] only and keep the rest of the site unchanged.
+
+**Watch out for:** Fake or rounded-up ratings; stars so small they look like decoration.
+
+**Source reel:** @theecommguy — 10 collection page upgrades
+(27 Nov 2026)
+
+## 63 · Sale and bestseller badges
+
+**Category:** E-commerce / Collection Pages
+
+**What it does (plain English):** Small badges flag Sale, Bestseller, New or Low stock, guiding eyes to what matters.
+
+**Best used on:** Product cards, collection grids, homepage featured rows
+
+**Copy-paste prompt (replace [BRACKETS]):** Add badges to product cards on [collection page]: at most ONE badge per card, top-left over the image, short text ('SALE', 'BESTSELLER', 'NEW', 'ONLY 3 LEFT') in high-contrast colours that stay readable over any photo. Base badges on real data (actual discount, actual sales rank, real stock) and remove them automatically when they stop being true. Keep badge position and size identical on every card so the grid still looks tidy. Keep the grid fast (lazy-load images, no layout shift), prices/ratings/badges must use real data only, test at 360px mobile width with 44px tap targets, and preserve scroll position and filters when shoppers go back. Apply it to [collection page] only and keep the rest of the site unchanged.
+
+**Watch out for:** Every card badged so none stand out; 'sale' badges on items that were never full price.
+
+**Source reel:** @theecommguy — 10 collection page upgrades
+(27 Nov 2026)
+
+## 64 · Colour swatches on the card
+
+**Category:** E-commerce / Collection Pages
+
+**What it does (plain English):** Shoppers see available colours as swatches on the card and can preview each colour in place.
+
+**Best used on:** Fashion, homeware, any product with colour variants
+
+**Copy-paste prompt (replace [BRACKETS]):** Add colour swatches to product cards on [collection page]: small circular swatches under the image, one per real variant, with the selected swatch ringed. Tapping/hovering a swatch swaps the card image to that colour and updates the product link so the product page opens on that colour. If there are more than [5] colours, show '+3 more'. Swatches need colour names for screen readers ('Sand', 'Charcoal') and at least 32px tap areas on mobile. Keep the grid fast (lazy-load images, no layout shift), prices/ratings/badges must use real data only, test at 360px mobile width with 44px tap targets, and preserve scroll position and filters when shoppers go back. Apply it to [collection page] only and keep the rest of the site unchanged.
+
+**Watch out for:** Swatches that don't change the image; colours shown that are out of stock with no indication.
+
+**Source reel:** @theecommguy — 10 collection page upgrades
+(27 Nov 2026)
+
+## 65 · Second image on hover
+
+**Category:** E-commerce / Collection Pages
+
+**What it does (plain English):** Hovering a card shows a second angle or lifestyle shot; on mobile, shoppers swipe the card image.
+
+**Best used on:** Product grids, fashion/homeware collections
+
+**Copy-paste prompt (replace [BRACKETS]):** Add second-image preview to cards on [collection page]: on desktop hover (and keyboard focus), cross-fade 200–300ms to the product's second image (different angle or in-use shot); on mobile, let shoppers swipe horizontally on the card image with small dot indicators, without triggering page scroll or opening the product. Preload second images lazily so the grid stays fast, keep both images the same crop/aspect ratio, and fall back gracefully when a product has only one photo. Keep the grid fast (lazy-load images, no layout shift), prices/ratings/badges must use real data only, test at 360px mobile width with 44px tap targets, and preserve scroll position and filters when shoppers go back. Apply it to [collection page] only and keep the rest of the site unchanged.
+
+**Watch out for:** Hover image in a different crop making cards jump; swipe fighting vertical scroll.
+
+**Source reel:** @theecommguy — 10 collection page upgrades
+(27 Nov 2026)
+
+## 66 · Sticky filters on mobile
+
+**Category:** E-commerce / Collection Pages
+
+**What it does (plain English):** The filter/sort bar sticks while scrolling a long grid, so refining never means scrolling back up.
+
+**Best used on:** Mobile collection pages, long product lists, directories
+
+**Copy-paste prompt (replace [BRACKETS]):** Make the filter/sort bar sticky on [collection page] mobile view: it pins under the header once scrolled to, showing 'Filter' (with active-filter count badge), 'Sort', and product count, in a slim bar that never covers product cards (add scroll padding). Tapping Filter opens a bottom sheet with Apply/Clear and a live result count on the Apply button ('Show 24 products'). The bar hides on scroll down and reappears on scroll up if space is tight — but never while the filter sheet is open. Keep the grid fast (lazy-load images, no layout shift), prices/ratings/badges must use real data only, test at 360px mobile width with 44px tap targets, and preserve scroll position and filters when shoppers go back. Apply it to [collection page] only and keep the rest of the site unchanged.
+
+**Watch out for:** Sticky bar eating a third of the screen; Apply button not showing how many results remain.
+
+**Source reel:** @theecommguy — 10 collection page upgrades
+(27 Nov 2026)
+
+## 67 · Bestseller as default sort
+
+**Category:** E-commerce / Collection Pages
+
+**What it does (plain English):** Collections open sorted by what actually sells, not newest or alphabetical.
+
+**Best used on:** Collection pages, category pages, search results
+
+**Copy-paste prompt (replace [BRACKETS]):** Change the default sort on [collection/search pages] to Bestseller (real sales or proven popularity) instead of alphabetical/newest, and label it honestly in the sort menu ('Bestselling'). Keep other sorts available (Price low–high, high–low, Newest, Rating) and remember the shopper's chosen sort when they return or go back. New products with no sales history should still surface via a 'New' badge or a small boost so they are not buried forever. Measure conversion before/after if analytics exist. Keep the grid fast (lazy-load images, no layout shift), prices/ratings/badges must use real data only, test at 360px mobile width with 44px tap targets, and preserve scroll position and filters when shoppers go back. Apply it to [collection page] only and keep the rest of the site unchanged.
+
+**Watch out for:** Calling it 'Featured' while sorting by margin; new products never seen.
+
+**Source reel:** @theecommguy — 10 collection page upgrades
+(27 Nov 2026)
+
+## 68 · Product count and one-tap clear filters
+
+**Category:** E-commerce / Collection Pages
+
+**What it does (plain English):** Shoppers always see how many products match and can clear all filters in one tap.
+
+**Best used on:** Filtered grids, search results, directories
+
+**Copy-paste prompt (replace [BRACKETS]):** On [collection page], always show the live product count ('24 products', updating as filters change) near the filters, and a one-tap 'Clear all' that removes every filter and sort change, restoring the full grid without a page reload. Individual active filters appear as removable chips. If filters produce zero products, say so plainly with the Clear-all action front and centre plus closest alternatives — never an empty grid with no explanation. Keep the grid fast (lazy-load images, no layout shift), prices/ratings/badges must use real data only, test at 360px mobile width with 44px tap targets, and preserve scroll position and filters when shoppers go back. Apply it to [collection page] only and keep the rest of the site unchanged.
+
+**Watch out for:** Count that doesn't update; clearing filters also wiping the search term unexpectedly.
+
+**Source reel:** @theecommguy — 10 collection page upgrades
+(27 Nov 2026)
+
+## 69 · Clear discount pricing
+
+**Category:** E-commerce / Collection Pages
+
+**What it does (plain English):** Sale cards show old price crossed out, new price bold, and the saving stated plainly.
+
+**Best used on:** Sale collections, product cards, product pages, cart
+
+**Copy-paste prompt (replace [BRACKETS]):** Make discount pricing crystal clear on [cards/product page]: new price largest and bold, old price crossed out beside it, and the saving stated ('Save AED 40' or '−25%'). Prices must be real — the old price is the genuine previous price, VAT status is stated, and the same numbers appear in cart and checkout with no surprises. Keep the price block the same height on sale and non-sale cards so the grid rows stay aligned. Use tabular numbers so prices line up. Keep the grid fast (lazy-load images, no layout shift), prices/ratings/badges must use real data only, test at 360px mobile width with 44px tap targets, and preserve scroll position and filters when shoppers go back. Apply it to [collection page] only and keep the rest of the site unchanged.
+
+**Watch out for:** Inflated 'was' prices; saving % that doesn't match the maths; VAT added later.
+
+**Source reel:** @theecommguy — 10 collection page upgrades
+(27 Nov 2026)
+
+## 70 · Filter chips stay visible
+
+**Category:** E-commerce / Collection Pages
+
+**What it does (plain English):** Active filter chips stay pinned in view while scrolling, so shoppers remember what they're looking at.
+
+**Best used on:** Collection pages with filters, search results, listing sites
+
+**Copy-paste prompt (replace [BRACKETS]):** Keep active filter chips visible on [collection page]: when filters are applied, show them as chips (e.g. 'Size: L ×', 'Under AED 200 ×') in a bar that sticks under the header while scrolling the grid. Each chip removes only that filter in one tap; 'Clear all' sits at the end. Chips must reflect reality — if a filter is removed elsewhere, its chip disappears. On mobile, chips scroll horizontally in one row instead of stacking and pushing products down. Keep the grid fast (lazy-load images, no layout shift), prices/ratings/badges must use real data only, test at 360px mobile width with 44px tap targets, and preserve scroll position and filters when shoppers go back. Apply it to [collection page] only and keep the rest of the site unchanged.
+
+**Watch out for:** Chips showing filters that are no longer applied; chip bar covering product images.
+
+**Source reel:** @theecommguy — 10 collection page upgrades
+(27 Nov 2026)
+
+## 71 · Pulse to confirm success
+
+**Category:** Motion Principles
+
+**What it does (plain English):** A gentle pulse makes success feel saved/confirmed, not just stated in text.
+
+**Best used on:** Save buttons, form success, add-to-cart, favourite toggles
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a success pulse to [save/add button]: when the action truly completes, the button or icon gives one gentle scale pulse (1 → 1.06 → 1, about 300ms ease-out) together with a checkmark or 'Saved' label, then settles. Pulse once only, never loop, and only after real confirmation from the server — not on click. Pair it with text/aria-live announcement so the confirmation works without animation or sound. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Pulsing before the save actually succeeds; repeated pulsing that feels like an alarm.
+
+**Source reel:** @theecommguy — 10 design tips UX/UI
+(26 Nov 2026)
+
+## 72 · Expand the same element
+
+**Category:** Motion Principles
+
+**What it does (plain English):** A card grows into its detail view as one continuous element, so the eye never loses track of it.
+
+**Best used on:** Product cards, portfolio items, galleries, FAQ/details
+
+**Copy-paste prompt (replace [BRACKETS]):** Use shared-element expansion for [cards/items]: clicking a card expands that same element smoothly into the detail view (image and title travel and grow into place, 300–450ms ease-out), and closing shrinks it back into its exact grid position. Content fades in after the container lands. Keep the grid position and scroll untouched behind it, support Esc/back to close, and fall back to a simple fade where the View Transitions API is unavailable or reduced motion is preferred. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Element morphing from the wrong card; detail view losing the back path.
+
+**Source reel:** @theecommguy — 10 design tips UX/UI
+(26 Nov 2026)
+
+## 73 · Crossfade icons with blur and scale
+
+**Category:** Motion Principles
+
+**What it does (plain English):** Swapping icons (play/pause, menu/close) crossfades with a touch of blur and scale instead of a hard cut.
+
+**Best used on:** Icon buttons, theme toggles, play/pause, menu buttons
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate icon swaps on [button] as a crossfade with slight blur and scale: outgoing icon fades, blurs 2–4px and scales to 0.9 while the incoming icon does the reverse, total 180–250ms ease-out, both centred in the same box so nothing shifts. The button's label/aria-label updates to the new action ('Pause', 'Close menu'). Rapid repeated taps must not queue up animations — always settle on the latest state. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Icons swapping size/position mid-animation; label not matching the shown icon.
+
+**Source reel:** @theecommguy — 10 design tips UX/UI
+(26 Nov 2026)
+
+## 74 · Rubber-band past the edge
+
+**Category:** Motion Principles
+
+**What it does (plain English):** Dragging past a limit stretches with resistance, then springs back — the edge feels physical, not broken.
+
+**Best used on:** Carousels, drawers, pull-to-refresh, swipe lists
+
+**Copy-paste prompt (replace [BRACKETS]):** Add rubber-band resistance to [carousel/drawer/list]: dragging past the start/end edge moves the content at reduced rate (about 1/3 of finger movement) with increasing resistance, and on release it springs back smoothly to the edge in 300–400ms. It must never reveal blank gaps or trigger navigation, and normal scrolling inside the range stays 1:1 with the finger. Respect reduced motion with a simple hard stop plus a subtle edge fade. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Stretching so far content detaches from its container; spring overshooting into the next item.
+
+**Source reel:** @theecommguy — 10 design tips UX/UI
+(26 Nov 2026)
+
+## 75 · Reveal with masks, not plain fades
+
+**Category:** Motion Principles
+
+**What it does (plain English):** Content is unveiled by a moving mask/clip edge, which feels crafted compared with a flat fade.
+
+**Best used on:** Hero images, section reveals, image galleries, headlines
+
+**Copy-paste prompt (replace [BRACKETS]):** Replace plain fade-ins on [hero/section images] with masked reveals: the image is unveiled by a clip-path/mask edge sweeping across (or expanding from the focal point) over 600–900ms ease-out while the image itself scales very slightly from 1.06 to 1, so it feels like a curtain opening. Trigger once when scrolled into view, keep text outside the mask fully readable from the start, and show content statically with reduced motion or if scripting fails. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Mask hiding headline text; reveal replaying on every scroll up/down.
+
+**Source reel:** @theecommguy — 10 design tips UX/UI
+(26 Nov 2026)
+
+## 76 · Stage the focus
+
+**Category:** Motion Principles
+
+**What it does (plain English):** When something important appears, everything else dims slightly so attention lands in one place.
+
+**Best used on:** Modals, spotlight tours, checkout steps, featured offers
+
+**Copy-paste prompt (replace [BRACKETS]):** Stage the focus for [modal/offer/step]: when it appears, dim and very slightly blur the page behind it (dark overlay 40–60%) while the focal element scales/fades in crisply on top, 250–350ms ease-out. Only one thing is staged at a time; Esc or tapping the dimmed area closes it and restores the page exactly. Keyboard focus moves into the staged element and is trapped there until closed, then returns to the trigger. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Dimming so dark the context is lost; focus escaping behind the modal.
+
+**Source reel:** @theecommguy — 10 design tips UX/UI
+(26 Nov 2026)
+
+## 77 · Frequency of use sets animation
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** The more often an action is used, the less animation it should have — daily actions must feel instant.
+
+**Best used on:** Dashboards, admin tools, checkout, anything used repeatedly
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit animation by frequency on [app/site]: actions used many times a day (opening menus, switching tabs, saving) get minimal or zero animation (under 150ms, or instant), weekly actions get subtle polish, and rare moments (first success, onboarding, order confirmation) may have the delightful animation. List every animation with its frequency and cut or shorten the frequent ones. The goal: power users never wait for decoration, first-time users still feel the craft. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Fancy 600ms animation on a button clicked 50 times a day.
+
+**Source reel:** @theecommguy — 10 design tips UX/UI
+(26 Nov 2026)
+
+## 78 · Fitts's law — big, close targets
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Important buttons are large and close to where the thumb/cursor already is, so they're fast to hit.
+
+**Best used on:** Mobile CTAs, checkout, toolbars, dialogs
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply Fitts's law to [page/flow]: make the primary action large (at least 48px tall on mobile, generous padding) and place it where the thumb/cursor already rests — bottom of the screen on mobile, near the triggering content on desktop. Keep destructive actions small and far from primary ones. Edge/corner placement is effectively infinite size on desktop, so pin key actions to screen edges where sensible. Test one-handed on a large phone: the main action must be reachable without regripping. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Tiny primary button far from the content it acts on; important actions squeezed between others.
+
+**Source reel:** @theecommguy — 10 design tips UX/UI
+(26 Nov 2026)
+
+## 79 · Hick's law — fewer choices
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Fewer visible choices means faster decisions; group or stage the rest.
+
+**Best used on:** Pricing plans, menus, filters, service lists, onboarding
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply Hick's law to [pricing/menu/options]: reduce visible choices to the [3] that matter most, highlight the recommended one, and move the rest behind 'See all options' or a second step. Group related choices under clear headings, remove duplicates, and order by what most users pick. If many choices are unavoidable (filters), add search and sensible defaults. Measure: a first-time visitor should decide in seconds without reading everything. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Twelve equal plans/packages; removing choices users genuinely need instead of grouping them.
+
+**Source reel:** @theecommguy — 10 design tips UX/UI
+(26 Nov 2026)
+
+## 80 · Doherty threshold — respond under 400ms
+
+**Category:** UX/UI Tips
+
+**What it does (plain English):** Every tap gets a visible response within about 400ms, using optimistic UI while the server catches up.
+
+**Best used on:** Buttons, likes, add-to-cart, form submits, search
+
+**Copy-paste prompt (replace [BRACKETS]):** Make [site/app] feel instant: every interaction shows a visible response within 400ms — button press state immediately, then optimistic UI where safe (heart fills, item appears in cart, message shows as sent) while the server confirms in the background. If the server fails, roll back gracefully with a clear message and retry. For genuinely slow work, show progress/skeleton within 400ms instead of a frozen screen. Never leave a tap unacknowledged. Keep the design consistent with the rest of the site, test at 360px mobile width, keep tap targets at least 44px, and do not add extra steps for the user. Show me before/after and apply it to [page/form] only.
+
+**Watch out for:** Optimistic success that silently fails; double-taps creating duplicate orders.
+
+**Source reel:** @theecommguy — 10 design tips UX/UI
+(26 Nov 2026)
+
+## 81 · Stagger list rows 50ms apart
+
+**Category:** Motion Principles
+
+**What it does (plain English):** List items arrive one after another, 50ms apart, guiding the eye down the list.
+
+**Best used on:** Menus, search results, product lists, dashboard widgets
+
+**Copy-paste prompt (replace [BRACKETS]):** Stagger the entrance of rows in [list/menu]: each item fades/slides in (8–12px rise) starting 50ms after the previous one, each animation 250–350ms ease-out, so a wave runs down the list. Cap the total: for long lists stagger only the first [8–10] items and show the rest instantly. Run it once on first appearance, not on every filter/sort change (those should be near-instant), and show everything immediately with reduced motion. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Staggering 100 rows so the last appears seconds late; replaying on every interaction.
+
+**Source reel:** @theecommguy — 10 design tips UX/UI (motion)
+(24 Nov 2026)
+
+## 82 · Dropdowns in 150–250ms
+
+**Category:** Motion Principles
+
+**What it does (plain English):** Menus open fast — 150 to 250ms — quick enough to feel responsive, smooth enough to follow.
+
+**Best used on:** Dropdowns, select menus, profile menus, accordions
+
+**Copy-paste prompt (replace [BRACKETS]):** Time the dropdown in [header/form] to open in 150–250ms with ease-out (fade plus 4–8px slide/scale from the trigger) and close slightly faster. It must be fully usable the moment it appears — no waiting for animation to click an item — and rapid open/close must not glitch or queue. Keyboard: opens with Enter/Space/arrows, Esc closes and returns focus. On mobile, large menus become bottom sheets instead of tiny dropdowns. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** 500ms+ menus that feel laggy; items unclickable until animation ends.
+
+**Source reel:** @theecommguy — 10 design tips UX/UI (motion)
+(24 Nov 2026)
+
+## 83 · Exits shorter than entrances
+
+**Category:** Motion Principles
+
+**What it does (plain English):** Things leave faster than they arrive, so the interface feels snappy when dismissing.
+
+**Best used on:** Modals, toasts, menus, drawers, page transitions
+
+**Copy-paste prompt (replace [BRACKETS]):** Set exit animations shorter than entrances across [site/app]: if an element enters in 300ms, it exits in about 180–220ms with ease-in, moving in the direction it came from. Apply consistently to modals, toasts, menus and drawers, and remove the element from the layout/accessibility tree as soon as the exit finishes. Users dismissing something have already decided — never make them watch it leave slowly. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Slow exits blocking the next action; element still focusable while fading out.
+
+**Source reel:** @theecommguy — 10 design tips UX/UI (motion)
+(24 Nov 2026)
+
+## 84 · Popovers start at scale 0.95, not 0
+
+**Category:** Motion Principles
+
+**What it does (plain English):** Popovers grow from 95% size, not from nothing — starting at zero looks like a cartoon pop.
+
+**Best used on:** Popovers, tooltips, dropdowns, context menus
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate [popover/tooltip/menu] from scale 0.95 and opacity 0 to scale 1 and full opacity over 180–250ms ease-out, with transform-origin at the trigger point so it grows out of the button clicked. Never start from scale 0 — it looks cheap and makes text unreadable mid-animation. Closing reverses to 0.95 faster (about 150ms). Keep the popover inside the viewport on mobile, flipping side if needed. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Scale-from-zero pop; popover growing from screen centre instead of its trigger.
+
+**Source reel:** @theecommguy — 10 design tips UX/UI (motion)
+(24 Nov 2026)
+
+## 85 · Squash and stretch
+
+**Category:** Motion Principles
+
+**What it does (plain English):** Elements deform slightly as they move — stretching with speed, squashing on landing — like real soft objects.
+
+**Best used on:** Buttons, toggles, icons, playful cards, loading states
+
+**Copy-paste prompt (replace [BRACKETS]):** Add subtle squash-and-stretch to [button/toggle/icon]: as it moves or is pressed it stretches slightly along its direction of travel (scale about 1.04 / 0.96) and squashes on landing, settling to perfect shape in 250–350ms with a soft spring. Keep deformation small and tasteful for a professional site — felt more than seen. The element's hit area and layout size must not change, and reduced motion gets a plain state change. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Over-deforming into cartoon territory; neighbouring content shifting.
+
+**Source reel:** @theecommguy — 10 design tips UX/UI (motion)
+(24 Nov 2026)
+
+## 86 · Anticipation — a tiny wind-up
+
+**Category:** Motion Principles
+
+**What it does (plain English):** A small move in the opposite direction before the main move makes motion feel intentional.
+
+**Best used on:** Buttons, cards opening, icons, hero elements
+
+**Copy-paste prompt (replace [BRACKETS]):** Add anticipation to [element/action]: before the main movement, a tiny wind-up in the opposite direction (e.g. button dips 2px/scale 0.98 for 80–120ms, then springs into its action; card pulls back slightly before expanding). Keep the wind-up small and fast so total response still feels instant (under 400ms to visible progress). Use it on deliberate, occasional actions — not on high-frequency controls — and remove it with reduced motion. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Wind-up so big/slow the action feels delayed; using it on every click.
+
+**Source reel:** @theecommguy — 10 design tips UX/UI (motion)
+(24 Nov 2026)
+
+## 87 · Follow-through — contents settle last
+
+**Category:** Motion Principles
+
+**What it does (plain English):** The container lands first, then its contents settle a beat later, like objects in a moving box.
+
+**Best used on:** Cards, modals, drawers, expanding panels
+
+**Copy-paste prompt (replace [BRACKETS]):** Add follow-through to [card/modal/panel]: the container arrives first (250–350ms ease-out), then its contents (title, image, buttons) settle in with a 40–80ms offset and a few px of travel, as if inertia carried them. Closing reverses the order subtly. Keep offsets tiny so text is readable almost immediately, never delay the primary button's clickability, and disable the offset with reduced motion (simple fade). Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Contents lagging so far the panel looks broken; buttons unclickable while settling.
+
+**Source reel:** @theecommguy — 10 design tips UX/UI (motion)
+(24 Nov 2026)
+
+## 88 · Move in arcs, not straight lines
+
+**Category:** Motion Principles
+
+**What it does (plain English):** Elements travel along slight curves, which looks natural compared with robotic straight lines.
+
+**Best used on:** Floating buttons, items flying to cart, icon transitions, drag ghosts
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate [element, e.g. product thumbnail flying to cart] along a gentle arc instead of a straight line: use a curved path (quadratic bezier / offset keyframes) with ease-out, 500–700ms for fly-to-cart, shrinking slightly as it travels and landing with a small cart-badge pulse. Keep the arc subtle for professional UI. The real state change (item added) must not depend on the animation finishing, and reduced motion replaces the flight with a simple badge update. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Huge looping arcs that look playful in a serious checkout; animation blocking the next action.
+
+**Source reel:** @theecommguy — 10 design tips UX/UI (motion)
+(24 Nov 2026)
+
+## 89 · Ease in-out for on-screen moves
+
+**Category:** Motion Principles
+
+**What it does (plain English):** Elements moving within the screen ease in-out; entrances ease out, exits ease in.
+
+**Best used on:** Reordering lists, expanding panels, sliding indicators, layout shifts
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply easing rules across [site/app]: elements moving from one on-screen position to another (reordering, tab indicator, expanding panel) use ease-in-out over 300–450ms so they start and land gently; elements entering the screen use ease-out (fast start); elements leaving use ease-in (fast finish). Never use linear easing for UI movement except continuous spinners/progress. Define these as shared tokens so every component moves with the same feel. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Linear movement that feels robotic; mismatched easings making the UI feel incoherent.
+
+**Source reel:** @theecommguy — 10 design tips UX/UI (motion)
+(24 Nov 2026)
+
+## 90 · No bounce on everyday UI
+
+**Category:** Motion Principles
+
+**What it does (plain English):** Serious, everyday dialogs don't jiggle — bounce is saved for rare, playful moments.
+
+**Best used on:** Delete dialogs, checkout, settings, forms, admin
+
+**Copy-paste prompt (replace [BRACKETS]):** Remove bounce/overshoot from everyday UI in [site/app]: delete confirmations, checkout steps, settings panels and form errors arrive with calm ease-out (250–350ms, no overshoot, no jiggle). Reserve springy bounce only for rare delightful moments (first success, celebration, playful brand moments) and never for destructive or payment actions. Audit existing animations and list any that bounce in serious contexts, then retime them. Reduced motion: plain fades everywhere. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Bouncy delete dialog undermining trust; error shake so strong it feels like blame.
+
+**Source reel:** @theecommguy — 10 design tips UX/UI (motion)
+(24 Nov 2026)
+
+## 91 · Tabular numbers
+
+**Category:** Design Details
+
+**What it does (plain English):** Digits all share the same width, so prices, timers and counters line up and never jitter.
+
+**Best used on:** Prices, stats, tables, countdowns, cart totals
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply tabular numbers wherever digits change or align on [site]: CSS font-variant-numeric: tabular-nums on prices, stats, table figures, timers and counters, so every digit is the same width and values don't wobble as they update or stack in columns. Check the font actually supports it; if not, choose a font/feature setting that does for numeric elements. Verify price columns and the cart total align perfectly at mobile and desktop sizes. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Proportional digits making totals jitter; tabular setting applied to body text unnecessarily.
+
+**Source reel:** @theecommguy — 10 niche design tactics
+(17 Nov 2026)
+
+## 92 · Optical centering
+
+**Category:** Design Details
+
+**What it does (plain English):** Some icons look off-centre when mathematically centred — nudge them by eye (play triangle sits right).
+
+**Best used on:** Play buttons, icon buttons, badges, logo lockups
+
+**Copy-paste prompt (replace [BRACKETS]):** Optically centre icons in [buttons/badges]: a play triangle, arrow or similar asymmetric icon gets nudged 1–3px toward its visual weight (play icon slightly right) inside its circle/button so it looks centred to the eye, not just by maths. Check at actual display sizes and at 200% zoom, keep the nudge consistent via a shared component/class, and confirm tap target and focus ring stay centred on the button itself. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Over-nudging until it looks wrong the other way; inconsistent nudges per instance.
+
+**Source reel:** @theecommguy — 10 niche design tactics
+(17 Nov 2026)
+
+## 93 · Concentric corner radius
+
+**Category:** Design Details
+
+**What it does (plain English):** Nested rounded corners look right when inner radius = outer radius minus the padding between them.
+
+**Best used on:** Cards with images, buttons in panels, nested containers
+
+**Copy-paste prompt (replace [BRACKETS]):** Fix nested corner radii on [cards/panels]: inner element radius = outer radius − padding (e.g. card radius 20px with 8px padding → image radius 12px), so curves stay concentric instead of pinching. Define radius tokens (sm/md/lg) plus this rule in the design system and apply it to cards, image wells, buttons inside bars, and modals. Check corners at 200% zoom — gaps between curves should be even all the way around. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Same radius inside and out, making corners look thick at the diagonal.
+
+**Source reel:** @theecommguy — 10 niche design tactics
+(17 Nov 2026)
+
+## 94 · Alpha borders
+
+**Category:** Design Details
+
+**What it does (plain English):** Borders in transparent black/white blend over any background, unlike solid greys that clash.
+
+**Best used on:** Cards, inputs, dividers, dark/light themes
+
+**Copy-paste prompt (replace [BRACKETS]):** Replace solid grey borders on [site] with alpha borders: rgba(0,0,0,0.08–0.12) on light surfaces and rgba(255,255,255,0.10–0.16) on dark, so borders blend naturally over photos, tints and both themes. Define border tokens for default/strong/focus and apply to cards, inputs, dividers and table lines. Verify contrast of essential boundaries (inputs) still passes accessibility needs in light and dark mode. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Borders so faint inputs disappear; alpha border over busy photos looking dirty.
+
+**Source reel:** @theecommguy — 10 niche design tactics
+(17 Nov 2026)
+
+## 95 · Layered shadows
+
+**Category:** Design Details
+
+**What it does (plain English):** Real depth comes from 3–4 faint stacked shadows, not one heavy blur.
+
+**Best used on:** Cards, modals, dropdowns, sticky bars, hover states
+
+**Copy-paste prompt (replace [BRACKETS]):** Rebuild shadows on [site] as layered shadows: 3–4 stacked layers, each very faint (e.g. tight contact shadow + medium + large soft ambient), slightly tinted toward the brand/background colour instead of pure black. Define elevation tokens (card, raised, modal) and use them consistently; hover raises elevation by one step smoothly. Check on white, tinted and dark backgrounds — shadows should feel like light, not dirt, and never cause layout shift. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** One heavy black blur looking cheap; shadows clipped by overflow containers.
+
+**Source reel:** @theecommguy — 10 niche design tactics
+(17 Nov 2026)
+
+## 96 · Balanced headlines
+
+**Category:** Design Details
+
+**What it does (plain English):** Headlines wrap into even lines instead of one full line plus a lonely word underneath.
+
+**Best used on:** Hero headlines, section titles, card titles, banners
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply text-wrap: balance to headlines and short titles on [site] (hero, section headings, card titles) so lines wrap evenly with no orphan word dangling on the last line. Keep it to headings/short text — body paragraphs use normal wrapping (or text-wrap: pretty where supported). Check the longest and shortest headlines at desktop, tablet and 360px mobile, and in both languages if the site is bilingual. Fallback must still look fine where balance is unsupported. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Balancing long paragraphs (slow/odd); headline still orphaning due to manual line breaks.
+
+**Source reel:** @theecommguy — 10 niche design tactics
+(17 Nov 2026)
+
+## 97 · Origin-aware popovers
+
+**Category:** Design Details
+
+**What it does (plain English):** Popovers grow out of the exact point clicked, so users instantly see what they belong to.
+
+**Best used on:** Menus, tooltips, date pickers, profile/settings popovers
+
+**Copy-paste prompt (replace [BRACKETS]):** Make popovers on [site] origin-aware: transform-origin sits at the trigger element (the corner/edge nearest the button), scaling from 0.95 with a fade over 180–250ms ease-out, closing back into the same point. If the popover flips side to fit the viewport, the origin flips with it. Add a small arrow/caret pointing at the trigger where helpful, return focus to the trigger on close, and use bottom sheets on mobile instead of cramped popovers. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Origin fixed at centre; popover detaching visually from its trigger after flipping.
+
+**Source reel:** @theecommguy — 10 niche design tactics
+(17 Nov 2026)
+
+## 98 · Strong ease-out curve
+
+**Category:** Design Details
+
+**What it does (plain English):** A strong ease-out (fast start, soft landing) makes UI feel responsive and premium.
+
+**Best used on:** Buttons, menus, panels, page transitions — site-wide motion token
+
+**Copy-paste prompt (replace [BRACKETS]):** Set a strong ease-out as the default motion curve on [site]: cubic-bezier(0.22, 1, 0.36, 1) — starts fast so the UI feels instantly responsive, lands soft so it feels premium. Define it as a token (e.g. --ease-out-strong) and apply to entrances, hovers and panel moves with 150–400ms durations; keep ease-in for exits and ease-in-out for on-screen moves. Audit and replace default/linear easings, then compare side by side: same durations, noticeably snappier feel. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Using the strong curve for exits too, making dismissals feel sticky.
+
+**Source reel:** @theecommguy — 10 niche design tactics
+(17 Nov 2026)
+
+## 99 · Masked scroll edges
+
+**Category:** Design Details
+
+**What it does (plain English):** Horizontal scrollers fade at the edges, hinting there's more to scroll without arrows or scrollbars.
+
+**Best used on:** Chip rows, logo strips, card rails, tab bars, galleries
+
+**Copy-paste prompt (replace [BRACKETS]):** Add masked scroll edges to horizontal scrollers on [site] (filter chips, card rails, tab bars): fade the leading/trailing edges with a mask gradient so content dissolves at the boundary, signalling more to scroll. The fade should strengthen only on the side that actually has more content (hide it at the start/end), update as the user scrolls, and never fade the first/last item when fully scrolled. Keep items fully tappable and ensure the mask doesn't clip focus rings. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Permanent fades hiding content at rest; mask clipping shadows/focus outlines.
+
+**Source reel:** @theecommguy — 10 niche design tactics
+(17 Nov 2026)
+
+## 100 · Tactile buttons
+
+**Category:** Design Details
+
+**What it does (plain English):** Buttons press in (scale 0.96) with a top highlight, so they feel like real physical keys.
+
+**Best used on:** Primary/secondary buttons, CTAs, keypad-style controls
+
+**Copy-paste prompt (replace [BRACKETS]):** Make buttons on [site] tactile: on press, scale to about 0.96 with a fast 100–150ms ease-out and release back with a soft settle; add a subtle top highlight (inset light line / gradient) and a soft shadow that compresses while pressed, like a real key. Apply consistently to primary and secondary buttons via shared styles, keep the pressed state visible for keyboard activation too, ensure text stays sharp (avoid blurry scaling), and respect reduced motion with a simple colour change instead. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Scaling so much text blurs; press effect delaying the actual action.
+
+**Source reel:** @theecommguy — 10 niche design tactics
+(17 Nov 2026)
+
+## 101 · Fewer alignment lines
+
+**Category:** @charles.unemployed — Polish
+
+**What it does (plain English):** Everything lines up on a few shared edges; one stray edge makes a clean page look 'off' even if users can't say why.
+
+**Best used on:** Every page — headers, cards, forms, footers
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit [page] for alignment: list every left/right edge used by text, cards, images and buttons, then snap them onto one shared grid (e.g. container edge + column edges only). Headlines, body text, card titles and buttons in the same column must share the exact same left edge. Remove one-off indents and stray padding. Show me before/after screenshots with alignment guides overlaid so I can see the stray edges disappear. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Centring everything to 'fix' it — left-aligned text still needs one strong edge.
+
+**Source reel:** @charles.unemployed — 17 design polish tips
+(12 Dec 2026)
+
+## 102 · Meta tags + preview image
+
+**Category:** @charles.unemployed — Polish
+
+**What it does (plain English):** When the page link is shared on WhatsApp/social, it shows a proper title, description and image instead of a blank box.
+
+**Best used on:** Every public page, especially service/landing pages shared on WhatsApp
+
+**Copy-paste prompt (replace [BRACKETS]):** Add complete social preview tags to [page]: a clear title (under 60 characters), a one-sentence description with the main benefit and location, and a 1200x630 preview image with the business name and offer readable at small size. Add the same for Twitter/X cards, a favicon, and a canonical URL. Test by pasting the link into a WhatsApp chat draft and a preview checker — the card must look like an advert, not an error. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Preview image text too small to read in a chat bubble; same generic title on every page.
+
+**Source reel:** @charles.unemployed — 17 design polish tips
+(12 Dec 2026)
+
+## 103 · Animations at 24fps or smoother
+
+**Category:** @charles.unemployed — Polish
+
+**What it does (plain English):** Motion must update at least 24 times a second; choppy animation looks broken and cheap.
+
+**Best used on:** All animation — menus, hovers, scroll effects, loaders
+
+**Copy-paste prompt (replace [BRACKETS]):** Check every animation on [site] runs smoothly at 24fps minimum, ideally 60fps: animate only transform and opacity (never width/height/top/left in a loop), use requestAnimationFrame or CSS transitions, and avoid animating large blurred/shadowed areas. Test on a mid-range Android phone with CPU throttling in dev tools. Any animation that stutters gets simplified or removed — smooth and simple beats fancy and choppy. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Animating box-shadow/filter on big elements; testing only on a fast desktop.
+
+**Source reel:** @charles.unemployed — 17 design polish tips
+(12 Dec 2026)
+
+## 104 · All shades from one hue family
+
+**Category:** @charles.unemployed — Polish
+
+**What it does (plain English):** Greys, tints and shadows share the brand hue, so the palette feels designed instead of muddy.
+
+**Best used on:** Whole site colour system, dark mode, dashboards
+
+**Copy-paste prompt (replace [BRACKETS]):** Rebuild the colour palette of [site] from one hue family: pick the brand hue (e.g. teal [hex]) and derive backgrounds, borders, greys, text shades and shadows by varying lightness/saturation of that same hue instead of using neutral grey. Define them as tokens (--surface, --border, --text-muted) and replace hard-coded greys everywhere. Check contrast stays AA, then show before/after — the page should feel like one material, not grey boxes on a coloured brand. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Tinting so strongly text looks coloured; breaking contrast while 'warming' greys.
+
+**Source reel:** @charles.unemployed — 17 design polish tips
+(12 Dec 2026)
+
+## 105 · Buttons never wrap to two lines
+
+**Category:** @charles.unemployed — Polish
+
+**What it does (plain English):** Button text stays on one line; a wrapped button looks broken and changes the layout height.
+
+**Best used on:** All buttons, especially mobile CTAs and nav
+
+**Copy-paste prompt (replace [BRACKETS]):** Fix buttons on [site] so labels never wrap: set white-space:nowrap, give buttons enough horizontal padding, allow the button to grow or the label to shorten on small screens ('Book a free consultation' → 'Book free call' on mobile), and set a minimum tap height of 44px. Audit at 320px and 360px widths, in Arabic/RTL if used, and with the longest real labels. No button may grow taller than its neighbours in a row. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Shrinking font to unreadable size to force one line; truncating with … on the main CTA.
+
+**Source reel:** @charles.unemployed — 17 design polish tips
+(12 Dec 2026)
+
+## 106 · Eased gradients, no hard bands
+
+**Category:** @charles.unemployed — Polish
+
+**What it does (plain English):** Gradients ease in/out instead of stopping abruptly, so there is no visible stripe where colours meet.
+
+**Best used on:** Hero backgrounds, overlays on photos, fade-outs, buttons
+
+**Copy-paste prompt (replace [BRACKETS]):** Replace hard-stop gradients on [page] with eased multi-stop gradients: add intermediate colour stops following an ease curve (more stops near the ends) so blends have no visible band or hard edge, especially where a photo fades into the page background. Match the end colour exactly to the section background. Check on a phone at full brightness and in dark mode — the join should be invisible. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Banding from too few stops; end colour slightly different from background showing a seam.
+
+**Source reel:** @charles.unemployed — 17 design polish tips
+(12 Dec 2026)
+
+## 107 · Slashed zeros in codes and IDs
+
+**Category:** @charles.unemployed — Polish
+
+**What it does (plain English):** Codes use a slashed zero (0̸) or distinct font so 0 never gets confused with the letter O.
+
+**Best used on:** Booking codes, order IDs, OTPs, invoice numbers, dashboards
+
+**Copy-paste prompt (replace [BRACKETS]):** Display codes and IDs on [site] (booking refs, order numbers, OTPs) in a font with a slashed/dotted zero and clearly distinct 1/l/I characters, with letter-spacing slightly increased and tabular numbers. Add a one-tap copy button beside every code so users rarely type it. Where users must type a code, accept both 0 and O and normalise silently. Test by reading a code aloud to someone — no 'zero or O?' questions. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Decorative font hurting normal body text; copy button copying extra spaces.
+
+**Source reel:** @charles.unemployed — 17 design polish tips
+(12 Dec 2026)
+
+## 108 · Fade overlapping elements as a group
+
+**Category:** @charles.unemployed — Polish
+
+**What it does (plain English):** When elements overlap, fade the whole group together so you don't see shapes showing through each other.
+
+**Best used on:** Logo stacks, overlapping cards/photos, badges on images, hero collages
+
+**Copy-paste prompt (replace [BRACKETS]):** Fix group fading on [component]: where elements overlap (stacked photos, avatar groups, badge over image, layered cards), apply opacity/fade to the whole group as one unit instead of each element separately, so hidden parts never show through during the transition. Use a wrapper with isolation/group opacity. Test mid-animation screenshots — at 50% fade it must look like one ghost image, not an X-ray of the layers. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Also see avatar fan-out #5 and avatar stack in this batch — group fade is the overlap fix, not the hover.
+
+**Source reel:** @charles.unemployed — 17 design polish tips
+(12 Dec 2026)
+
+## 109 · Highlights stick out, meaning stays
+
+**Category:** @charles.unemployed — Polish
+
+**What it does (plain English):** A highlighted word keeps its meaning but changes shade/weight so it stands out from surrounding text.
+
+**Best used on:** Headlines, pricing, key stats, search results, terms
+
+**Copy-paste prompt (replace [BRACKETS]):** Style highlighted words/numbers in [page] so they clearly stick out while keeping the same meaning: use a stronger shade of the brand colour plus semibold weight (not just a background marker), consistent everywhere highlights appear. Limit highlights to the 1-3 things per screen that truly matter (price, deadline, key benefit). Check contrast in light/dark mode and that a screen reader doesn't read highlighted text differently unless it is genuinely emphasised. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Highlighting half the page so nothing stands out; yellow marker clashing with brand.
+
+**Source reel:** @charles.unemployed — 17 design polish tips
+(12 Dec 2026)
+
+## 110 · Keep the focus ring visible
+
+**Category:** @charles.unemployed — Polish
+
+**What it does (plain English):** Keyboard users always see where they are; the focus outline is designed, not deleted.
+
+**Best used on:** Whole site — forms, nav, checkout, modals
+
+**Copy-paste prompt (replace [BRACKETS]):** Design visible focus states for [site]: every interactive element gets a clear 2px focus ring in brand colour with offset, shown for keyboard focus (:focus-visible) without annoying mouse users. Never use outline:none without a replacement. Test the full journey with Tab only — nav, form, modal, checkout — focus must always be visible, in logical order, and never trapped or hidden behind sticky bars. (Variant of visible keyboard focus #48, with the ring styled as part of the brand.) Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Also in #48 — this row is the styled-ring angle; ring clipped by overflow:hidden parents.
+
+**Source reel:** @charles.unemployed — 17 design polish tips
+(12 Dec 2026)
+
+## 111 · Nothing scrolls sideways
+
+**Category:** @charles.unemployed — Polish
+
+**What it does (plain English):** The page never scrolls left-right on mobile; sideways drift feels broken instantly.
+
+**Best used on:** Every page, especially with wide tables, sliders, decorative shapes
+
+**Copy-paste prompt (replace [BRACKETS]):** Eliminate horizontal scrolling on [site]: test every page at 320px, 360px and 390px, find elements wider than the viewport (absolute decorations, wide tables, long words, 100vw with scrollbar), and fix them with max-width:100%, overflow handling on the component only, and word-breaking for long strings. Intentional horizontal scrollers (chip rows, galleries) must be contained in their own area with masked edges (see #99). The page body itself must never move sideways. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** overflow-x:hidden on body hiding the real bug and clipping shadows/menus.
+
+**Source reel:** @charles.unemployed — 17 design polish tips
+(12 Dec 2026)
+
+## 112 · No thin, small text
+
+**Category:** @charles.unemployed — Polish
+
+**What it does (plain English):** Light-weight tiny text is unreadable on phones in sunlight; body text stays solid and big enough.
+
+**Best used on:** Body copy, captions, footers, prices, form hints
+
+**Copy-paste prompt (replace [BRACKETS]):** Fix thin/small text on [site]: body text minimum 16px and regular (400) weight or heavier, captions/hints minimum 13-14px, no font-weight 300 for anything users must read. Prices, dates and phone numbers get semibold. Check the footer, form hints and grey secondary text outdoors on a phone at 50% brightness — if you squint, it fails. Keep the hierarchy with size/colour instead of thinness. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Making everything bold so hierarchy disappears; grey-on-grey 'elegant' text.
+
+**Source reel:** @charles.unemployed — 17 design polish tips
+(12 Dec 2026)
+
+## 113 · Urgency in words, not just colour
+
+**Category:** @charles.unemployed — Polish
+
+**What it does (plain English):** Deadlines and warnings are written in words, not only shown as red/amber colour.
+
+**Best used on:** Offers, stock, deadlines, errors, booking cut-offs
+
+**Copy-paste prompt (replace [BRACKETS]):** Rewrite urgency/warning signals on [page] in words, not colour alone: 'Only 3 left', 'Offer ends Thursday 9pm', 'Payment failed — try another card' as real text beside any red/amber styling. Colour-blind users and greyscale screenshots must still understand the urgency. Keep it honest — only real stock/deadlines, updated automatically, removed when expired. Pair with an icon where helpful, but the words carry the meaning. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Fake countdowns/urgency; red text with no explanation of what to do.
+
+**Source reel:** @charles.unemployed — 17 design polish tips
+(12 Dec 2026)
+
+## 114 · Full screens sized in svh
+
+**Category:** @charles.unemployed — Polish
+
+**What it does (plain English):** Full-height sections use svh units so mobile browser bars don't crop or jump the hero.
+
+**Best used on:** Hero sections, landing pages, app-like screens, modals
+
+**Copy-paste prompt (replace [BRACKETS]):** Size full-screen sections on [site] with svh/dvh units instead of vh/100%: hero min-height:100svh so mobile Safari/Chrome address bars don't crop the CTA or cause jumpiness when they hide on scroll. Keep critical content (headline, CTA) inside the safe area with padding, and test scrolling on a real iPhone and Android — the hero must not resize-jump while scrolling. Provide a vh fallback line before the svh line for old browsers. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** 100vh hero with CTA hidden under the browser bar; layout jumping as bars show/hide.
+
+**Source reel:** @charles.unemployed — 17 design polish tips
+(12 Dec 2026)
+
+## 115 · Tint shadows with the surface colour
+
+**Category:** @charles.unemployed — Polish
+
+**What it does (plain English):** Shadows carry a hint of the background/brand colour instead of flat black, looking softer and richer.
+
+**Best used on:** Cards, buttons, menus, modals on coloured backgrounds
+
+**Copy-paste prompt (replace [BRACKETS]):** Tint shadows on [site] with the surface/brand colour: replace pure-black shadows with a deep shade of the brand hue at low opacity, layered (small tight shadow + larger soft one, see layered shadows #95). Cards on teal-tinted backgrounds get teal-tinted shadows; dark mode shadows get darker, not lighter. Define shadow tokens per surface so it stays consistent. Compare before/after — elements should sit in the scene, not float over grey fog. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Coloured shadows so strong they look like glows; black shadows on coloured cards looking dirty.
+
+**Source reel:** @charles.unemployed — 17 design polish tips
+(12 Dec 2026)
+
+## 116 · Hang quote marks outside the text block
+
+**Category:** @charles.unemployed — Polish
+
+**What it does (plain English):** Opening quote marks hang in the margin so the quote text itself aligns cleanly with other text.
+
+**Best used on:** Testimonials, pull quotes, reviews, hero quotes
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply hanging punctuation to quotes/testimonials on [page]: the opening quote mark hangs outside the left edge of the text block so the first letter aligns with the text below/around it. Use text-indent or hanging-punctuation where supported with a manual offset fallback, keep it working at mobile width without clipping, and apply the same to large decorative quote glyphs. The quote block's text edge must line up with neighbouring headings. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Quote mark clipped by container padding; hanging so far it collides with the avatar.
+
+**Source reel:** @charles.unemployed — 17 design polish tips
+(12 Dec 2026)
+
+## 117 · Final QA sweep — no-mistakes pass (summary row)
+
+**Category:** @charles.unemployed — Polish
+
+**What it does (plain English):** A last deliberate pass hunting small mistakes before launch; labelled summary row for the reel's closing point.
+
+**Best used on:** Pre-launch checklist for every site/page
+
+**Copy-paste prompt (replace [BRACKETS]):** Run a final no-mistakes QA sweep on [site] before launch: check every link and button works, no placeholder/lorem text, no 'Miltide'-style spelling errors in brand names, phone/WhatsApp/email links correct, prices and dates current, images not stretched, forms submit and confirm, 404 page helpful, favicon and preview image set, and test on one real Android and one iPhone. Fix list first, then re-test only the fixes. Do not launch with known small mistakes — users read them as 'this business is careless'. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Summary row (17th point not separately clear in source) — treat as checklist, not a visual effect.
+
+**Source reel:** @charles.unemployed — 17 design polish tips
+(12 Dec 2026)
+
+## 118 · 3D tilt with glare under cursor
+
+**Category:** @charles.unemployed — Transitions
+
+**What it does (plain English):** Card tilts in 3D toward the cursor and a light glare follows the pointer, like a glossy physical card.
+
+**Best used on:** Product cards, pricing cards, portfolio, membership cards
+
+**Copy-paste prompt (replace [BRACKETS]):** Add 3D tilt + glare to [card]: as the cursor moves over it, the card rotates in perspective (max 8-10 degrees) toward the pointer with smooth lerp following, and a soft radial glare highlight tracks the cursor position across the surface. On leave, it eases back flat in ~400ms. Touch devices get no tilt (or a gentle press scale). Keep text readable at max tilt, disable for reduced motion, and use it on featured cards only, not a whole grid. (Related: velocity tilt #19 — this adds the glare.) Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Tilt so strong text distorts; glare washing out the price/CTA.
+
+**Source reel:** @charles.unemployed — 20 high-craft transitions
+(11 Dec 2026)
+
+## 119 · Number pop-in, staggered digits
+
+**Category:** @charles.unemployed — Transitions
+
+**What it does (plain English):** Digits pop in one after another with a tiny scale bounce, instead of the number appearing at once.
+
+**Best used on:** Stats, prices, counters, scores, OTP/code display
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate [number/stat] with staggered digit pop-in: each digit scales from 0.6 with opacity 0 to full size with a soft overshoot, staggered 40-60ms left to right, total under 700ms, triggered once when visible. Keep commas/decimals/currency fixed from the start, tabular numbers so width never shifts, and screen readers announce the final value once. (Variant of number odometer #2 — pop-in suits short numbers, odometer suits big stats.) Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #2 as odometer; popping every price on a grid becomes noise.
+
+**Source reel:** @charles.unemployed — 20 high-craft transitions
+(11 Dec 2026)
+
+## 120 · Text state swap with side blur
+
+**Category:** @charles.unemployed — Transitions
+
+**What it does (plain English):** Changing text slides/blur-swaps sideways, so state changes (e.g. 'Add' → 'Added') feel connected.
+
+**Best used on:** Buttons changing label, status text, tab content, price updates
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate text state swaps on [button/status]: outgoing text slides a few px sideways while blurring and fading, incoming text enters from the opposite side sharpening into place, 200-280ms ease-out, container width animates smoothly if lengths differ. Use for 'Add to cart' → 'Added ✓', 'Follow' → 'Following', live price/status updates. Rapid changes must settle on the latest text, and aria-live announces the new state once. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Width jumping pushing neighbouring buttons; blur so heavy text looks broken mid-swap.
+
+**Source reel:** @charles.unemployed — 20 high-craft transitions
+(11 Dec 2026)
+
+## 121 · Confetti burst landing on the button
+
+**Category:** @charles.unemployed — Transitions
+
+**What it does (plain English):** A small confetti burst celebrates success and settles onto/around the button that caused it.
+
+**Best used on:** Order placed, signup complete, payment success, milestones
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a confetti burst to [success action]: on real confirmation (order/payment/signup success), 30-50 small brand-coloured pieces burst from the button, arc with gravity, and fade/settle around it within 900ms — once only. Canvas or lightweight DOM, paused off-screen, never blocking the success message or next button. Reduced-motion users get a simple checkmark + text. Do not fire on click, only on confirmed success, and never on errors or routine saves. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Confetti on every click feeling childish; pieces covering the order number.
+
+**Source reel:** @charles.unemployed — 20 high-craft transitions
+(11 Dec 2026)
+
+## 122 · Gooey plus reveal
+
+**Category:** @charles.unemployed — Transitions
+
+**What it does (plain English):** A plus button stretches like goo as it opens into actions, merging/splitting like liquid blobs.
+
+**Best used on:** Floating action button, add menus, quick-action dials
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a gooey plus reveal for [floating add button]: tapping + stretches it with a liquid/goo filter as 3-4 action buttons blob out and separate into place (staggered 40ms), the + rotating to ×; closing reverses the merge. Keep it 350-450ms, actions labelled with text not icons only, tap targets 44px, Esc/outside tap closes. Provide a simple scale/fade fallback where SVG goo filters are heavy on low-end phones. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Goo filter tanking frame rate; unlabelled mystery actions.
+
+**Source reel:** @charles.unemployed — 20 high-craft transitions
+(11 Dec 2026)
+
+## 123 · Icon swap (morph in place)
+
+**Category:** @charles.unemployed — Transitions
+
+**What it does (plain English):** One icon morphs into another in the same spot (play→pause, menu→close) instead of cutting.
+
+**Best used on:** Media controls, menu buttons, theme toggle, favourite
+
+**Copy-paste prompt (replace [BRACKETS]):** Morph icon swaps on [button] in place: the two icons share one box, crossfading with slight scale/blur (see #73) or better, morphing shared strokes (play triangle splits into pause bars; hamburger lines rotate into ×) over 200-250ms. Update aria-label to the new action, keep the button size fixed, and handle rapid taps by settling on the latest state. (Also in #73 crossfade — this row is the true morph version.) Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #73; morph paths looking melted halfway.
+
+**Source reel:** @charles.unemployed — 20 high-craft transitions
+(11 Dec 2026)
+
+## 124 · Success check draw-in
+
+**Category:** @charles.unemployed — Transitions
+
+**What it does (plain English):** A circle and tick draw themselves to confirm success, calmer than confetti.
+
+**Best used on:** Form submitted, payment done, saved, verified states
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a success check to [confirmation]: a circle stroke draws around, then the tick draws inside it (stroke-dashoffset), total 500-700ms ease-out, followed by the success text fading in. Fire only on real success, once, with aria-live text ('Saved', 'Payment received') so it works without animation. Reduced motion shows the completed check instantly. (Variant of checkmark draw #8 — circle+tick suits full confirmations.) Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #8; playing the check before the server confirms.
+
+**Source reel:** @charles.unemployed — 20 high-craft transitions
+(11 Dec 2026)
+
+## 125 · Avatar group hover spread
+
+**Category:** @charles.unemployed — Transitions
+
+**What it does (plain English):** Stacked avatars spread apart on hover so each face/name can be seen.
+
+**Best used on:** Team rows, social proof, collaborators, attendees
+
+**Copy-paste prompt (replace [BRACKETS]):** Make the avatar group on [section] spread on hover/focus: overlapping avatars (see fan-out #5) separate with a small stagger so each face is fully visible, showing name tooltip/label for the hovered person, then re-stack on leave. On touch, tapping the group opens a simple list of names. Keep the group width reserved so surrounding text doesn't jump, and give screen readers the full name list as text. (Also in #5 — this adds name labels.) Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #5; spread pushing layout sideways.
+
+**Source reel:** @charles.unemployed — 20 high-craft transitions
+(11 Dec 2026)
+
+## 126 · Card stack hover fan
+
+**Category:** @charles.unemployed — Transitions
+
+**What it does (plain English):** A stack of cards fans out on hover, hinting there are more cards/photos inside.
+
+**Best used on:** Galleries, case studies, testimonial stacks, product photos
+
+**Copy-paste prompt (replace [BRACKETS]):** Add card-stack hover to [stack]: at rest 3 cards sit slightly rotated/offset; on hover/focus they fan out (rotate/translate apart, 300ms ease-out) revealing each card's edge/title, and clicking opens the gallery/detail. On mobile, show a '1/5' count badge and swipe instead of hover. Keep shadows soft, ensure the top card's text stays readable, and don't fan so wide it overlaps neighbouring content. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Fan covering the CTA; hover-only discovery with no mobile hint.
+
+**Source reel:** @charles.unemployed — 20 high-craft transitions
+(11 Dec 2026)
+
+## 127 · Error shake, smaller last shake
+
+**Category:** @charles.unemployed — Transitions
+
+**What it does (plain English):** Invalid input shakes side to side, each shake smaller than the last, like a head saying no.
+
+**Best used on:** Login, OTP, payment, form validation
+
+**Copy-paste prompt (replace [BRACKETS]):** Add error shake to [field/form]: on invalid submit, the field shakes horizontally with decreasing amplitude (e.g. 8px → 5px → 2px) over ~350ms, paired with a red border and a written message explaining the fix (see #53). Shake once per submit, keep the typed value, move focus to the field, and never shake the whole page. Reduced motion: no shake, message + border only. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Shaking without explaining the fix; shaking on every keystroke.
+
+**Source reel:** @charles.unemployed — 20 high-craft transitions
+(11 Dec 2026)
+
+## 128 · Input clear dissolve
+
+**Category:** @charles.unemployed — Transitions
+
+**What it does (plain English):** Clearing a search/input dissolves the text away instead of vanishing instantly.
+
+**Best used on:** Search bars, filters, form fields with clear (×) button
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate input clearing on [search/field]: tapping the × clear button fades/blurs the text out over 150-200ms while the field stays focused and ready to type, results reset smoothly without a page jump, and the × disappears. Keep the clear button 44px, labelled 'Clear search' for screen readers, and ensure clearing also resets filters/scroll sensibly. Instant-clear fallback for reduced motion. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Dissolve delaying typing; clearing search but leaving filters applied.
+
+**Source reel:** @charles.unemployed — 20 high-craft transitions
+(11 Dec 2026)
+
+## 129 · Skeleton loader + reveal handoff
+
+**Category:** @charles.unemployed — Transitions
+
+**What it does (plain English):** Grey skeleton blocks hold the layout, then real content fades in exactly in their place.
+
+**Best used on:** Feeds, product grids, dashboards, search results
+
+**Copy-paste prompt (replace [BRACKETS]):** Use skeleton + reveal on [list/grid]: while loading, show skeleton blocks matching the real layout's sizes (image box, title lines, price line) with a subtle shimmer, then crossfade real content in place with no layout shift. Skeletons appear only if loading takes over ~300ms (no flash for fast loads), and errors replace skeletons with a retry message. (Variant of skeleton handoff #15 — match skeleton shapes to real content.) Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #15; skeleton shapes not matching real content causing jumps.
+
+**Source reel:** @charles.unemployed — 20 high-craft transitions
+(11 Dec 2026)
+
+## 130 · Text reveal (masked lines rise)
+
+**Category:** @charles.unemployed — Transitions
+
+**What it does (plain English):** Headline lines rise up from behind a mask, one after another, like theatre curtains.
+
+**Best used on:** Hero headlines, section titles, landing pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Add masked text reveal to [headline]: split into lines, each line rises from below its own overflow mask with slight stagger (60-80ms), 500-700ms strong ease-out, once on load/scroll into view. Final text must be real selectable text, screen readers read it once normally, and layout height is reserved from the start. (Related: mask reveal #75, text decode #3 — line-rise is the elegant option.) Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Lines re-wrapping on mobile breaking the mask; reveal delaying the message.
+
+**Source reel:** @charles.unemployed — 20 high-craft transitions
+(11 Dec 2026)
+
+## 131 · Shimmer text
+
+**Category:** @charles.unemployed — Transitions
+
+**What it does (plain English):** A light sheen sweeps across headline text, drawing the eye once.
+
+**Best used on:** Hero keywords, premium/AI features, loading states
+
+**Copy-paste prompt (replace [BRACKETS]):** Add shimmer text to [headline/keyword]: a soft light gradient sweeps across the letters once (or very slowly) using background-clip:text, 1.2-1.8s, then rests as normal readable text. Use on one keyword, not whole paragraphs. Ensure the resting state passes contrast, the text remains selectable/real, and reduced-motion users see plain text. Never loop fast — constant shimmer reads as a loading skeleton. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Looping shimmer making text look unfinished; low contrast mid-sweep.
+
+**Source reel:** @charles.unemployed — 20 high-craft transitions
+(11 Dec 2026)
+
+## 132 · Organic shimmer (irregular light)
+
+**Category:** @charles.unemployed — Transitions
+
+**What it does (plain English):** Shimmer with uneven, natural timing/edges instead of a mechanical straight sweep.
+
+**Best used on:** Premium hero text, glass/metal surfaces, AI features
+
+**Copy-paste prompt (replace [BRACKETS]):** Make the shimmer on [element] organic: vary the sweep speed and gradient softness so light moves like a real reflection (slow-fast-slow, feathered edges, slight angle), one pass on view/hover, then rest. Apply to [headline keyword / card surface] only, keep resting contrast AA, and pause off-screen. Compare with the straight shimmer (#131 in this batch) — organic suits premium, straight suits loading. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** So subtle nobody notices, or so wavy it looks like a glitch.
+
+**Source reel:** @charles.unemployed — 20 high-craft transitions
+(11 Dec 2026)
+
+## 133 · Dropdown menu morph
+
+**Category:** @charles.unemployed — Transitions
+
+**What it does (plain English):** The button morphs/expands into its dropdown menu as one shape, instead of a box popping in.
+
+**Best used on:** Nav menus, account menus, filter dropdowns, action menus
+
+**Copy-paste prompt (replace [BRACKETS]):** Morph [button] into its dropdown: the button surface expands into the menu panel (shared background/radius), items fade/stagger in after the shape lands, total 250-350ms ease-out; closing shrinks back into the button. Menu opens from the button's position (origin-aware, see #17/#97), Esc/outside click closes, keyboard arrows navigate, focus returns to the button. Mobile: bottom sheet instead if the menu is long. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Morph distorting text mid-animation; menu wider than screen on mobile.
+
+**Source reel:** @charles.unemployed — 20 high-craft transitions
+(11 Dec 2026)
+
+## 134 · Toast opens slow, leaves fast
+
+**Category:** @charles.unemployed — Transitions
+
+**What it does (plain English):** Notifications arrive gently but dismiss quicker than they came, so they never linger.
+
+**Best used on:** Toasts, snackbars, confirmation messages
+
+**Copy-paste prompt (replace [BRACKETS]):** Tune toast timing on [site]: enter 300-350ms ease-out (slide/fade from edge), stay readable 4-6s (longer if it has an Undo action), exit 180-220ms ease-in — leaving faster than arriving. Stack multiple toasts neatly (see toast stack #6), pause the timer on hover/focus, and announce via aria-live. (Variant of exits shorter #83 applied to toasts.) Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #6/#83; toast leaving before users read the Undo option.
+
+**Source reel:** @charles.unemployed — 20 high-craft transitions
+(11 Dec 2026)
+
+## 135 · Like button burst
+
+**Category:** @charles.unemployed — Transitions
+
+**What it does (plain English):** Tapping like gives a small particle/ring burst and the heart fills with a pop.
+
+**Best used on:** Favourites, wishlist, social proof, saved items
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate the like/favourite button on [card/post]: on tap, the heart scales with a pop (1 → 1.25 → 1), fills with colour, and emits a tiny ring/particle burst (6-8 dots, 400ms); unliking simply unfills without the burst. Update the count with a digit roll, persist the state, keep 44px target and aria-pressed. (Related: liquid heart #20 — burst is the playful version.) Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Burst on unlike too; count and heart disagreeing after refresh.
+
+**Source reel:** @charles.unemployed — 20 high-craft transitions
+(11 Dec 2026)
+
+## 136 · Learn-more arrow opens on hover
+
+**Category:** @charles.unemployed — Transitions
+
+**What it does (plain English):** The arrow beside 'Learn more' slides out/grows on hover, inviting the click.
+
+**Best used on:** Card links, service lists, blog cards, CTAs
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate learn-more links on [cards/list]: at rest show 'Learn more' with a small arrow; on hover/focus the arrow slides right 4-6px and the underline/gap grows smoothly (200ms), signalling movement. Whole card should be tappable on mobile with the link text descriptive ('Learn more about CV writing', see #46). Keep the motion subtle and identical across all cards. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Arrow moving but card not clickable; vague 'Learn more' links for screen readers.
+
+**Source reel:** @charles.unemployed — 20 high-craft transitions
+(11 Dec 2026)
+
+## 137 · Checkbox tick draw
+
+**Category:** @charles.unemployed — Transitions
+
+**What it does (plain English):** The tick draws itself inside the box when checked, instead of appearing instantly.
+
+**Best used on:** Forms, filters, task lists, consent, settings
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate checkboxes on [form/filters]: checking draws the tick stroke inside the box (150-200ms) while the box fills with brand colour; unchecking fades the tick out quickly. Keep the native checkbox semantics (real input, label click works, focus ring visible), 44px tap row, and instant state for reduced motion. Indeterminate state (select-all) shows a dash. (Small-scale variant of checkmark draw #8.) Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Custom checkbox breaking keyboard/screen-reader behaviour.
+
+**Source reel:** @charles.unemployed — 20 high-craft transitions
+(11 Dec 2026)
+
+## 138 · Liquid cursor reveal
+
+**Category:** @charles.unemployed — Website Effects
+
+**What it does (plain English):** Moving the cursor stirs a fluid layer that reveals a second image underneath, like wiping fog.
+
+**Best used on:** Hero images, before/after, portfolio, product reveal
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a liquid cursor reveal hero on [page]: two stacked images (e.g. plain product / lifestyle, before/after); moving the cursor stirs a fluid distortion mask that reveals the second image where the cursor passes, with the reveal slowly healing behind it. WebGL/canvas, lazy-loaded, paused off-screen, headline/CTA usable without it. Mobile fallback: tap-drag reveal or auto-playing wipe. (Related: liquid distortion #33, before/after hero #32 — this is cursor-stirred.) Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Effect hiding the main message; GPU drain on low-end phones.
+
+**Source reel:** @charles.unemployed — 10 website effects designed not generated
+(12 Dec 2026)
+
+## 139 · 3D page flythrough on scroll
+
+**Category:** @charles.unemployed — Website Effects
+
+**What it does (plain English):** Scrolling flies the camera through a 3D scene/page, sections passing like rooms.
+
+**Best used on:** Product launches, portfolios, storytelling landing pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Create a scroll-driven 3D flythrough for [landing page]: scrolling moves a camera forward through [scene/sections], each section's headline/CTA pinning readable at its stop before flying to the next. Scroll must stay user-controlled (no hijack), progress indicator visible, total stops 4-6. Provide a normal stacked-sections fallback for mobile/reduced motion/SEO with identical content. Keep text as real HTML over the canvas. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Scroll-jacking trapping users; content invisible to search/screen readers.
+
+**Source reel:** @charles.unemployed — 10 website effects designed not generated
+(12 Dec 2026)
+
+## 140 · Object click momentum + colour change
+
+**Category:** @charles.unemployed — Website Effects
+
+**What it does (plain English):** Clicked 3D object spins/flies with real momentum physics and changes colour on impact.
+
+**Best used on:** Interactive product viewers, playful brand heroes, configurators
+
+**Copy-paste prompt (replace [BRACKETS]):** Add physics interaction to [3D object/product]: clicking/dragging throws it with momentum — it spins, decelerates naturally, bounces softly off bounds, and changes colour/finish on click or impact (cycling real product colours). Use a lightweight physics approach, cap velocity so it never leaves view, and show the selected colour name/price in HTML. Mobile: drag to spin, tap to change colour. Reduced motion: static viewer with colour swatches. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Object flying off-screen; colours that don't match real product options.
+
+**Source reel:** @charles.unemployed — 10 website effects designed not generated
+(12 Dec 2026)
+
+## 141 · Particle disintegration model
+
+**Category:** @charles.unemployed — Website Effects
+
+**What it does (plain English):** A 3D model/product dissolves into thousands of particles and reforms as the next shape.
+
+**Best used on:** Hero transitions, product morphs, logo reveals
+
+**Copy-paste prompt (replace [BRACKETS]):** Build particle disintegration for [hero/product]: the model/image breaks into particles that drift and reassemble into [next product/logo/headline shape], triggered by scroll or button, 1.5-2.5s, with the final state crisp and readable. Cap particle count for mid-range phones, lazy-load, pause off-screen, and provide static image crossfade fallback. Use once as the hero moment — never on every section. (Related: particle portrait #34, dither explosion #35.) Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Particles never reforming cleanly; melting the product users need to recognise.
+
+**Source reel:** @charles.unemployed — 10 website effects designed not generated
+(12 Dec 2026)
+
+## 142 · Genie scroll cards pinch and snap
+
+**Category:** @charles.unemployed — Website Effects
+
+**What it does (plain English):** Cards pinch/squeeze like a genie lamp as they scroll, then snap flat into place.
+
+**Best used on:** Card rails, feature lists, galleries, pricing tiers
+
+**Copy-paste prompt (replace [BRACKETS]):** Add genie scroll cards to [rail/list]: as each card enters/leaves the viewport edge it pinches (scaleX/skew toward the edge) like being sucked into a lamp, then snaps flat with a soft settle when centred. Scroll-linked, 60fps transform-only, cards fully readable when settled, snap points so one card rests centred. Mobile swipe works identically; reduced motion shows plain snap scrolling. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Text unreadable while pinched at rest; snap fighting the user's scroll.
+
+**Source reel:** @charles.unemployed — 10 website effects designed not generated
+(12 Dec 2026)
+
+## 143 · 3D product flip, label swaps mid-turn
+
+**Category:** @charles.unemployed — Website Effects
+
+**What it does (plain English):** Product flips in 3D and its label/price swaps at the exact mid-turn moment.
+
+**Best used on:** Product cards, pricing plans, before/after, feature flips
+
+**Copy-paste prompt (replace [BRACKETS]):** Build 3D flip cards for [products/plans]: hover/tap flips the card 180 degrees in perspective (450-600ms); at the 90-degree mid-turn, the label/price/content swaps so the back face shows [details/price/CTA] cleanly, never mirrored text. Keyboard focus flips or reveals the back content, mobile uses tap with a visible 'Details' hint, and both faces' content exists in HTML for SEO/screen readers. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Mirrored text on the back; flip hiding the price from mobile users.
+
+**Source reel:** @charles.unemployed — 10 website effects designed not generated
+(12 Dec 2026)
+
+## 144 · Hyperspace tunnel scroll
+
+**Category:** @charles.unemployed — Website Effects
+
+**What it does (plain English):** Scrolling zooms through a starfield/tunnel, sections appearing as you pass through.
+
+**Best used on:** Launch pages, tech/AI products, event pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Create a hyperspace tunnel hero for [page]: scrolling accelerates stars/lines past the camera toward a vanishing point, with [headline sections] scaling in at intervals and settling readable. User-controlled scroll only, speed capped, 3-5 stops maximum, exit to normal page content after. Fallback: static starfield hero with same copy. Respect reduced motion strictly — this effect can cause motion sickness. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Motion sickness; users unable to reach pricing/contact.
+
+**Source reel:** @charles.unemployed — 10 website effects designed not generated
+(12 Dec 2026)
+
+## 145 · Clip-path reveal, line to fullscreen
+
+**Category:** @charles.unemployed — Website Effects
+
+**What it does (plain English):** A thin line/slit grows via clip-path until the image/video fills the whole screen.
+
+**Best used on:** Hero reveals, video sections, case-study openers
+
+**Copy-paste prompt (replace [BRACKETS]):** Add clip-path reveal to [hero/video section]: it starts as a thin horizontal line/slit in the page, then as it scrolls into view (or on play click) the clip-path expands smoothly to fullscreen over 800-1200ms ease-out, headline fading in after. Content inside must not scale/distort — only the mask grows. Mobile: expand to full width/70svh. Reduced motion: simple fade. Keep a close/skip if it covers navigation. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Mask growing but content squashing; fullscreen trapping scroll.
+
+**Source reel:** @charles.unemployed — 10 website effects designed not generated
+(12 Dec 2026)
+
+## 146 · Cylinder carousel
+
+**Category:** @charles.unemployed — Website Effects
+
+**What it does (plain English):** Cards bend around an invisible 3D cylinder and rotate like a carousel drum.
+
+**Best used on:** Galleries, testimonials, product ranges, team members
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a cylinder carousel for [gallery/items]: cards are arranged around a 3D cylinder (rotateY + translateZ), dragging/scrolling rotates the drum with momentum and snap to the front card, side cards curving away with slight dimming. Front card fully readable/clickable, arrows + dots for non-drag users, keyboard navigable, mobile swipe with snap. Fallback: flat horizontal snap rail. (Related: carousel depth #9 — cylinder is the full 3D version.) Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Side cards' text distorted; drag fighting page scroll.
+
+**Source reel:** @charles.unemployed — 10 website effects designed not generated
+(12 Dec 2026)
+
+## 147 · Agentic build — cursors build the site
+
+**Category:** @charles.unemployed — Website Effects
+
+**What it does (plain English):** A swarm of labelled cursors flies around building the page live on scroll, showing AI at work.
+
+**Best used on:** AI/agency landing pages, product demos, 'how it works' sections
+
+**Copy-paste prompt (replace [BRACKETS]):** Create an agentic-build demo section on [page]: as the user scrolls, several labelled cursors (e.g. 'Design', 'Copy', 'Code') fly in, drag blocks into place, type headline text, and assemble a mini website mockup step by step, ending on the finished design with a CTA. Scripted timeline tied to scroll progress, skippable, final state visible without animation for SEO/reduced motion. Keep labels honest — it's a demo illustration, not a live claim. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Implying real-time AI work that isn't happening; animation blocking the CTA.
+
+**Source reel:** @charles.unemployed — 10 website effects designed not generated
+(12 Dec 2026)
+
+## 148 · Squash and stretch (principle)
+
+**Category:** @charles.unemployed — Principles
+
+**What it does (plain English):** Objects squash on impact and stretch in motion, giving weight and life — used sparingly in UI.
+
+**Best used on:** Buttons, toggles, icons, loaders, playful brands
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply squash-and-stretch to [component]: on press/land it squashes slightly (scaleY 0.92, scaleX 1.04) then recovers with a soft spring, preserving volume feel, 200-300ms. Use on buttons, toggles (see toggle squash #11) and icons; keep professional/finance UI subtle or none. (Also in #85 — this is the underlying principle; #85/#11 are implementations.) Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #11/#85; cartoon bounce on serious checkout/payment UI.
+
+**Source reel:** @charles.unemployed — 20 principles UX/animation
+(12 Dec 2026)
+
+## 149 · Anticipation — wind-up before action
+
+**Category:** @charles.unemployed — Principles
+
+**What it does (plain English):** A tiny opposite move first (pull back before jump) makes the main action read clearly.
+
+**Best used on:** Menus, drawers, page transitions, hero entrances
+
+**Copy-paste prompt (replace [BRACKETS]):** Add anticipation to [menu/drawer/hero element]: before the main move, a brief 80-120ms wind-up in the opposite direction (drawer nudges in 4px before sliding out; headline dips before rising), then the action with ease-out. Keep total under 450ms, never delay urgent feedback (button press, error). (Also in #86 — apply where users might miss the movement.) Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #86; wind-up making controls feel laggy.
+
+**Source reel:** @charles.unemployed — 20 principles UX/animation
+(12 Dec 2026)
+
+## 150 · Staging — one clear focus
+
+**Category:** @charles.unemployed — Principles
+
+**What it does (plain English):** Each screen stages one main subject; everything else supports it, nothing competes.
+
+**Best used on:** Heroes, product pages, pricing, dashboards
+
+**Copy-paste prompt (replace [BRACKETS]):** Restage [page/screen] around one focus: decide the single thing users should notice/do first ([headline+CTA / product / price]), make it biggest/highest-contrast with clear space around it, and demote everything else (smaller, quieter, lower). Remove or move competing banners/badges. Test with a 3-second squint test: a new visitor must say what the page offers and what to tap next. (Related: stage the focus #76, one primary button #22.) Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #76; two 'primary' CTAs fighting.
+
+**Source reel:** @charles.unemployed — 20 principles UX/animation
+(12 Dec 2026)
+
+## 151 · Pose-to-pose keyframes
+
+**Category:** @charles.unemployed — Principles
+
+**What it does (plain English):** Design the key poses (start, middle, end) first, then let easing fill between — motion stays intentional.
+
+**Best used on:** Complex transitions, onboarding, product animations
+
+**Copy-paste prompt (replace [BRACKETS]):** Design [animation] pose-to-pose: define the start pose, the key middle pose (where meaning changes), and the end pose as static frames first; approve those three, then animate between them with ease-out/spring and 250-450ms total. No random in-between wobble. Provide the three frames as screenshots for approval before building. Useful for onboarding, success moments and product morphs. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Animating first and hoping; middle pose looking broken/melted.
+
+**Source reel:** @charles.unemployed — 20 principles UX/animation
+(12 Dec 2026)
+
+## 152 · Follow-through — parts settle last
+
+**Category:** @charles.unemployed — Principles
+
+**What it does (plain English):** Main element stops first, attached parts (badge, shadow, contents) settle a beat later.
+
+**Best used on:** Cards, drawers, toasts, expanding panels
+
+**Copy-paste prompt (replace [BRACKETS]):** Add follow-through to [card/panel]: the container arrives first, then inner contents (title, badge, shadow) settle 40-80ms later with a smaller ease, like loose parts catching up. Keep offsets tiny (4-8px), total under 500ms, nothing blocks reading/clicking. (Also in #87 — contents-settle-last implementation.) Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #87; contents lagging so long the panel feels empty.
+
+**Source reel:** @charles.unemployed — 20 principles UX/animation
+(12 Dec 2026)
+
+## 153 · Slow in and slow out (easing)
+
+**Category:** @charles.unemployed — Principles
+
+**What it does (plain English):** Movement accelerates gently and decelerates into place; constant speed feels robotic.
+
+**Best used on:** All UI motion — panels, menus, scroll reveals
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit easing on [site]: entrances ease-out (fast start, gentle land), exits ease-in and shorter, on-screen moves ease-in-out, nothing linear except loaders/progress. Define tokens (--ease-out-strong, durations 150/250/400ms) and replace default/linear curves everywhere. (Also in #89/#98 — this is the principle behind them.) Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #89/#98; ease-in entrances feeling sluggish.
+
+**Source reel:** @charles.unemployed — 20 principles UX/animation
+(12 Dec 2026)
+
+## 154 · Arcs — move in curves
+
+**Category:** @charles.unemployed — Principles
+
+**What it does (plain English):** Natural movement follows arcs, not straight lines; curved paths feel alive and premium.
+
+**Best used on:** Floating buttons, flying-to-cart, cursor trails, hero elements
+
+**Copy-paste prompt (replace [BRACKETS]):** Move [element] along an arc instead of a straight line: e.g. add-to-cart thumbnail curves up and into the cart icon, floating actions arc out from the plus button, hero badges drift on gentle curved paths. Use offset-path or cubic-bezier translation, 400-700ms ease-out, landing exactly on target with a small settle. Reduced motion: fade in place. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Arc so wide it looks like a mistake; landing missing the target.
+
+**Source reel:** @charles.unemployed — 20 principles UX/animation
+(12 Dec 2026)
+
+## 155 · Secondary action supports the main
+
+**Category:** @charles.unemployed — Principles
+
+**What it does (plain English):** Small supporting motion (shadow, badge, background) reinforces the main action without stealing focus.
+
+**Best used on:** Buttons, cards, success states, hero sections
+
+**Copy-paste prompt (replace [BRACKETS]):** Add secondary action to [main interaction]: while the primary element moves/confirms, supporting details react subtly — shadow deepens, badge pops, background dims slightly, count rolls. Secondary motion stays smaller/slower than the main event and never triggers alone. Example: add-to-cart button confirms (main) while cart badge pulses (secondary, see #71). Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Secondary motion louder than the main action.
+
+**Source reel:** @charles.unemployed — 20 principles UX/animation
+(12 Dec 2026)
+
+## 156 · Snappy timing under 300ms
+
+**Category:** @charles.unemployed — Principles
+
+**What it does (plain English):** Everyday UI responds in under 300ms; slower feels broken, faster feels abrupt.
+
+**Best used on:** Menus, toggles, tabs, hovers, button feedback
+
+**Copy-paste prompt (replace [BRACKETS]):** Retiming pass on [site]: everyday interactions (menu, toggle, tab, hover, press) complete in 150-300ms, entrances up to 400ms, only hero/showpiece moments longer. Button press feedback starts instantly (under 100ms). Measure with slow-motion recording; anything over 300ms in daily UI gets shortened or justified. (Related: Doherty threshold #80, dropdowns #82.) Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #80/#82; cutting so short motion becomes a jump cut.
+
+**Source reel:** @charles.unemployed — 20 principles UX/animation
+(12 Dec 2026)
+
+## 157 · Exaggerated feedback for key moments
+
+**Category:** @charles.unemployed — Principles
+
+**What it does (plain English):** Important confirmations get bigger-than-life feedback so users never wonder 'did it work?'
+
+**Best used on:** Payment success, order placed, milestones, streaks
+
+**Copy-paste prompt (replace [BRACKETS]):** Exaggerate feedback only at [key moment]: payment/order success gets a clear check draw + headline + summary (plus optional confetti #121), save gets a visible 'Saved ✓' state, errors get shake + words. Routine actions stay subtle. Feedback must confirm the real result with specifics (order number, amount, next step), not just animation. Never exaggerate errors into alarms. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Celebrating routine clicks; animation without useful confirmation details.
+
+**Source reel:** @charles.unemployed — 20 principles UX/animation
+(12 Dec 2026)
+
+## 158 · Solid drawing — real 3D depth
+
+**Category:** @charles.unemployed — Principles
+
+**What it does (plain English):** Elements have consistent light, shadow and depth so the interface feels like solid objects.
+
+**Best used on:** Cards, buttons, layered UI, product visuals
+
+**Copy-paste prompt (replace [BRACKETS]):** Give [UI/cards] solid depth: one consistent light source (top), shadows falling the same direction, layered elevation (rest < hover < modal), and tactile button highlights (see #100). Check overlapping elements read in the right order at a glance. Flat design is fine — inconsistent fake depth is not. Define elevation tokens and apply everywhere. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Shadows pointing different directions; depth so heavy it looks dated.
+
+**Source reel:** @charles.unemployed — 20 principles UX/animation
+(12 Dec 2026)
+
+## 159 · Overall appeal — polish as a whole
+
+**Category:** @charles.unemployed — Principles
+
+**What it does (plain English):** The whole page feels crafted: spacing, type, colour and motion agree with each other.
+
+**Best used on:** Full-site reviews, landing pages, rebrands
+
+**Copy-paste prompt (replace [BRACKETS]):** Do an overall-appeal pass on [page]: check spacing rhythm (one spacing scale), type hierarchy (3-4 sizes), colour discipline (one hue family #104), alignment lines (#101), shadow consistency and motion timing all agree. Fix the five most 'off' details first, screenshot before/after, and stop when removing anything else would hurt clarity. Appeal is consistency, not decoration. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Adding decoration instead of fixing inconsistency.
+
+**Source reel:** @charles.unemployed — 20 principles UX/animation
+(12 Dec 2026)
+
+## 160 · Fitts's law — big, close targets
+
+**Category:** @charles.unemployed — Principles
+
+**What it does (plain English):** Frequent/important targets are big and close to where the thumb/cursor already is.
+
+**Best used on:** CTAs, checkout, mobile nav, toolbars
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply Fitts's law to [flow]: primary actions large (min 48px tall on mobile), placed near the natural thumb/cursor path and near related content (buy button beside price), edge/corner placement for frequent actions. Destructive actions small and far (see #57). (Also in #78 — this row is the principle; #78 is the audit.) Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #78; giant buttons crowding out content.
+
+**Source reel:** @charles.unemployed — 20 principles UX/animation
+(12 Dec 2026)
+
+## 161 · Bigger hit areas than the visual
+
+**Category:** @charles.unemployed — Principles
+
+**What it does (plain English):** Tap area extends beyond the visible icon, so small icons are still easy to hit.
+
+**Best used on:** Icon buttons, checkboxes, close ×, pagination, chips
+
+**Copy-paste prompt (replace [BRACKETS]):** Expand hit areas on [site]: every icon button, checkbox, close × and chip gets at least a 44x44px tap area (padding or pseudo-element) even if the visual icon is 20px, without changing layout. Check adjacent targets don't overlap ambiguously, focus ring shows the full hit area, and test with thumbs on a real phone. (Companion to Fitts #160/#78.) Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Overlapping hit areas causing wrong taps.
+
+**Source reel:** @charles.unemployed — 20 principles UX/animation
+(12 Dec 2026)
+
+## 162 · Hick's law — fewer choices, faster decisions
+
+**Category:** @charles.unemployed — Principles
+
+**What it does (plain English):** More options = slower decisions; group, prioritise or step choices to speed users up.
+
+**Best used on:** Pricing plans, menus, filters, onboarding, service lists
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply Hick's law to [options/menu/plans]: cut or group choices — highlight one recommended option, group long lists under headings, use progressive steps for complex choices (see #55), and hide advanced options behind 'More'. Keep total visible choices per decision ideally under 7. (Also in #79 — principle version.) Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #79; hiding options users genuinely need.
+
+**Source reel:** @charles.unemployed — 20 principles UX/animation
+(12 Dec 2026)
+
+## 163 · Miller's law — chunk into 7±2
+
+**Category:** @charles.unemployed — Principles
+
+**What it does (plain English):** People hold about 7 items in mind; chunk long content into small labelled groups.
+
+**Best used on:** Forms, feature lists, phone numbers, dashboards, menus
+
+**Copy-paste prompt (replace [BRACKETS]):** Chunk [content/form/list] into groups of 5-7 max with clear headings: split long forms into labelled sections/steps, group features under 3-4 headings, format phone/card numbers in chunks (05x xxx xxxx), and summarise dashboards into a few key numbers first. Each chunk must make sense alone. Test by asking someone to recall the groups after 10 seconds. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Chunking into so many groups the page feels fragmented.
+
+**Source reel:** @charles.unemployed — 20 principles UX/animation
+(12 Dec 2026)
+
+## 164 · Doherty threshold — under 400ms response
+
+**Category:** @charles.unemployed — Principles
+
+**What it does (plain English):** If the system responds within ~400ms, users stay in flow; slower needs instant feedback.
+
+**Best used on:** Search, filters, add-to-cart, page transitions, chat
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit response times on [site] against the 400ms Doherty threshold: taps show instant feedback (press state, skeleton, optimistic update), search/filter results or skeletons appear under 400ms, and anything slower shows progress with honest status. Optimistic UI must roll back cleanly on failure. (Also in #80 — principle version.) Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #80; optimistic success that later silently fails.
+
+**Source reel:** @charles.unemployed — 20 principles UX/animation
+(12 Dec 2026)
+
+## 165 · Postel's law — accept varied input
+
+**Category:** @charles.unemployed — Principles
+
+**What it does (plain English):** Be liberal in what you accept: phone/date/code formats users type should just work.
+
+**Best used on:** Phone, date, code, search, address fields
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply Postel's law to [form fields]: accept phone numbers with spaces/dashes/+971/0 prefixes and normalise them; accept dates in common formats with a picker fallback; accept codes in any case with/without dashes; trim spaces; forgive typos in search (see forgiving search #25). Show the cleaned value back ('We'll WhatsApp +971 5x xxx xxxx') so users can verify. Only reject what truly cannot be understood, with a fix-it message (#53). Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Silently 'fixing' input into a wrong number; accepting invalid payment data.
+
+**Source reel:** @charles.unemployed — 20 principles UX/animation
+(12 Dec 2026)
+
+## 166 · Jakob's law — match known conventions
+
+**Category:** @charles.unemployed — Principles
+
+**What it does (plain English):** Users expect your site to work like sites they already know; don't reinvent basics.
+
+**Best used on:** Navigation, cart, checkout, icons, gestures
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit [site] against Jakob's law: logo top-left goes home, cart top-right, hamburger/search where expected, standard icons with labels (#26), checkout steps in the usual order, swipe/back behaviours matching platform norms. Save originality for brand/hero moments, never for navigation, forms or payment. List every unconventional element and justify or normalise it. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Creative navigation nobody can find; novel checkout losing sales.
+
+**Source reel:** @charles.unemployed — 20 principles UX/animation
+(12 Dec 2026)
+
+## 167 · Frequency of use sets animation budget
+
+**Category:** @charles.unemployed — Principles
+
+**What it does (plain English):** Daily actions get near-zero animation; rare moments can afford delight.
+
+**Best used on:** Dashboards, admin, checkout vs onboarding/success
+
+**Copy-paste prompt (replace [BRACKETS]):** Set animation budget by frequency on [site]: actions done many times a day (tab switch, save, filter) get 0-150ms or none; weekly actions up to 300ms; rare moments (onboarding, order success) may use 600ms+ delight. Audit the top 10 most-used actions and strip their animation first. (Also in #77 — principle version.) Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #77; delightful animation users must watch 50 times a day.
+
+**Source reel:** @charles.unemployed — 20 principles UX/animation
+(12 Dec 2026)
+
+## 168 · Delete redundant eyebrow text
+
+**Category:** @charles.unemployed — Landing / Unslop
+
+**What it does (plain English):** Remove the small label above headlines when it just repeats the headline — it adds noise, not meaning.
+
+**Best used on:** Hero/section headers on landing pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Remove redundant eyebrow/kicker text above headlines on [landing page]: delete labels like 'OUR SERVICES' above 'Our Services' or 'WELCOME' above the hero headline. Keep an eyebrow only when it adds real information (category, date, location). Use the freed space for breathing room or a stronger headline. Check every section header the same way. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Deleting eyebrows that carried real context (dates/categories).
+
+**Source reel:** @charles.unemployed — 10 unslop your website/landing
+(13 Dec 2026)
+
+## 169 · Remove unnecessary hairline borders
+
+**Category:** @charles.unemployed — Landing / Unslop
+
+**What it does (plain English):** Too many thin borders box everything in; spacing and background shifts separate sections cleaner.
+
+**Best used on:** Cards, sections, pricing tables, dashboards
+
+**Copy-paste prompt (replace [BRACKETS]):** Remove unnecessary hairline borders on [page]: replace 1px borders around every card/section with spacing, subtle background tint shifts, or soft shadows (tinted, #115). Keep borders only where they do real work (inputs, table rows, dividers between unlike items). Check contrast of section boundaries in light/dark mode and at mobile width — structure must stay clear without the lines. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Removing borders until cards merge into mush; inputs losing their affordance.
+
+**Source reel:** @charles.unemployed — 10 unslop your website/landing
+(13 Dec 2026)
+
+## 170 · Remove pulsing green dots
+
+**Category:** @charles.unemployed — Landing / Unslop
+
+**What it does (plain English):** Fake 'online/available' pulsing dots are AI-template cliché unless they show real live status.
+
+**Best used on:** Headers, chat widgets, availability badges, dashboards
+
+**Copy-paste prompt (replace [BRACKETS]):** Remove pulsing green dots from [site] unless they reflect real live status: no fake 'online now' / 'available' indicators. If availability is real (support actually online, stock actually live), keep a calm static dot with words ('Replies within an hour', 'In stock') and update it truthfully. Replace decorative pulses with real trust signals: response time, reviews, location. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Pulsing dots implying live support that doesn't exist.
+
+**Source reel:** @charles.unemployed — 10 unslop your website/landing
+(13 Dec 2026)
+
+## 171 · Fix hierarchy, enlarge the CTA
+
+**Category:** @charles.unemployed — Landing / Unslop
+
+**What it does (plain English):** Headline biggest, supporting text quieter, CTA unmissable — hierarchy guides the eye to action.
+
+**Best used on:** Hero sections, pricing, landing pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Fix visual hierarchy on [hero/landing]: headline clearly largest, subtext smaller/quieter, ONE primary CTA enlarged (min 52px tall on mobile, generous padding, highest contrast on the page) with descriptive text (#46), secondary action visibly quieter. Remove competing same-size buttons/badges. Squint test: headline → benefit → CTA in that order within 3 seconds. (Related: one primary button #22, staging #150.) Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Enlarging CTA until it looks like a banner ad; shouting headline, whispering price.
+
+**Source reel:** @charles.unemployed — 10 unslop your website/landing
+(13 Dec 2026)
+
+## 172 · Open leading and spacing — let it breathe
+
+**Category:** @charles.unemployed — Landing / Unslop
+
+**What it does (plain English):** Generous line-height and section spacing make content feel premium and readable.
+
+**Best used on:** Body copy, hero text, section layout
+
+**Copy-paste prompt (replace [BRACKETS]):** Open up spacing on [page]: body line-height 1.6-1.75, headline leading tight but not cramped (1.05-1.2), paragraph gaps clear, section padding generous (80-120px desktop, 48-64px mobile) on one spacing scale. Shorten line length to 45-75 chars (#60). Compare before/after — same content should feel calmer and more premium, not emptier. Watch mobile scroll length; tighten there first. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** So much space the CTA falls below the fold with no hint.
+
+**Source reel:** @charles.unemployed — 10 unslop your website/landing
+(13 Dec 2026)
+
+## 173 · Swap generic glow for elegant gradients
+
+**Category:** @charles.unemployed — Landing / Unslop
+
+**What it does (plain English):** Neon glow blobs look templated; refined gradients in brand hues look designed.
+
+**Best used on:** Hero backgrounds, buttons, cards, dark sections
+
+**Copy-paste prompt (replace [BRACKETS]):** Replace generic glow effects on [page] with elegant gradients: soft multi-stop brand-hue gradients (eased, #106), subtle direction, no neon bloom behind every card/button. Buttons get flat colour or a gentle vertical gradient with tactile highlight (#100). Check text contrast over every gradient stop and dark-mode behaviour. One refined gradient moment per page beats glow everywhere. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Gradient so subtle it looks like a dirty screen; contrast failing mid-gradient.
+
+**Source reel:** @charles.unemployed — 10 unslop your website/landing
+(13 Dec 2026)
+
+## 174 · Add subtle grain texture
+
+**Category:** @charles.unemployed — Landing / Unslop
+
+**What it does (plain English):** Fine film grain over flat backgrounds adds richness and hides gradient banding.
+
+**Best used on:** Hero backgrounds, dark sections, image overlays
+
+**Copy-paste prompt (replace [BRACKETS]):** Add subtle grain texture to [hero/section backgrounds]: a fine noise overlay at 3-6% opacity over gradients/photos, fixed (not animated, or very slowly), pointer-events none, sized so it doesn't moiré on retina. Grain should be felt, not seen — zoom to 200% to verify, and check text contrast unchanged. It also masks gradient banding (#106). Skip grain on text-heavy dashboard areas. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Grain so strong it looks like dirt/dust; animated grain causing distraction.
+
+**Source reel:** @charles.unemployed — 10 unslop your website/landing
+(13 Dec 2026)
+
+## 175 · Animate dashboard data alive
+
+**Category:** @charles.unemployed — Landing / Unslop
+
+**What it does (plain English):** Product/dashboard previews show data moving (charts drawing, numbers ticking) instead of static screenshots.
+
+**Best used on:** SaaS/agency heroes, feature sections, case studies
+
+**Copy-paste prompt (replace [BRACKETS]):** Make the dashboard preview on [landing page] feel alive: charts draw in on view, key numbers count up (odometer #2), a row highlights or a toast appears in sequence, then it rests — looping gently only if subtle. Use realistic sample data labelled as example if needed, keep text readable, pause off-screen, static final frame for reduced motion. Never fake customer results/metrics as real claims. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Invented metrics presented as real results; motion distracting from CTA.
+
+**Source reel:** @charles.unemployed — 10 unslop your website/landing
+(13 Dec 2026)
+
+## 176 · Stagger load, stall on headline
+
+**Category:** @charles.unemployed — Landing / Unslop
+
+**What it does (plain English):** Elements load in sequence but pause on the headline, letting the message land before the rest.
+
+**Best used on:** Hero load animations, landing pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Choreograph hero load on [page]: background settles, headline reveals (masked lines #130) and STALLS — a deliberate beat where only the headline is present — then subtext, CTA and visual stagger in (60-90ms apart). Total under 1.2s, content readable/usable even if animation fails, no layout shift, once only. Reduced motion: everything present immediately. (Related: stagger rows #81.) Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Stall so long users think the page broke; CTA delayed past patience.
+
+**Source reel:** @charles.unemployed — 10 unslop your website/landing
+(13 Dec 2026)
+
+## 177 · Hero 3D parallax with cursor
+
+**Category:** @charles.unemployed — Landing / Unslop
+
+**What it does (plain English):** Hero layers shift at different depths with cursor movement, giving gentle 3D depth.
+
+**Best used on:** Hero sections, product showcases, portfolio covers
+
+**Copy-paste prompt (replace [BRACKETS]):** Add cursor parallax to [hero]: foreground product/headline, mid layer and background shift at different rates (max 6-14px) opposite the cursor with smooth lerp, settling when the cursor stops. Keep headline text stable enough to read (smallest movement), disable on touch/reduced motion, and ensure layers never reveal edges/gaps (oversize backgrounds). One hero only — not every section. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Parallax making text hard to read; edges/gaps appearing at extremes.
+
+**Source reel:** @charles.unemployed — 10 unslop your website/landing
+(13 Dec 2026)
+
+## 178 · Frosted glass menu over content
+
+**Category:** @arshan.adili — Glass Menus
+
+**What it does (plain English):** Menu slides over the page as frosted glass — content blurs behind it, context stays visible.
+
+**Best used on:** Mobile nav, action menus, filter panels, app-like sites
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a frosted glass menu for [site]: tapping menu slides a translucent panel over the content with backdrop blur (12-20px) and saturation boost, brand-tinted, content faintly visible behind. Panel 280-320ms ease-out from its trigger edge, close reverses, Esc/outside tap closes, focus trapped while open. Fallback solid background where backdrop-filter unsupported; check text contrast over busy photos. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Blur so weak text clashes with content behind; performance jank on low-end phones.
+
+**Source reel:** @arshan.adili — 3 glass menus
+(11 Dec 2026)
+
+## 179 · Tab bar bends where thumb taps
+
+**Category:** @arshan.adili — Glass Menus
+
+**What it does (plain English):** Glass tab bar locally bends/dents under the tapping thumb, like pressing soft glass.
+
+**Best used on:** Mobile bottom tab bars, app-style navigation
+
+**Copy-paste prompt (replace [BRACKETS]):** Add bend-on-tap to [mobile tab bar]: pressing a tab locally deforms the glass bar (scale/skew dent centred on the thumb, 150ms) and the selected pill stretches toward the new tab before snapping in. Release springs back softly. Keep labels readable, 44px+ targets, selected state obvious without motion, reduced-motion fallback simple pill glide (#14). Test with real thumbs — effect must feel responsive, not laggy. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Bend delaying navigation; deformation distorting labels.
+
+**Source reel:** @arshan.adili — 3 glass menus
+(11 Dec 2026)
+
+## 180 · Highlight stretches, then snaps
+
+**Category:** @arshan.adili — Glass Menus
+
+**What it does (plain English):** Selection highlight stretches toward the next tab, then snaps into place like elastic.
+
+**Best used on:** Tab bars, segmented controls, filter pills
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate tab highlight on [tab bar/segmented control]: the highlight pill stretches (leading edge moves first, trailing edge follows) toward the tapped tab, then snaps/settles with a soft spring, 280-380ms. Labels crossfade colour as the pill passes. Keyboard arrows move selection identically. (Variant of tab pill glide #14 with elastic stretch.) Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #14; stretch so elastic it feels like jelly, not glass.
+
+**Source reel:** @arshan.adili — 3 glass menus
+(11 Dec 2026)
+
+## 181 · Never linear — fast start, short stop
+
+**Category:** @arshan.adili — Motion
+
+**What it does (plain English):** Motion starts fast and stops short with easing; linear movement is what makes apps feel cheap.
+
+**Best used on:** All UI animation — menus, panels, buttons, page transitions
+
+**Copy-paste prompt (replace [BRACKETS]):** Remove linear easing from [site] UI motion: use fast-start/short-stop curves (strong ease-out, #98) for entrances and interactions, ease-in only for exits, linear reserved for progress bars/spinners. Audit every transition/animation declaration and list before/after. Same durations, noticeably more expensive feel. (Also in #98/#153 — principle version.) Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #98; easing so strong elements appear to teleport.
+
+**Source reel:** @arshan.adili — why one app looks cheaper = motion
+(15 Dec 2026)
+
+## 182 · Keep motion 200-300ms
+
+**Category:** @arshan.adili — Motion
+
+**What it does (plain English):** Most UI motion lives in the 200-300ms sweet spot — faster feels abrupt, slower feels cheap/laggy.
+
+**Best used on:** Menus, modals, tabs, toggles, page transitions
+
+**Copy-paste prompt (replace [BRACKETS]):** Retiming pass on [site] to 200-300ms for standard motion: menus/modals/tabs 220-280ms, micro-feedback 120-180ms, only hero moments longer. Test side by side with current timings on a phone. Nothing everyday may exceed 300ms without justification. (Related: snappy timing #156, dropdowns #82.) Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #82/#156; uniform timing ignoring distance/size.
+
+**Source reel:** @arshan.adili — why one app looks cheaper = motion
+(15 Dec 2026)
+
+## 183 · Menus open from the tapped button
+
+**Category:** @arshan.adili — Motion
+
+**What it does (plain English):** Panels grow out of the exact button tapped, so users see where they came from.
+
+**Best used on:** Dropdowns, popovers, action sheets, context menus
+
+**Copy-paste prompt (replace [BRACKETS]):** Make menus open from their trigger on [site]: transform-origin at the tapped button, panel scales/fades from that point (start scale 0.95, #84) toward its final position, 220-280ms ease-out. Closing shrinks back into the same button. (Also in origin-aware menu #17 / popovers #97 — apply consistently to every menu.) Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #17/#97; origin wrong when menu flips near screen edge.
+
+**Source reel:** @arshan.adili — why one app looks cheaper = motion
+(15 Dec 2026)
+
+## 184 · Leave faster than you arrive
+
+**Category:** @arshan.adili — Motion
+
+**What it does (plain English):** Exits are quicker than entrances; dismissals should never make users wait.
+
+**Best used on:** Modals, toasts, menus, drawers, page transitions
+
+**Copy-paste prompt (replace [BRACKETS]):** Set exit timing faster than entrance across [site]: enter 250-350ms ease-out, exit 160-220ms ease-in, for modals, menus, toasts (#134) and drawers. Content must not be clickable mid-exit in a broken state, and focus returns to the trigger immediately. (Also in exits shorter #83 — principle version.) Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #83; exit so fast users miss confirmation messages.
+
+**Source reel:** @arshan.adili — why one app looks cheaper = motion
+(15 Dec 2026)
+
+## 185 · Close the same way they came in
+
+**Category:** @arshan.adili — Motion
+
+**What it does (plain English):** Elements exit along the path they entered — reverse symmetry keeps spatial memory.
+
+**Best used on:** Drawers, sheets, modals, expanding cards, menus
+
+**Copy-paste prompt (replace [BRACKETS]):** Enforce symmetric enter/exit paths on [site]: a drawer that slid from the right exits right; a card that expanded from a grid shrinks back to its cell (#72); a sheet that rose from the bottom dismisses downward. No element may enter one way and vanish another. Test every overlay open/close pair. Reduced motion: fade both ways. Timing: micro-interactions 150-400ms, entrances ease-out, exits shorter with ease-in, on-screen moves ease-in-out. Nothing may block clicks or reading while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Entering from bottom, fading out in place — users lose track of where it went.
+
+**Source reel:** @arshan.adili — why one app looks cheaper = motion
+(15 Dec 2026)
+
+## 186 · Action sheet component
+
+**Category:** @arshan.adili — Components
+
+**What it does (plain English):** Bottom sheet listing actions for one item, with cancel separated — the mobile pattern for 'what can I do with this?'
+
+**Best used on:** Mobile item actions, share menus, photo/product options
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a polished action sheet component for [app/site]: tapping [item/… button] slides up a bottom sheet (280ms ease-out, drag-to-dismiss) listing actions with icons+labels, destructive action in red separated, Cancel as its own button below. Dimmed backdrop, focus trap, Esc/backdrop closes, returns focus to trigger. Actions must do real things; sheet respects safe-area insets. Desktop fallback: dropdown menu from the trigger. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Sheet covering the item it acts on with no context; destructive action beside safe ones.
+
+**Source reel:** @arshan.adili — 12 app parts by name
+(15 Dec 2026)
+
+## 187 · Context menu component
+
+**Category:** @arshan.adili — Components
+
+**What it does (plain English):** Right-click/long-press menu appearing at the pointer with actions for that exact element.
+
+**Best used on:** Desktop tables/cards, long-press on mobile, admin tools
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a context menu component for [items]: right-click (desktop) or long-press (mobile) opens a menu at the pointer with actions for that item (Open, Duplicate, Rename, Delete separated in red), keyboard navigable (arrows/Enter/Esc), closes on outside click/scroll. Never hijack right-click where users expect browser menu (text/links) — scope it to [cards/rows] and hint it with a visible … button too. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Trapping users who wanted the browser menu; menu opening off-screen at edges.
+
+**Source reel:** @arshan.adili — 12 app parts by name
+(15 Dec 2026)
+
+## 188 · Picker wheel component
+
+**Category:** @arshan.adili — Components
+
+**What it does (plain English):** Scrolling wheel to pick a value (date, time, quantity) with the centred value selected.
+
+**Best used on:** Date/time pickers, quantity, size, duration selectors
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a picker wheel component for [date/time/quantity]: vertical scroll-snap wheel with the centred value highlighted between guide lines, neighbours faded/scaled by distance, momentum + snap, tap a value to centre it. Provide keyboard arrows, typed input alternative, and aria listbox semantics. Default to a sensible value (today/next slot). Mobile-first; desktop may use a dropdown instead. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Wheel as the only input with no typing option; values impossible to land precisely.
+
+**Source reel:** @arshan.adili — 12 app parts by name
+(15 Dec 2026)
+
+## 189 · Slider component
+
+**Category:** @arshan.adili — Components
+
+**What it does (plain English):** Draggable track to set a value in a range, with the current value always visible.
+
+**Best used on:** Price filters, volume, before/after, settings, loan calculators
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a polished slider component for [price/setting]: draggable thumb (44px hit area) on a track with filled portion, live value label that follows the thumb, tick marks/labels for key values, keyboard arrows/Home/End support, and typed number input beside it for precision. Dual-thumb version for price ranges with min/max labels. Announce value changes to screen readers without chatter. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Tiny thumb impossible on mobile; value hidden until release.
+
+**Source reel:** @arshan.adili — 12 app parts by name
+(15 Dec 2026)
+
+## 190 · Switch component
+
+**Category:** @arshan.adili — Components
+
+**What it does (plain English):** On/off toggle that slides and clearly shows its state in words/colour.
+
+**Best used on:** Settings, filters, notifications, feature toggles
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a polished switch component for [settings]: sliding thumb (200ms, slight stretch #218), track colour + icon/label showing ON/OFF state in words beside it, whole row tappable (44px), keyboard Space toggles, aria-checked correct. State saves immediately with confirmation, or clearly waits for Save — never ambiguous. Disabled switches explain why. (Related: toggle squash #11.) Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Switch state shown by colour only; unclear if change saved.
+
+**Source reel:** @arshan.adili — 12 app parts by name
+(15 Dec 2026)
+
+## 191 · Accordion component
+
+**Category:** @arshan.adili — Components
+
+**What it does (plain English):** Stacked headers expand one panel at a time, keeping long content scannable.
+
+**Best used on:** FAQs, service details, specs, filters, terms
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a polished accordion for [FAQs/sections]: headers with title + chevron rotating on open, panel expands smoothly (height animation 250-350ms, contents fade), one open at a time (or allow multiple if comparison matters), deep-linkable open state, keyboard Enter/Space + arrows, aria-expanded correct. Content must exist in HTML for SEO. Mobile headers min 48px. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Accordion hiding pricing/contact info; jumpy height animation.
+
+**Source reel:** @arshan.adili — 12 app parts by name
+(15 Dec 2026)
+
+## 192 · Tooltip component
+
+**Category:** @arshan.adili — Components
+
+**What it does (plain English):** Small label explaining an icon/control on hover, focus or tap — help without clutter.
+
+**Best used on:** Icon buttons, chart points, form hints, disabled reasons
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a tooltip component for [icons/controls]: appears after 300ms hover or immediately on keyboard focus, small dark label with arrow pointing at the trigger, positioned to stay on-screen (flips near edges), dismisses on Esc/scroll/leave. Touch: tap toggles. Tooltips supplement labels — icon buttons still need aria-labels (#26), and critical info never lives only in a tooltip. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Tooltip-only instructions mobile users never see; tooltip covering the control.
+
+**Source reel:** @arshan.adili — 12 app parts by name
+(15 Dec 2026)
+
+## 193 · Avatar stack component
+
+**Category:** @arshan.adili — Components
+
+**What it does (plain English):** Overlapping profile photos showing who is involved, with a +N count for the rest.
+
+**Best used on:** Team, attendees, social proof, collaborators, reviews
+
+**Copy-paste prompt (replace [BRACKETS]):** Build an avatar stack component for [team/attendees]: overlapping circular photos with ring borders (group-fade aware, #108), +N badge when more than [5], hover/tap spreads or lists names (#125), each avatar alt text with the person's name, fallback initials with brand colours when no photo. Keep total width fixed so layout doesn't shift as people join. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Fake/stock faces implying real customers; stack width jumping.
+
+**Source reel:** @arshan.adili — 12 app parts by name
+(15 Dec 2026)
+
+## 194 · Search bar component
+
+**Category:** @arshan.adili — Components
+
+**What it does (plain English):** Prominent search field with icon, clear button, suggestions and forgiving results.
+
+**Best used on:** Site search, product search, directory, help centre
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a polished search bar for [site]: large field with search icon + label/placeholder example, clear × with dissolve (#128), live suggestions dropdown (recent + popular + matching results), forgiving typo tolerance (#25), keyboard navigation, Enter opens results with count and filters. Mobile: expands full-width, keyboard type=search, cancel button. Empty state teaches (#58). Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Search that only works with exact spelling; suggestions covering the keyboard.
+
+**Source reel:** @arshan.adili — 12 app parts by name
+(15 Dec 2026)
+
+## 195 · Modal component
+
+**Category:** @arshan.adili — Components
+
+**What it does (plain English):** Centred dialog over a dimmed page for one focused task, with clear escape routes.
+
+**Best used on:** Confirmations, forms, image view, offers, login
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a polished modal component for [task]: opens from its trigger (scale 0.95→1 + fade, 250ms), dimmed/blurred backdrop, title + one primary action + quiet cancel, × close, Esc/backdrop closes (unless unsaved work — then confirm), focus trapped and returned on close, scroll locked behind. Mobile: bottom sheet variant. Never stack modals; never auto-open on load for offers. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Modal trapping keyboard users; auto-popup destroying trust.
+
+**Source reel:** @arshan.adili — 12 app parts by name
+(15 Dec 2026)
+
+## 196 · Breadcrumbs component
+
+**Category:** @arshan.adili — Components
+
+**What it does (plain English):** Trail showing where you are in the site hierarchy, each step tappable back up.
+
+**Best used on:** Deep pages — shop categories, docs, service subpages
+
+**Copy-paste prompt (replace [BRACKETS]):** Build breadcrumbs for [deep pages]: Home / Category / Subcategory / Current (current not a link, aria-current), chevron separators, truncates gracefully on mobile (back link + current), structured data (BreadcrumbList) for SEO. Breadcrumbs reflect real hierarchy and match the URL. Place consistently under the header on every deep page. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Breadcrumbs that disagree with navigation/URL; full trail crushing mobile layout.
+
+**Source reel:** @arshan.adili — 12 app parts by name
+(15 Dec 2026)
+
+## 197 · Rating stars component
+
+**Category:** @arshan.adili — Components
+
+**What it does (plain English):** Star display/input for reviews — showing average and letting users rate.
+
+**Best used on:** Product cards, reviews, feedback forms, testimonials
+
+**Copy-paste prompt (replace [BRACKETS]):** Build rating stars for [products/reviews]: display mode shows filled/partial stars + count with text equivalent ('4.8 out of 5, 128 reviews', see #62); input mode lets users tap/hover stars with labels (Poor→Excellent), keyboard arrows, required-state message if unrated. Real data only — no invented ratings. Stars min 32px tap area in input mode. Implement it as a shared design token/component so it is consistent everywhere, check it in light and dark mode and at 360px mobile width, and do not change layout or content. Show me before/after at 200% zoom and apply it to [site/component] only.
+
+**Watch out for:** Fake ratings; input stars too small to tap accurately.
+
+**Source reel:** @arshan.adili — 12 app parts by name
+(15 Dec 2026)
+
+## 198 · Glass shatter reveal
+
+**Category:** @arshan.adili — Website Effects
+
+**What it does (plain English):** Image/panel shatters like glass into shards to reveal what's behind.
+
+**Best used on:** Hero reveals, product launches, dramatic transitions
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a glass shatter reveal for [hero/panel]: on scroll/click the surface cracks then breaks into shards that fall/fade revealing [next image/section] beneath, 900-1300ms, once only with a replay option. Canvas/WebGL, lazy-loaded, headline/CTA outside the shattering area. Mobile/reduced-motion fallback: crossfade. Use for one dramatic moment, never on checkout/forms. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Shards obscuring the revealed offer; effect replaying every scroll.
+
+**Source reel:** @arshan.adili — 10 website effects AI won't add
+(14 Dec 2026)
+
+## 199 · Silk page flow
+
+**Category:** @arshan.adili — Website Effects
+
+**What it does (plain English):** Page/sections flow like silk fabric as you scroll, soft waves through the layout.
+
+**Best used on:** Fashion, beauty, wedding, premium brand pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Add silk flow to [page/hero]: background/sections undulate with soft fabric-like waves tied to scroll velocity, settling flat when scrolling stops; text stays on a stable layer and fully readable. Subtle amplitude (few px), GPU-friendly transforms, paused off-screen. Fallback static elegant gradient (#173). Suits wedding/fashion/premium — not dashboards. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Waves distorting text/prices; seasickness from constant motion.
+
+**Source reel:** @arshan.adili — 10 website effects AI won't add
+(14 Dec 2026)
+
+## 200 · Pour scroll
+
+**Category:** @arshan.adili — Website Effects
+
+**What it does (plain English):** Content pours in like liquid filling the section as you scroll, level rising with progress.
+
+**Best used on:** Story sections, product benefits, progress storytelling
+
+**Copy-paste prompt (replace [BRACKETS]):** Build pour scroll for [section]: a liquid fill level rises inside [container/product outline] as the user scrolls through the section, revealing benefit lines at fill milestones, surface wobbling slightly. Scroll-linked and reversible, final state complete/readable, progress obvious. Mobile identical; reduced motion shows filled final state with all lines. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Fill hiding text mid-pour; scroll length so long users give up.
+
+**Source reel:** @arshan.adili — 10 website effects AI won't add
+(14 Dec 2026)
+
+## 201 · Flashlight mode
+
+**Category:** @arshan.adili — Website Effects
+
+**What it does (plain English):** Dark page where a torch beam following the cursor reveals content in its circle.
+
+**Best used on:** Heroes, portfolios, product reveals, playful 404s
+
+**Copy-paste prompt (replace [BRACKETS]):** Build flashlight mode for [hero/section]: dark surface, a soft-edged light circle follows the cursor revealing [image/text] inside the beam, headline/CTA always visible outside the effect. Touch: beam follows finger drag, plus an auto-sweep hint so mobile users discover it. Provide 'lights on' toggle for accessibility. Never hide essential info (price/contact) in the dark. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Essential content undiscoverable; mobile users seeing a black box.
+
+**Source reel:** @arshan.adili — 10 website effects AI won't add
+(14 Dec 2026)
+
+## 202 · Pond ripple
+
+**Category:** @arshan.adili — Website Effects
+
+**What it does (plain English):** Clicks/taps send ripples across the surface like a stone in a pond.
+
+**Best used on:** Hero backgrounds, image galleries, calm brand moments
+
+**Copy-paste prompt (replace [BRACKETS]):** Add pond ripple to [hero/image]: click/tap (and gentle cursor move) creates expanding concentric ripples distorting the image/background like water, fading over 1-1.5s, multiple ripples interfering naturally. WebGL/canvas, capped ripple count, paused off-screen, text layer unaffected. Reduced motion: no ripple. Calm brands (spa, wedding, water products) suit it best. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Ripples distorting faces/products; constant rain of ripples from mouse move.
+
+**Source reel:** @arshan.adili — 10 website effects AI won't add
+(14 Dec 2026)
+
+## 203 · Photo trail
+
+**Category:** @arshan.adili — Website Effects
+
+**What it does (plain English):** Moving the cursor leaves a trail of photos that pop in and fade behind it.
+
+**Best used on:** Portfolios, galleries, agency heroes, event pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a photo trail hero for [page]: moving the cursor spawns small photos (portfolio/work samples) at intervals along the path, each popping in with slight rotation then fading/scaling out, max ~8 alive. Headline/CTA above the trail and clickable. Touch: trail follows drag, or auto-plays a gentle path. Preload images, cap size for performance, static collage fallback. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Trail covering the headline/CTA; huge images tanking load speed.
+
+**Source reel:** @arshan.adili — 10 website effects AI won't add
+(14 Dec 2026)
+
+## 204 · Sunset scroll
+
+**Category:** @arshan.adili — Website Effects
+
+**What it does (plain English):** Scrolling shifts the scene through sunset colours — sky, light and shadows change with progress.
+
+**Best used on:** Story pages, travel, wedding, day-to-night product stories
+
+**Copy-paste prompt (replace [BRACKETS]):** Create sunset scroll for [page/section]: scroll progress drives a colour journey (day → golden hour → dusk) across background gradients, image tint and shadow warmth, with copy stops at each phase. Text contrast must pass at every phase (test the darkest), progress reversible, final CTA section fully readable. Reduced motion: pick the golden-hour frame statically. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Text unreadable at dusk phase; colour journey with no content payoff.
+
+**Source reel:** @arshan.adili — 10 website effects AI won't add
+(14 Dec 2026)
+
+## 205 · Book flip
+
+**Category:** @arshan.adili — Website Effects
+
+**What it does (plain English):** Pages flip like a real book/magazine to browse content.
+
+**Best used on:** Catalogues, portfolios, wedding albums, menus, lookbooks
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a book flip viewer for [catalogue/album]: pages turn with 3D curl/flip (drag corner, tap edges, arrows, keyboard), page numbers, contents jump, and zoom for detail. Mobile swipe to flip, pinch/button zoom, images lazy-loaded per spread. Provide a plain grid/list view alternative for accessibility/SEO. Real page content as HTML/images with alt text. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Flip hiding text from search/screen readers; unreadable small page text.
+
+**Source reel:** @arshan.adili — 10 website effects AI won't add
+(14 Dec 2026)
+
+## 206 · Follow text (cursor/path)
+
+**Category:** @arshan.adili — Website Effects
+
+**What it does (plain English):** Text follows the cursor or travels along a path, letters trailing like a ribbon.
+
+**Best used on:** Hero headlines, playful brands, loading/empty states
+
+**Copy-paste prompt (replace [BRACKETS]):** Add follow text to [hero/element]: a short phrase's letters trail behind the cursor with spring lag (each letter follows the previous), or text travels along an SVG path on scroll. Keep it to a short playful phrase, main headline/CTA static and readable, disable on touch/reduced motion (show phrase statically). Never make essential instructions chase the cursor. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Unreadable wobbling paragraph; text lagging so far it feels broken.
+
+**Source reel:** @arshan.adili — 10 website effects AI won't add
+(14 Dec 2026)
+
+## 207 · Liquid glass surface
+
+**Category:** @arshan.adili — Website Effects
+
+**What it does (plain English):** Glass panels with liquid refraction — edges bend light like thick curved glass.
+
+**Best used on:** Nav bars, cards, modals, premium product UI
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply liquid glass to [nav/cards/panel]: translucent surface with backdrop blur plus edge refraction/highlight so content bends slightly at panel edges, specular rim light, soft shadow. Keep text contrast AA over any background, fallback to frosted glass (#178) then solid where unsupported, and limit to key surfaces for performance. Test over photos and in dark mode. Keep it as the ONE hero effect on this page. Performance budget: page must stay fast on a mid-range phone (lazy-load the effect, pause it off-screen). Respect prefers-reduced-motion with a static fallback, test at 360px mobile width, and make sure all text/CTA content works even if the effect never loads. Apply it to [page/section] only and keep the rest of the site unchanged.
+
+**Watch out for:** Refraction making text wavy; GPU jank with many glass panels.
+
+**Source reel:** @arshan.adili — 10 website effects AI won't add
+(14 Dec 2026)
+
+## 208 · Play to pause morph button
+
+**Category:** @arshan.adili — Buttons
+
+**What it does (plain English):** Play triangle morphs into pause bars in place, state always obvious.
+
+**Best used on:** Video/audio players, reels, testimonials, demos
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a play/pause morph button for [player]: triangle morphs to pause bars (shared strokes, 200ms, see icon morph #123), button 48px+, aria-label switches Play/Pause, pressed state visible, works with keyboard Space. Show progress ring/bar around it if media is short. Rapid taps settle on latest state. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #123; icon morphing but label not updating.
+
+**Source reel:** @arshan.adili — 11 buttons not AI slop
+(14 Dec 2026)
+
+## 209 · Bookmark fills bottom-up
+
+**Category:** @arshan.adili — Buttons
+
+**What it does (plain English):** Bookmark icon fills with colour from bottom to top when saved, like liquid filling.
+
+**Best used on:** Save for later, favourites, reading lists, wishlists
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate bookmark save on [card/article]: tapping fills the bookmark shape bottom-up with brand colour (clip/mask rise, 300ms) plus a tiny pop, label switches Save→Saved, toast/undo offered (#6). Unsaving drains quickly. Persist state, aria-pressed correct, 44px target. (Related: like burst #134 — fill suits bookmarks.) Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Fill animation but state not persisted after refresh.
+
+**Source reel:** @arshan.adili — 11 buttons not AI slop
+(14 Dec 2026)
+
+## 210 · Add-to-cart item flies to cart
+
+**Category:** @arshan.adili — Buttons
+
+**What it does (plain English):** Product thumbnail arcs from the button into the cart icon, cart badge pulses on landing.
+
+**Best used on:** Shop grids, product pages, quick-add
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate add-to-cart on [product]: on tap, a small thumbnail of the product flies in an arc (see arcs #154) from the button/card into the cart icon over 600-800ms, shrinking as it lands; cart badge pulses and count rolls up on landing; button shows 'Added ✓' briefly. If cart icon is off-screen (mobile), fly to the sticky cart bar instead. Reduced motion: badge pulse + text only. Never delay the actual cart update. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Thumbnail flying to a cart icon users can't see; animation blocking next tap.
+
+**Source reel:** @arshan.adili — 11 buttons not AI slop
+(14 Dec 2026)
+
+## 211 · Download becomes progress
+
+**Category:** @arshan.adili — Buttons
+
+**What it does (plain English):** Download button turns into its own progress bar, then a done/open state.
+
+**Best used on:** Downloads, exports, brochures, CV/report generators
+
+**Copy-paste prompt (replace [BRACKETS]):** Make [download button] become progress: on click it morphs into a progress bar/percentage (real progress where possible, honest indeterminate otherwise), then settles into 'Downloaded — Open' with a check (#124). Button width stays fixed, cancel option for large files, errors show retry in place. (Variant of button-to-progress #16 for downloads.) Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #16; fake progress finishing before the file is ready.
+
+**Source reel:** @arshan.adili — 11 buttons not AI slop
+(14 Dec 2026)
+
+## 212 · Send paper-plane flies
+
+**Category:** @arshan.adili — Buttons
+
+**What it does (plain English):** Send icon turns into a paper plane that flies off, confirming the message left.
+
+**Best used on:** Contact forms, chat, newsletter, quote requests
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate send on [form/chat]: on submit the send icon becomes a paper plane that flies off diagonally (arc, 500ms) while the button shows 'Sending…', then success state ('Sent ✓ — we reply within [time]') only after real confirmation. Errors return the plane with a fix-it message (#53). Keep form data until confirmed sent. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Plane flying before the message actually sends; losing typed message on error.
+
+**Source reel:** @arshan.adili — 11 buttons not AI slop
+(14 Dec 2026)
+
+## 213 · Mic pulses with voice level
+
+**Category:** @arshan.adili — Buttons
+
+**What it does (plain English):** Microphone button pulses/rings in time with actual voice volume while recording.
+
+**Best used on:** Voice search, voice notes, dictation, AI chat
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a voice-level mic button for [search/chat]: while recording, rings/pulse scale with real microphone amplitude (Web Audio analyser), timer counts up, tap to stop, transcript appears live, cancel discards. Ask permission with a clear explanation first, handle denial gracefully with typing fallback, aria-live status ('Listening…'). Never record without a visible indicator. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Fake pulsing unrelated to voice; recording with no clear stop/indicator.
+
+**Source reel:** @arshan.adili — 11 buttons not AI slop
+(14 Dec 2026)
+
+## 214 · Resend code countdown
+
+**Category:** @arshan.adili — Buttons
+
+**What it does (plain English):** Resend button counts down honestly, then enables — no guessing when to retry.
+
+**Best used on:** OTP/login, email verification, password reset
+
+**Copy-paste prompt (replace [BRACKETS]):** Build resend-code countdown on [verification screen]: after sending, 'Resend code' disables with a visible countdown ('Resend in 0:30'), then enables; tapping resends and restarts a slightly longer cooldown. Show where the code went (masked number/email), allow changing it, accept pasted codes with autofill (one-time-code autocomplete), slashed-zero font for the code (#107). Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Countdown resetting on refresh to trap users; no way to fix a wrong number.
+
+**Source reel:** @arshan.adili — 11 buttons not AI slop
+(14 Dec 2026)
+
+## 215 · Follow flips to Following
+
+**Category:** @arshan.adili — Buttons
+
+**What it does (plain English):** Follow button flips/rolls over into Following state, unfollow is deliberate.
+
+**Best used on:** Social profiles, creators, shops, community features
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate follow button on [profile]: tapping flips/rolls the button (3D flip or text roll #120) from 'Follow' (filled) to 'Following' (quiet outline + check), follower count rolls up. Unfollowing requires a deliberate tap with confirm if it loses benefits. Persist state, aria-pressed, instant feedback with rollback on failure. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Accidental unfollow from a stray tap; count and button disagreeing.
+
+**Source reel:** @arshan.adili — 11 buttons not AI slop
+(14 Dec 2026)
+
+## 216 · Delete asks twice inline
+
+**Category:** @arshan.adili — Buttons
+
+**What it does (plain English):** Delete button itself turns into 'Sure? Delete' inline — no modal, no accidental loss.
+
+**Best used on:** Lists, settings, admin, cart, saved items
+
+**Copy-paste prompt (replace [BRACKETS]):** Build inline double-confirm delete for [item]: first tap turns the button into 'Delete?' with Confirm/Cancel options in place (auto-reverts after 4s), second tap deletes with collapse animation (#10) and Undo toast where possible. Keep delete separated from safe actions (#57), red only on the confirm step, keyboard accessible. For irreversible account deletion, use type-to-confirm instead. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #10/#57; confirm state so similar users double-tap through it.
+
+**Source reel:** @arshan.adili — 11 buttons not AI slop
+(14 Dec 2026)
+
+## 217 · Pay locks after one tap
+
+**Category:** @arshan.adili — Buttons
+
+**What it does (plain English):** Pay button locks immediately after one tap, preventing double charges, showing processing.
+
+**Best used on:** Checkout, payment, booking confirmation
+
+**Copy-paste prompt (replace [BRACKETS]):** Lock the pay button on [checkout] after one tap: instantly disable + show spinner/'Processing — do not refresh', prevent double-submit in code too (idempotency), then success check (#124) or a clear error with safe retry ('You were not charged'). Button shows the exact amount before tap ('Pay AED [amount]'). Never leave users unsure whether they paid twice. Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Button re-enabling during processing; error message not saying if charged.
+
+**Source reel:** @arshan.adili — 11 buttons not AI slop
+(14 Dec 2026)
+
+## 218 · Toggle stretches while sliding
+
+**Category:** @arshan.adili — Buttons
+
+**What it does (plain English):** Switch thumb stretches as it slides, then snaps into place — liquid, tactile feel.
+
+**Best used on:** Settings switches, filters, theme toggle
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate toggle stretch on [switch]: thumb stretches horizontally as it slides (scaleX up mid-travel) then snaps round at the end with a soft spring, track colour crossfading, 220-280ms. State readable without motion (label/position), keyboard Space works, aria-checked correct. (Variant of toggle squash #11 / switch component #190.) Timing: micro-interactions 150-400ms, smooth ease-out/spring, never bouncy or slow. No layout shift, no blocking clicks while animating. Respect prefers-reduced-motion (instant/simple fade), test on mobile touch as well as desktop, and keep keyboard focus visible. Apply it to [component] only and keep the rest of the site unchanged.
+
+**Watch out for:** Also in #11/#190; stretch so much the thumb looks broken.
+
+**Source reel:** @arshan.adili — 11 buttons not AI slop
+(14 Dec 2026)
+
+## 219 · Search Console setup
+
+**Category:** Launch / SEO
+
+**What it does (plain English):** Verifying the site in Google Search Console so it can appear in organic search and you can see how it shows up.
+
+**Best used on:** Any new website/store at launch
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a launch-checklist step for [SITE URL]: verify ownership in Google Search Console, submit [SITEMAP URL], and confirm the homepage is indexable (no noindex, robots.txt allows crawling). Show a status card that fades in over 200ms when verification passes; respect prefers-reduced-motion by showing it instantly, keep the card fully readable on a 360px mobile screen, and make any 're-check' button keyboard-focusable with a visible focus ring.
+
+**Watch out for:** Verifying the wrong property (www vs non-www) and leaving staging noindex tags live.
+
+**Source reel:** @theecommguy — Ten launch-day essentials before a new site goes live
+(14 Nov 2026)
+
+## 220 · Site-speed test before launch
+
+**Category:** Launch / Performance
+
+**What it does (plain English):** Measuring load speed because slow pages quietly reduce sales/conversions.
+
+**Best used on:** Homepage and product/landing pages pre-launch
+
+**Copy-paste prompt (replace [BRACKETS]):** Run a speed audit on [PAGE URL] and fix the top issues until [TARGET, e.g. LCP under 2.5s on mobile]. Lazy-load below-fold images, defer non-critical scripts, and reserve space for images so layout doesn't shift. Any loading skeleton should pulse gently over 300ms, stop entirely under prefers-reduced-motion, work on small mobile viewports without horizontal scroll, and never trap keyboard focus while content loads.
+
+**Watch out for:** Testing only on fast desktop Wi-Fi — test throttled mobile too.
+
+**Source reel:** @theecommguy — Ten launch-day essentials before a new site goes live
+(14 Nov 2026)
+
+## 221 · Conversion tracking
+
+**Category:** Launch / Analytics
+
+**What it does (plain English):** Setting up analytics to measure purchases and key actions.
+
+**Best used on:** Stores and lead-gen sites
+
+**Copy-paste prompt (replace [BRACKETS]):** Install conversion tracking for [PLATFORM] on [SITE]: fire events for [KEY ACTIONS, e.g. add-to-cart, checkout started, purchase] with value and currency, then verify each event in the platform's test/debug view before launch. If you add a consent banner, slide it in over 250ms, show it instantly under prefers-reduced-motion, keep accept/decline buttons at least 44px tall on mobile, and return focus on dismiss.
+
+**Watch out for:** Double-counting purchases and tracking without consent where required.
+
+**Source reel:** @theecommguy — Ten launch-day essentials before a new site goes live
+(14 Nov 2026)
+
+## 222 · Compress images to modern formats
+
+**Category:** Launch / Performance
+
+**What it does (plain English):** Shrinking image files and serving WebP/AVIF instead of heavy originals.
+
+**Best used on:** Product photos, hero images, galleries
+
+**Copy-paste prompt (replace [BRACKETS]):** Convert all images on [PAGE/SECTION] to WebP with a JPG/PNG fallback, resize to displayed dimensions (max [WIDTH]px), compress under [TARGET KB] each without visible quality loss. Add width/height attributes to prevent layout shift, fade images in over 200ms, disable fade under prefers-reduced-motion, serve smaller mobile variants via srcset, and keep meaningful alt text.
+
+**Watch out for:** Over-compressing product detail shots; forgetting fallback for older browsers.
+
+**Source reel:** @theecommguy — Ten launch-day essentials before a new site goes live
+(14 Nov 2026)
+
+## 223 · Email capture with an incentive
+
+**Category:** Launch / Conversion
+
+**What it does (plain English):** Offering a newsletter signup with a discount so visitors return and buy later.
+
+**Best used on:** Homepage footer, popup, checkout
+
+**Copy-paste prompt (replace [BRACKETS]):** Add an email capture block to [LOCATION] offering [INCENTIVE, e.g. X% off first order], one field and one button labelled [BUTTON TEXT]. If using a popup, animate in over 250ms with slight scale-up, show instantly under prefers-reduced-motion, make it dismissible with a large mobile tap target, trap focus while open, close on Escape, return focus to trigger.
+
+**Watch out for:** Showing popup immediately on arrival; not honouring the promised discount.
+
+**Source reel:** @theecommguy — Ten launch-day essentials before a new site goes live
+(14 Nov 2026)
+
+## 224 · Collect and show reviews
+
+**Category:** Launch / Trust
+
+**What it does (plain English):** Gathering genuine customer reviews because they help close the sale.
+
+**Best used on:** Product pages, homepage, checkout
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a reviews section to [PAGE] showing [NUMBER] real reviews with star rating, reviewer name and date, plus overall average near [PRODUCT TITLE/PRICE]. Animate cards in with 200ms fade on scroll, disable under prefers-reduced-motion, stack one column on mobile, and make review controls reachable and clearly labelled for keyboard users.
+
+**Watch out for:** Inventing or cherry-picking reviews — only genuine ones; disclose incentives.
+
+**Source reel:** @theecommguy — Ten launch-day essentials before a new site goes live
+(14 Nov 2026)
+
+## 225 · Heatmap tool
+
+**Category:** Launch / Analytics
+
+**What it does (plain English):** Installing a heatmap tool to see where people click and drop off.
+
+**Best used on:** Homepage, landing and product pages after launch
+
+**Copy-paste prompt (replace [BRACKETS]):** Install [HEATMAP TOOL] on [SITE] limited to [KEY PAGES], masking all form inputs and personal data by default. If an admin link appears as floating button, fade in over 200ms, keep static under prefers-reduced-motion, never overlap the mobile buy button, and keep it out of regular visitors' tab order.
+
+**Watch out for:** Recording sensitive fields; slowing the page — check speed after installing.
+
+**Source reel:** @theecommguy — Ten launch-day essentials before a new site goes live
+(14 Nov 2026)
+
+## 226 · A/B testing
+
+**Category:** Launch / Conversion
+
+**What it does (plain English):** Showing different page versions to different visitors and keeping the winner.
+
+**Best used on:** Headlines, heroes, CTAs, pricing blocks
+
+**Copy-paste prompt (replace [BRACKETS]):** Set up an A/B test on [ELEMENT] on [PAGE]: variant A [CURRENT], variant B [NEW], split 50/50, measure [PRIMARY METRIC] for at least [DURATION/SAMPLE SIZE] before declaring a winner. Both variants render without layout shift or flicker, behave identically under prefers-reduced-motion, look correct on mobile, and keep same focus order/accessible names.
+
+**Watch out for:** Stopping early on a fluke; testing too many changes at once.
+
+**Source reel:** @theecommguy — Ten launch-day essentials before a new site goes live
+(14 Nov 2026)
+
+## 227 · FAQ section that answers objections
+
+**Category:** Launch / Conversion
+
+**What it does (plain English):** Answering common questions on the page so doubts don't stop the sale.
+
+**Best used on:** Product pages, pricing pages, homepage
+
+**Copy-paste prompt (replace [BRACKETS]):** Add an FAQ accordion to [PAGE] answering [REAL CUSTOMER QUESTIONS] in plain language, one open at a time. Expand/collapse with smooth 250ms height transition, instant under prefers-reduced-motion, tap targets at least 44px on mobile, real buttons with aria-expanded, focus stays on question button after toggling.
+
+**Watch out for:** FAQs nobody asked while skipping real objections (shipping, returns, price).
+
+**Source reel:** @theecommguy — Ten launch-day essentials before a new site goes live
+(14 Nov 2026)
+
+## 228 · Test checkout on a phone
+
+**Category:** Launch / Mobile UX
+
+**What it does (plain English):** Completing a real test purchase on mobile because most shoppers are on phones.
+
+**Best used on:** Any store before launch and after checkout changes
+
+**Copy-paste prompt (replace [BRACKETS]):** Test full checkout on [SITE] on a real phone at [VIEWPORT, e.g. 390px]: add [PRODUCT], apply [DISCOUNT CODE], pay with test method, confirm order email. Fix cut-off buttons, zooming fields, unclear errors; errors fade in 200ms, instant under prefers-reduced-motion, sit next to their field on mobile, and move focus to first error.
+
+**Watch out for:** Only testing desktop, or autofill hiding field problems.
+
+**Source reel:** @theecommguy — Ten launch-day essentials before a new site goes live
+(14 Nov 2026)
+
+## 229 · Exaggerate scale for emphasis
+
+**Category:** Visual Design
+
+**What it does (plain English):** Making key text/image much bigger so design stands out instead of looking flat.
+
+**Best used on:** Hero headlines, posters, promo banners
+
+**Copy-paste prompt (replace [BRACKETS]):** Redesign [SECTION/BANNER] so [MAIN WORD/IMAGE] is dramatically larger — at least 2-3x supporting text — cropping boldly at edges if needed, keeping [SUPPORTING DETAILS] small and quiet. Scale hero from 98% to 100% over 300ms on load, skip under prefers-reduced-motion, ensure oversized type wraps cleanly on mobile, keep heading/focus order logical.
+
+**Watch out for:** Scale so extreme the offer/CTA becomes unreadable.
+
+**Source reel:** @theecommguy — Four small design tweaks that change how a layout feels
+(30 Oct 2026)
+
+## 230 · Design the layout, don't just place text
+
+**Category:** Layout
+
+**What it does (plain English):** Giving plain content hierarchy (sizes, alignment, spacing) so it reads as designed.
+
+**Best used on:** Event/service sections, cards, landing blocks
+
+**Copy-paste prompt (replace [BRACKETS]):** Rebuild [PLAIN TEXT BLOCK] with hierarchy: [HEADLINE] largest, [KEY DETAIL] medium strong contrast, [SECONDARY DETAILS] small muted, consistent grid, generous spacing. Reveal lines with 150ms staggered fades, all at once under prefers-reduced-motion, stack one column on mobile, preserve semantic heading levels.
+
+**Watch out for:** Hierarchy by size alone with poor contrast on small text.
+
+**Source reel:** @theecommguy — Four small design tweaks that change how a layout feels
+(30 Oct 2026)
+
+## 231 · One contrasting focal point
+
+**Category:** Visual Design
+
+**What it does (plain English):** Changing a single repeated element's colour so eye lands where you want.
+
+**Best used on:** Grids of icons/products, feature lists, galleries
+
+**Copy-paste prompt (replace [BRACKETS]):** In [GRID/ROW] of [REPEATED ELEMENTS] on [SECTION], keep all in [BASE COLOUR] except [FEATURED ITEM] in [CONTRAST COLOUR], with short label explaining why it matters. Subtle 200ms pulse/lift on hover/tap, removed under prefers-reduced-motion, contrast works on mobile in bright light, featured item also identifiable by text not colour alone.
+
+**Watch out for:** Highlighting so many items nothing stands out.
+
+**Source reel:** @theecommguy — Four small design tweaks that change how a layout feels
+(30 Oct 2026)
+
+## 232 · Break the grid to fix boring
+
+**Category:** Layout
+
+**What it does (plain English):** Offsetting/overlapping elements so static composition feels dynamic.
+
+**Best used on:** Heroes, image+text blocks, testimonials
+
+**Copy-paste prompt (replace [BRACKETS]):** Recompose [SECTION] so [IMAGE/ELEMENT] offsets from grid — overlapping [TEXT BLOCK/CARD] edge by [AMOUNT]px, off-centre — while text stays fully readable. Slide into offset over 350ms on scroll, static under prefers-reduced-motion, clean stacked layout on mobile, focus outlines fully visible despite overlap.
+
+**Watch out for:** Overlaps hiding buttons/text on smaller screens.
+
+**Source reel:** @theecommguy — Four small design tweaks that change how a layout feels
+(30 Oct 2026)
+
+## 233 · Replace purple-blue gradients
+
+**Category:** Unslop / Colour
+
+**What it does (plain English):** Swapping default purple-to-blue gradient for brand-drawn colour treatment.
+
+**Best used on:** Hero backgrounds, buttons, dividers
+
+**Copy-paste prompt (replace [BRACKETS]):** Remove purple-blue gradient from [SECTION], replace with [BRAND COLOUR TREATMENT] using [BRAND COLOURS]. Transition background changes over 300ms where interactive, instant under prefers-reduced-motion, verify text contrast on mobile, keep focus outlines visible against new background.
+
+**Watch out for:** Replacing one generic gradient with another.
+
+**Source reel:** @theecommguy — Fifteen visual giveaways that a site was AI-built
+(11 Oct 2026)
+
+## 234 · Tone down excessive rounded corners
+
+**Category:** Unslop / Shape
+
+**What it does (plain English):** Reducing oversized radii so cards/buttons look intentional, not template-default.
+
+**Best used on:** Cards, buttons, inputs, image frames
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit [PAGE], reduce radii to consistent system: [SMALL]px inputs/buttons, [MEDIUM]px cards, square where brand is sharper. Hover 150ms background change not shape morph, disable transitions under prefers-reduced-motion, tap targets at least 44px on mobile, focus rings follow new corner shape.
+
+**Watch out for:** Mixing many radii randomly — consistency is the point.
+
+**Source reel:** @theecommguy — Fifteen visual giveaways that a site was AI-built
+(11 Oct 2026)
+
+## 235 · Move beyond default Inter
+
+**Category:** Unslop / Typography
+
+**What it does (plain English):** Choosing a typeface pairing with character instead of default template font.
+
+**Best used on:** Headings especially; body stays readable
+
+**Copy-paste prompt (replace [BRACKETS]):** Replace default font on [SITE] with [HEADING FONT] headings and [BODY FONT] text, only weights used, font-display swap. Headline reveal max 250ms, disabled under prefers-reduced-motion, fluid scale on mobile without overflow, at least 16px body, clear focus states on links.
+
+**Watch out for:** Decorative fonts hurting readability or load with too many weights.
+
+**Source reel:** @theecommguy — Fifteen visual giveaways that a site was AI-built
+(11 Oct 2026)
+
+## 236 · Retire pill-shaped everything
+
+**Category:** Unslop / Shape
+
+**What it does (plain English):** Using pill buttons/badges sparingly instead of every element a capsule.
+
+**Best used on:** CTAs, tags, nav items
+
+**Copy-paste prompt (replace [BRACKETS]):** Restyle buttons on [PAGE]: primary CTA [SHAPE], secondary as underlined text links, pills only for [TAGS/FILTERS]. Hover/press feedback 150ms, instant under prefers-reduced-motion, mobile tap targets at least 44px, distinct focus outline not clipped by shape.
+
+**Watch out for:** Primary and secondary actions looking equally important.
+
+**Source reel:** @theecommguy — Fifteen visual giveaways that a site was AI-built
+(11 Oct 2026)
+
+## 237 · Cut glowing effects
+
+**Category:** Unslop / Effects
+
+**What it does (plain English):** Removing neon glows that signal a generated template.
+
+**Best used on:** Dark heroes, feature cards, CTAs
+
+**Copy-paste prompt (replace [BRACKETS]):** Remove glow halos from [ELEMENTS] on [PAGE]; emphasise with [CONTRAST/SPACING/SINGLE ACCENT]. Hover lift max 200ms soft neutral shadow, removed under prefers-reduced-motion, reads clearly on mobile, glow never only indicator of focus/selection.
+
+**Watch out for:** Dark sections going flat — replace glow with hierarchy.
+
+**Source reel:** @theecommguy — Fifteen visual giveaways that a site was AI-built
+(11 Oct 2026)
+
+## 238 · Use bento grids with intent
+
+**Category:** Unslop / Layout
+
+**What it does (plain English):** Avoiding default bento feature layout unless content fits varied cells.
+
+**Best used on:** Feature sections, dashboards, portfolios
+
+**Copy-paste prompt (replace [BRACKETS]):** Rebuild feature section on [PAGE] as [ALTERNATIVE LAYOUT] unless each bento cell holds genuinely different content. Stagger entrances 150ms on scroll, all immediate under prefers-reduced-motion, single column mobile in reading order, keyboard focus follows logical order.
+
+**Watch out for:** Bento cells stuffed with filler to fill grid.
+
+**Source reel:** @theecommguy — Fifteen visual giveaways that a site was AI-built
+(11 Oct 2026)
+
+## 239 · Use frosted glass sparingly
+
+**Category:** Unslop / Effects
+
+**What it does (plain English):** Limiting backdrop-blur panels to where they aid readability over imagery.
+
+**Best used on:** Nav over photos, overlay cards
+
+**Copy-paste prompt (replace [BRACKETS]):** Keep frosted glass only on [ELEMENT] over imagery, semi-opaque fallback without backdrop-filter, enough opacity for contrast. Fade in 200ms on scroll, static under prefers-reduced-motion, test performance/readability on mid-range mobile, links focusable with visible outlines.
+
+**Watch out for:** Blur over busy images unreadable; mobile performance.
+
+**Source reel:** @theecommguy — Fifteen visual giveaways that a site was AI-built
+(11 Oct 2026)
+
+## 240 · Right-size oversized headlines
+
+**Category:** Unslop / Typography
+
+**What it does (plain English):** Scaling giant headlines to fit message instead of maximum size.
+
+**Best used on:** Heroes, section titles
+
+**Copy-paste prompt (replace [BRACKETS]):** Set headline on [SECTION] fluid between [MIN]px and [MAX]px fitting [HEADLINE TEXT] in at most [NUMBER] lines, line-height 1.05-1.15. Animate 300ms fade/rise, instant under prefers-reduced-motion, no overflow/orphan lines on mobile, real heading element for screen readers.
+
+**Watch out for:** Headlines so big CTA falls below fold on mobile.
+
+**Source reel:** @theecommguy — Fifteen visual giveaways that a site was AI-built
+(11 Oct 2026)
+
+## 241 · Drop floating 3D shapes
+
+**Category:** Unslop / Visual Design
+
+**What it does (plain English):** Removing decorative floating 3D blobs that add no meaning.
+
+**Best used on:** Hero backgrounds, empty corners
+
+**Copy-paste prompt (replace [BRACKETS]):** Remove floating 3D shapes from [SECTION], replace interest with [REAL PRODUCT IMAGE/CUSTOM ILLUSTRATION/BRAND PATTERN]. Any remaining decorative idle animation slow/subtle, fully stopped under prefers-reduced-motion, hidden/shrunk on mobile never covering text, aria-hidden.
+
+**Watch out for:** Leaving awkward empty space — rebalance layout.
+
+**Source reel:** @theecommguy — Fifteen visual giveaways that a site was AI-built
+(11 Oct 2026)
+
+## 242 · Replace generic stock photos
+
+**Category:** Unslop / Imagery
+
+**What it does (plain English):** Swapping obvious stock for real product/team/customer photos.
+
+**Best used on:** Hero, about, testimonials, features
+
+**Copy-paste prompt (replace [BRACKETS]):** Replace stock on [PAGE] with [REAL PHOTOS], consistent crops, WebP under [TARGET KB], descriptive alt text. Fade in 200ms on load, disabled under prefers-reduced-motion, mobile srcset variants, linked images have accessible names and visible focus.
+
+**Watch out for:** Using customer photos without permission.
+
+**Source reel:** @theecommguy — Fifteen visual giveaways that a site was AI-built
+(11 Oct 2026)
+
+## 243 · Keyword-rich SEO footer
+
+**Category:** Ecommerce / SEO
+
+**What it does (plain English):** Footer block with relevant keyword-rich text/links about what store sells.
+
+**Best used on:** Ecommerce homepages, category-heavy stores
+
+**Copy-paste prompt (replace [BRACKETS]):** Add SEO footer above main footer on [HOMEPAGE]: short paragraph + grouped links covering [MAIN CATEGORIES/KEYWORDS], written naturally for humans first. Link groups expandable on mobile 250ms accordion, instant under prefers-reduced-motion, tap targets 44px, real buttons aria-expanded, focus stays on toggle.
+
+**Watch out for:** Keyword stuffing / duplicate boilerplate reading as spam.
+
+**Source reel:** @theecommguy — Homepage elements that help a store sell
+(30 Aug 2026)
+
+## 244 · Social proof on the homepage
+
+**Category:** Ecommerce / Trust
+
+**What it does (plain English):** Showing real customers/community/reviews prominently to build trust.
+
+**Best used on:** Homepage hero area, below hero, product sections
+
+**Copy-paste prompt (replace [BRACKETS]):** Add social-proof strip to [LOCATION] showing [REAL PROOF] only verifiable figures/quotes. Numbers count up 400ms on scroll, final numbers immediate under prefers-reduced-motion, wraps cleanly on mobile, plain text not images of text for screen readers.
+
+**Watch out for:** Unverifiable claims like invented member counts.
+
+**Source reel:** @theecommguy — Homepage elements that help a store sell
+(30 Aug 2026)
+
+## 245 · Clear CTA above the fold
+
+**Category:** Ecommerce / Conversion
+
+**What it does (plain English):** One obvious next action visible immediately on landing.
+
+**Best used on:** Homepage hero, landing pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Redesign hero on [PAGE] so [PRIMARY ACTION] visible without scrolling on desktop and 390px mobile, one primary button [BUTTON TEXT], no competing equal actions. 200ms hover/press, instant under prefers-reduced-motion, button at least 48px mobile, early in focus order with strong focus ring.
+
+**Watch out for:** Three competing CTAs diluting main action.
+
+**Source reel:** @theecommguy — Homepage elements that help a store sell
+(30 Aug 2026)
+
+## 246 · Bestsellers up top
+
+**Category:** Ecommerce
+
+**What it does (plain English):** Leading homepage with proven best-sellers instead of only new arrivals.
+
+**Best used on:** Store homepages, collection landings
+
+**Copy-paste prompt (replace [BRACKETS]):** Add bestsellers section near top of [HOMEPAGE]: [NUMBER] proven products image/name/price/rating linking to product pages. Cards 200ms staggered fade on scroll, instant under prefers-reduced-motion, swipeable row or 2-column grid mobile large tap targets, each card single clear link accessible name visible focus.
+
+**Watch out for:** Calling products bestsellers without sales data.
+
+**Source reel:** @theecommguy — Homepage elements that help a store sell
+(30 Aug 2026)
+
+## 247 · Front layers are lighter
+
+**Category:** @charles.unemployed — Dark Mode
+
+**What it does (plain English):** In dark mode, surfaces in front get lighter backgrounds, creating depth without mainly shadows.
+
+**Best used on:** App shells, dashboards, settings, cards
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply dark-mode elevation to [PAGE/APP]: surface tokens for [BACKGROUND], [CARD], [POP-UP/SHEET] each foreground layer visibly lighter than behind. Animate layer changes 200ms ease-out; mobile preserve layer order/contrast at 360px; focus rings visible on every surface; prefers-reduced-motion instant switch.
+
+**Watch out for:** Steps too subtle, or so large cards look washed out.
+
+**Source reel:** @charles.unemployed — Dark-mode depth through lighter foreground layers
+(13 Dec 2026)
+
+## 248 · Darkest page background
+
+**Category:** @charles.unemployed — Dark Mode
+
+**What it does (plain English):** Base page/app background is darkest layer in hierarchy.
+
+**Best used on:** Page backgrounds, app canvases
+
+**Copy-paste prompt (replace [BRACKETS]):** Set dark-mode background of [PAGE] to darkest token [BACKGROUND COLOR], reserve lighter greys for content on top. Transition 250ms; mobile check contrast in bright light; focus visible on darkest surface; disable transition under prefers-reduced-motion.
+
+**Watch out for:** Pure black everywhere harsh edges; keep token consistent.
+
+**Source reel:** @charles.unemployed — Dark-mode depth through lighter foreground layers
+(13 Dec 2026)
+
+## 249 · Cards one step lighter
+
+**Category:** @charles.unemployed — Dark Mode
+
+**What it does (plain English):** Cards/grouped content one lightness step above background read as raised.
+
+**Best used on:** Cards, grouped lists, panels
+
+**Copy-paste prompt (replace [BRACKETS]):** Style [CARD/GROUPED LIST] dark mode one clear step lighter than [PAGE BACKGROUND] token [CARD COLOR]. 180ms ease-out transition theme/hover; mobile padding/tap targets 44px; focus-within visible; remove transitions under prefers-reduced-motion.
+
+**Watch out for:** Nested cards need another step lighter.
+
+**Source reel:** @charles.unemployed — Dark-mode depth through lighter foreground layers
+(13 Dec 2026)
+
+## 250 · Pop-ups and sheets are lightest
+
+**Category:** @charles.unemployed — Dark Mode
+
+**What it does (plain English):** Dialogs/pop-ups/bottom sheets closest to user get lightest background.
+
+**Best used on:** Modals, popovers, bottom sheets, menus
+
+**Copy-paste prompt (replace [BRACKETS]):** Give [MODAL/SHEET/MENU] lightest dark token [OVERLAY COLOR] brighter than cards beneath. Entry 220ms fade-rise exit 160ms; mobile bottom sheet safe-area padding; trap focus, visible ring, return focus on close; reduced-motion instant no movement.
+
+**Watch out for:** Too light looks like light mode; keep text contrast.
+
+**Source reel:** @charles.unemployed — Dark-mode depth through lighter foreground layers
+(13 Dec 2026)
+
+## 251 · Do not simply invert light mode
+
+**Category:** @charles.unemployed — Dark Mode
+
+**What it does (plain English):** Dark mode rebuilt by re-mapping lightness by depth, not flipping colors.
+
+**Best used on:** Theme systems, token audits, AI UIs
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit dark theme of [SITE/APP], rebuild by elevation: list surfaces [COMPONENT LIST], rank by forwardness, assign progressively lighter backgrounds page to card to pop-up. Cross-fade 300ms; verify 360px hierarchy; focus distinct both themes; instant under prefers-reduced-motion.
+
+**Watch out for:** Brand/accent colors need separate dark values.
+
+**Source reel:** @charles.unemployed — Dark-mode depth through lighter foreground layers
+(13 Dec 2026)
+
+## 252 · Metaphorical light-source consistency
+
+**Category:** @charles.unemployed — Dark Mode
+
+**What it does (plain English):** Higher elements closer to imaginary light source, brightness increases with elevation.
+
+**Best used on:** Design systems, multi-layer interfaces
+
+**Copy-paste prompt (replace [BRACKETS]):** Create elevation scale for [DESIGN SYSTEM]: each step [LEVEL 0] to [LEVEL 3 DIALOG] brighter than last, document tokens, animate level changes 200ms. Mobile collapse decorative layers before brightness order; focus rings above surface; reduced-motion no elevation animation.
+
+**Watch out for:** Heavy drop shadows in dark mode look muddy.
+
+**Source reel:** @charles.unemployed — Dark-mode depth through lighter foreground layers
+(13 Dec 2026)
+
+## 253 · Grouped settings-list hierarchy
+
+**Category:** @charles.unemployed — Dark Mode
+
+**What it does (plain English):** Settings screen: dark page, lighter grouped rows, lightest pop-up.
+
+**Best used on:** Settings, account, preference panels
+
+**Copy-paste prompt (replace [BRACKETS]):** Build dark [SETTINGS/ACCOUNT] screen for [APP]: page darkest, groups lighter rounded cards, confirmation pop-up lightest. Group expansion 200ms ease-out; mobile full-width groups 44px rows; focus visible on card; disable expansion under prefers-reduced-motion.
+
+**Watch out for:** Strong row dividers fight layered-surface effect.
+
+**Source reel:** @charles.unemployed — Dark-mode depth through lighter foreground layers
+(13 Dec 2026)
+
+## 254 · Pick one base font size
+
+**Category:** @charles.unemployed — Typography
+
+**What it does (plain English):** Every text size derived from single base instead of guessed individually.
+
+**Best used on:** Websites, apps, design systems, landings
+
+**Copy-paste prompt (replace [BRACKETS]):** Set type system for [SITE/APP] from base [BASE SIZE e.g. 16px] body, derive every heading/label/caption — no arbitrary sizes. Breakpoint transitions 200ms; mobile body at base or larger; focus ring visible every size; disable transitions under prefers-reduced-motion.
+
+**Watch out for:** One-off sizes creeping via components; enforce tokens.
+
+**Source reel:** @charles.unemployed — A type scale derived from one base size
+(16 Dec 2026)
+
+## 255 · Scale up by multiplying by 1.5
+
+**Category:** @charles.unemployed — Typography
+
+**What it does (plain English):** Each larger step previous x1.5, clearly separated headings.
+
+**Best used on:** Headings, hero text, section titles
+
+**Copy-paste prompt (replace [BRACKETS]):** Generate heading sizes for [PAGE] from [BASE SIZE] x1.5 each step (16 body, 24 subheading, 36 headline) applied to [HEADING ELEMENTS]. Responsive change 250ms; mobile cap largest step wrap cleanly 360px; heading links visible focus; remove transitions reduced-motion.
+
+**Watch out for:** 1.5 grows fast; display sizes may need exception.
+
+**Source reel:** @charles.unemployed — A type scale derived from one base size
+(16 Dec 2026)
+
+## 256 · Scale down by dividing by 1.2
+
+**Category:** @charles.unemployed — Typography
+
+**What it does (plain English):** Smaller text steps down gently /1.2, captions/metadata readable.
+
+**Best used on:** Captions, metadata, labels, footnotes
+
+**Copy-paste prompt (replace [BRACKETS]):** Derive small sizes for [PAGE] dividing [BASE SIZE] by 1.2 per step (16 to ~13 to ~11) for [CAPTIONS/METADATA/LABELS]. Transitions 180ms; mobile essential info never below smallest step; small interactive text focus ring + 44px tap; honor reduced-motion.
+
+**Watch out for:** Smallest step metadata only, not body/labels.
+
+**Source reel:** @charles.unemployed — A type scale derived from one base size
+(16 Dec 2026)
+
+## 257 · Five-step scale: 11 / 13 / 16 / 24 / 36
+
+**Category:** @charles.unemployed — Typography
+
+**What it does (plain English):** Five balanced sizes easy to tell apart at a glance.
+
+**Best used on:** Cards, articles, product pages, content layouts
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply five-step scale to [LAYOUT]: 11px [FINE PRINT], 13px [METADATA], 16px [BODY], 24px [SUBHEADING], 36px [HEADLINE], only these five. Layout change 220ms; mobile same steps headlines wrap not shrink below 24px; visible focus; disable animation reduced-motion.
+
+**Watch out for:** Adjacent steps interchangeable = hierarchy needs weight/spacing fix.
+
+**Source reel:** @charles.unemployed — A type scale derived from one base size
+(16 Dec 2026)
+
+## 258 · Headline line-height at 110%
+
+**Category:** @charles.unemployed — Typography
+
+**What it does (plain English):** Large headlines tight 110% leading read as one block.
+
+**Best used on:** Hero headlines, article/section titles
+
+**Copy-paste prompt (replace [BRACKETS]):** Set [HEADLINE] [HEADLINE SIZE] line-height 110%, check 2-3 line wraps. Reveal 300ms fade-rise; mobile descenders/ascenders never collide 360px; headline link focus ring offset; no movement reduced-motion.
+
+**Watch out for:** Tall-ascender fonts/scripts may need more than 110%.
+
+**Source reel:** @charles.unemployed — A type scale derived from one base size
+(16 Dec 2026)
+
+## 259 · Subheading line-height at 130%
+
+**Category:** @charles.unemployed — Typography
+
+**What it does (plain English):** Subheadings between headline tightness and body looseness at 130%.
+
+**Best used on:** Subheadings, standfirsts, card titles
+
+**Copy-paste prompt (replace [BRACKETS]):** Style [SUBHEADING] [SUBHEADING SIZE] line-height 130% between 110% headline and 160% body on [PAGE]. Reveal 250ms ease-out; mobile readable measure avoid orphan words; subheading links focusable; remove reveal reduced-motion.
+
+**Watch out for:** Body leading on subheadings disconnects from headings.
+
+**Source reel:** @charles.unemployed — A type scale derived from one base size
+(16 Dec 2026)
+
+## 260 · Body line-height at 160%
+
+**Category:** @charles.unemployed — Typography
+
+**What it does (plain English):** Body text generous 160% leading for comfortable reading.
+
+**Best used on:** Paragraphs, articles, descriptions, help
+
+**Copy-paste prompt (replace [BRACKETS]):** Set body on [PAGE] [BASE SIZE] line-height 160%, max line length [65-75 CHARACTERS]. Reveal 200ms if needed; mobile keep 160% margins at least 16px; inline links distinguishable beyond color strong focus ring; honor reduced-motion.
+
+**Watch out for:** 160% wastes space in dense tables/menus.
+
+**Source reel:** @charles.unemployed — A type scale derived from one base size
+(16 Dec 2026)
+
+## 261 · Hierarchy you can tell apart instantly
+
+**Category:** @charles.unemployed — Typography
+
+**What it does (plain English):** Scale applied to card makes title/metadata/body instantly distinguishable — the test.
+
+**Best used on:** Content cards, listings, articles, dashboards
+
+**Copy-paste prompt (replace [BRACKETS]):** Rebuild [CONTENT CARD] only type scale: [TITLE] 24/36px, [METADATA] 13/11px, [BODY] 16px 160% leading, check each level at a glance. Hover lift 180ms; mobile stack without shrinking body; logical focus order visible ring; disable hover reduced-motion.
+
+**Watch out for:** Size alone insufficient; weight/color/spacing reinforce.
+
+**Source reel:** @charles.unemployed — A type scale derived from one base size
+(16 Dec 2026)
+
+## 262 · Line-and-wash seascape footer
+
+**Category:** @charles.unemployed — Footer Design
+
+**What it does (plain English):** Blue line-and-wash beach illustration calm airy closing scene.
+
+**Best used on:** Travel, wellness, hospitality, coastal brands
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer for [SITE] wide line-and-wash [COASTAL SCENE] layered [BLUE PALETTE] behind links. Fade in 350ms viewport entry; mobile simpler band crop links readable 360px; focus rings visible over artwork; static under prefers-reduced-motion.
+
+**Watch out for:** Pale wash behind small links fails contrast; scrim link area.
+
+**Source reel:** @charles.unemployed — Eight illustrated footer styles worth scrolling for
+(14 Dec 2026)
+
+## 263 · Long-exposure light-trail footer
+
+**Category:** @charles.unemployed — Footer Design
+
+**What it does (plain English):** Circular light trails around central subject one clear focal point.
+
+**Best used on:** Portfolios, photography, night/event brands
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer for [SITE] long-exposure [CENTRAL SUBJECT] circled by light trails framing [LOGO/CTA]. Reveal 400ms fade scroll; mobile portrait crop subject/trails intact; links darkened band visible focus; disable reveal reduced-motion.
+
+**Watch out for:** Busy trails behind text destroy legibility.
+
+**Source reel:** @charles.unemployed — Eight illustrated footer styles worth scrolling for
+(14 Dec 2026)
+
+## 264 · Mega footer with load-bearing illustration
+
+**Category:** @charles.unemployed — Footer Design
+
+**What it does (plain English):** Large illustrated scene playfully mirrors weight of many footer links.
+
+**Best used on:** Marketplaces, travel, logistics, link-heavy sites
+
+**Copy-paste prompt (replace [BRACKETS]):** Mega footer for [SITE] [LINK COLUMNS] above wide illustration [CARRIERS/JOURNEY SCENE] visually carrying link load. Columns 250ms staggered fade; mobile accordions above shortened band; every link focusable visible focus; remove stagger reduced-motion.
+
+**Watch out for:** Links still need grouping/headings.
+
+**Source reel:** @charles.unemployed — Eight illustrated footer styles worth scrolling for
+(14 Dec 2026)
+
+## 265 · Single accent-color glow footer
+
+**Category:** @charles.unemployed — Footer Design
+
+**What it does (plain English):** One accent glow on dark scene only color, eye goes straight there.
+
+**Best used on:** Dark brands, launches, cinematic pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Dark footer for [SITE] single [ACCENT COLOR] glow on [FOCAL OBJECT] only saturated color, [PRIMARY CTA] beside it. Glow fade in 350ms then hold still; mobile glow+CTA first footer viewport; CTA focus contrasts dark+glow; static reduced-motion.
+
+**Watch out for:** Second accent breaks single focal point.
+
+**Source reel:** @charles.unemployed — Eight illustrated footer styles worth scrolling for
+(14 Dec 2026)
+
+## 266 · Symmetrical pen-and-ink footer
+
+**Category:** @charles.unemployed — Footer Design
+
+**What it does (plain English):** Symmetrical pen-and-ink illustration balanced composed ending.
+
+**Best used on:** Editorial, heritage, outdoor, craft brands
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer for [SITE] symmetrical pen-and-ink [MOUNTAIN/TOWN SCENE] centered behind/below links fine line [INK COLOR]. Fade 300ms scroll; mobile scale without cropping symmetry; links plain band clear focus; static reduced-motion.
+
+**Watch out for:** Fine detail mush at small sizes; simplify mobile.
+
+**Source reel:** @charles.unemployed — Eight illustrated footer styles worth scrolling for
+(14 Dec 2026)
+
+## 267 · Blue-hour cinematic footer
+
+**Category:** @charles.unemployed — Footer Design
+
+**What it does (plain English):** Figure by water at blue hour quiet story-like cinematic mood.
+
+**Best used on:** Storytelling, games, film, premium portfolios
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer for [SITE] blue-hour [SOLITARY FIGURE] beside [WATER/LANDSCAPE] deep blues, links calm lower band. Cross-fade 400ms entry; mobile vertical crop figure/horizon; link contrast/focus over dark; disable fade reduced-motion.
+
+**Watch out for:** Mood image must not slow page; compress lazy-load.
+
+**Source reel:** @charles.unemployed — Eight illustrated footer styles worth scrolling for
+(14 Dec 2026)
+
+## 268 · Engraving-style footer
+
+**Category:** @charles.unemployed — Footer Design
+
+**What it does (plain English):** Engraved scene vintage print texture cross-hatched shading.
+
+**Best used on:** Heritage, transport, publishing, seasonal
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer for [SITE] engraving-style [TRAIN/VEHICLE] in [LANDSCAPE] cross-hatching limited [INK/PAPER] palette beneath link columns. Reveal 300ms scroll; mobile simplified bolder lines no moire; links off artwork/paper band visible focus; honor reduced-motion.
+
+**Watch out for:** Dense hatching behind text vibrates; separate bands.
+
+**Source reel:** @charles.unemployed — Eight illustrated footer styles worth scrolling for
+(14 Dec 2026)
+
+## 269 · Film-grain monochrome footer
+
+**Category:** @charles.unemployed — Footer Design
+
+**What it does (plain English):** Black-white grainy subject in mist raw photographic energy.
+
+**Best used on:** Fashion, sport, wildlife, bold editorial
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer for [SITE] full-bleed B/W film-grain [SUBJECT IN MOTION] in mist, links darkest calmest area. Fade 350ms entry; mobile crop motion direction links not covering subject; white text/focus contrast over grain; static reduced-motion.
+
+**Watch out for:** Grain plus small text legibility trap; test actual size.
+
+**Source reel:** @charles.unemployed — Eight illustrated footer styles worth scrolling for
+(14 Dec 2026)
+
+## 270 · Oversized wordmark footer
+
+**Category:** @arshan.adili — Footers
+
+**What it does (plain English):** Brand name huge across footer width memorable brand stamp.
+
+**Best used on:** Landings, portfolios/agencies, app marketing
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer for [BRAND] wordmark spans nearly full container clamp() scaling cropped slightly baseline [BRAND COLOR] on [BACKGROUND]. Reveal translateY(12px) to 0 opacity 300ms ease-out viewport, disabled reduced-motion. Mobile one line no horizontal scroll, legal links above normal size, logo link visible focus ring.
+
+**Watch out for:** Giant type pushing legal/contact links or overflow.
+
+**Source reel:** @arshan.adili — Footers that build trust at the end of a page
+(15 Dec 2026)
+
+## 271 · Final big download / CTA button in footer
+
+**Category:** @arshan.adili — Footers
+
+**What it does (plain English):** One last large unmissable conversion action at page bottom.
+
+**Best used on:** App landings, SaaS, product pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer CTA block for [PRODUCT] headline [HEADLINE] one large pill [CTA LABEL] to [URL] min 56px tall. Hover/active scale 1.02/0.98 180ms, remove scale reduced-motion. Mobile full-width padding tap at least 48px, clear focus outline offset.
+
+**Watch out for:** One CTA only — competing buttons dilute decision.
+
+**Source reel:** @arshan.adili — Footers that build trust at the end of a page
+(15 Dec 2026)
+
+## 272 · City + live local time in footer
+
+**Category:** @arshan.adili — Footers
+
+**What it does (plain English):** Where team based + current local time feels real reachable.
+
+**Best used on:** Agencies, studios, freelancers, remote teams
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer [BRAND] show '[CITY, COUNTRY] — [HH:MM] local time' Intl.DateTimeFormat timeZone [IANA TIMEZONE] update 30s no layout shift tabular numbers. Fade 200ms first render, none reduced-motion. Mobile stack under columns text at least 14px, contact link visible focus.
+
+**Watch out for:** Wrong timezone destroys trust.
+
+**Source reel:** @arshan.adili — Footers that build trust at the end of a page
+(15 Dec 2026)
+
+## 273 · One-line who-made-it credit
+
+**Category:** @arshan.adili — Footers
+
+**What it does (plain English):** Short human maker line replaces generic corporate filler.
+
+**Best used on:** Indie apps, small brands, cafes, creator products
+
+**Copy-paste prompt (replace [BRACKETS]):** One-line maker credit [BRAND] footer '[HUMAN LINE]' warm tone near copyright. Opacity 0-1 250ms scroll view, instant reduced-motion. Mobile wrap max two lines contrast AA, profile links focus underlines/rings.
+
+**Watch out for:** Vague lines read template filler; be specific.
+
+**Source reel:** @arshan.adili — Footers that build trust at the end of a page
+(15 Dec 2026)
+
+## 274 · Clear link columns
+
+**Category:** @arshan.adili — Footers
+
+**What it does (plain English):** Labelled link columns scan Product/Company/Legal instantly.
+
+**Best used on:** Multi-page marketing, SaaS, ecommerce
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer link columns [BRAND] headings [PRODUCT/COMPANY/RESOURCES/LEGAL] 4-6 links each left-aligned generous leading. Hover color/underline 150ms, instant reduced-motion. Mobile 2-column then single, tap targets 44px, distinct focus style every link.
+
+**Watch out for:** Overfull columns look SEO spam; curate.
+
+**Source reel:** @arshan.adili — Footers that build trust at the end of a page
+(15 Dec 2026)
+
+## 275 · One-box email signup
+
+**Category:** @arshan.adili — Footers
+
+**What it does (plain English):** Single email field + button captures subscribers near-zero friction.
+
+**Best used on:** Newsletters, waitlists, content brands
+
+**Copy-paste prompt (replace [BRACKETS]):** Footer newsletter [BRAND]: headline [PROMISE], one email input visible label not placeholder-only, submit [LABEL]. Inline success/error 200ms fade/slide, disabled reduced-motion; validate blur/submit. Mobile stack input full-width button type=email autocomplete, strong focus rings.
+
+**Watch out for:** State frequency/privacy; placeholder not only label.
+
+**Source reel:** @arshan.adili — Footers that build trust at the end of a page
+(15 Dec 2026)
+
+## 276 · Footer that rises from under the page
+
+**Category:** @arshan.adili — Footers
+
+**What it does (plain English):** Footer revealed uncovered beneath main content premium curtain effect.
+
+**Best used on:** Award landings, portfolios, launches
+
+**Copy-paste prompt (replace [BRACKETS]):** Reveal footer [BRAND]: content solid background higher z-index bottom shadow; footer sticky bottom-0 height [FOOTER HEIGHT] revealed scrolling away. Fade within 300ms remove parallax reduced-motion. Mobile if footer taller than viewport static fallback; links keyboard logical visible focus never trapped.
+
+**Watch out for:** Tall footers break mobile; static fallback required.
+
+**Source reel:** @arshan.adili — Footers that build trust at the end of a page
+(15 Dec 2026)
+
+## 277 · Main button in thumb reach at the bottom
+
+**Category:** @arshan.adili — App UI / Buttons
+
+**What it does (plain English):** Primary action bottom bar where thumbs naturally rest.
+
+**Best used on:** Mobile flows, checkout, onboarding, booking
+
+**Copy-paste prompt (replace [BRACKETS]):** For [SCREEN] in [APP] primary button [LABEL] sticky bottom bar safe-area padding full-width margins at least 52px. Press scale 0.98 150ms remove reduced-motion. Mobile content scrolls clear bar bottom padding, clear focus ring keyboard/switch.
+
+**Watch out for:** Covering content/system gestures; safe-area insets.
+
+**Source reel:** @arshan.adili — Ten small app-UI decisions that feel premium
+(14 Dec 2026)
+
+## 278 · Button labels that say what happens
+
+**Category:** @arshan.adili — App UI / Buttons
+
+**What it does (plain English):** Verb labels confirm exact outcome instead of vague OK.
+
+**Best used on:** Dialogs, forms, settings, destructive confirms
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit buttons [APP/FLOW] rename vague: '[VERB + OBJECT]' instead OK/Yes, '[Cancel]' secondary. Dialog animation 200ms ease-out instant reduced-motion. Mobile labels wrap/stack not truncate, focus rings logical tab order safe action first destructive.
+
+**Watch out for:** Localization length; don't truncate meaning.
+
+**Source reel:** @arshan.adili — Ten small app-UI decisions that feel premium
+(14 Dec 2026)
+
+## 279 · One main button per screen
+
+**Category:** @arshan.adili — App UI / Buttons
+
+**What it does (plain English):** Single dominant primary action next step obvious.
+
+**Best used on:** Onboarding, paywalls, forms, empty states
+
+**Copy-paste prompt (replace [BRACKETS]):** Redesign [SCREEN] [APP] only [PRIMARY ACTION] filled primary; demote [SECONDARY] text/ghost lower weight. Transitions 150-200ms none reduced-motion beyond color. Mobile primary first/full-width secondary tap 44px, focus order visual priority visible focus.
+
+**Watch out for:** Equal choices exception — don't fake hierarchy.
+
+**Source reel:** @arshan.adili — Ten small app-UI decisions that feel premium
+(14 Dec 2026)
+
+## 280 · Visible step indicator (Step 1 of 3)
+
+**Category:** @arshan.adili — App UI / UX
+
+**What it does (plain English):** Progress through multi-step flow how much left.
+
+**Best used on:** Signup, checkout, wizards, surveys
+
+**Copy-paste prompt (replace [BRACKETS]):** Progress header [FLOW] [APP]: 'Step [N] of [TOTAL]' thin bar fill [N/TOTAL]%. Animate width 300ms ease-out step change instant reduced-motion. Mobile pinned under app bar tap targets intact, aria-valuenow/label, Back/Continue focusable visible rings.
+
+**Watch out for:** Honest step counts; surprise steps break trust.
+
+**Source reel:** @arshan.adili — Ten small app-UI decisions that feel premium
+(14 Dec 2026)
+
+## 281 · Price anchored at bottom near CTA
+
+**Category:** @arshan.adili — App UI / UX
+
+**What it does (plain English):** Total price beside bottom action cost+commitment together.
+
+**Best used on:** Booking, checkout, paywalls, product detail
+
+**Copy-paste prompt (replace [BRACKETS]):** On [SCREEN] [APP] sticky bottom bar '[TOTAL PRICE] [PERIOD/TAX NOTE]' left [CTA LABEL] right. Options change cross-fade price 200ms tabular numbers instant reduced-motion. Mobile stack price above full-width button, announce changes screen readers, focus on CTA.
+
+**Watch out for:** Show real total fees/taxes; teaser price backfires.
+
+**Source reel:** @arshan.adili — Ten small app-UI decisions that feel premium
+(14 Dec 2026)
+
+## 282 · Use standard/native date picker
+
+**Category:** @arshan.adili — App UI / Forms
+
+**What it does (plain English):** Platform picker people know instead custom calendar.
+
+**Best used on:** Booking, scheduling, DOB, delivery forms
+
+**Copy-paste prompt (replace [BRACKETS]):** Replace custom date [FORM] native date input/platform picker [DATE PURPOSE] visible label format hint [FORMAT]. Custom sheet max 250ms removed reduced-motion. Mobile picker not obscured keyboard, input font at least 16px prevent iOS zoom, focus ring error aria-describedby.
+
+**Watch out for:** Validate range; show chosen date plain language.
+
+**Source reel:** @arshan.adili — Ten small app-UI decisions that feel premium
+(14 Dec 2026)
+
+## 283 · Grey out locked items instead of hiding
+
+**Category:** @arshan.adili — App UI / UX
+
+**What it does (plain English):** Locked/premium muted visible what exists/what unlocks.
+
+**Best used on:** Freemium, feature lists, settings, libraries
+
+**Copy-paste prompt (replace [BRACKETS]):** In [APP] [LIST/SCREEN] locked [ITEMS] visible muted reduced opacity lock icon '[UNLOCK LABEL]' tapping explains unlock. Unlock opacity/color 300ms instant reduced-motion. Mobile locked rows at least 48px tappable explanation, icon+text not color alone, unlock keyboard focusable aria-disabled truly disabled.
+
+**Watch out for:** Too grey fails contrast/looks broken.
+
+**Source reel:** @arshan.adili — Ten small app-UI decisions that feel premium
+(14 Dec 2026)
+
+## 284 · Preview before posting/publishing
+
+**Category:** @arshan.adili — App UI / UX
+
+**What it does (plain English):** See exactly how post/listing appears before commit.
+
+**Best used on:** Social posting, listings, profiles, email campaigns
+
+**Copy-paste prompt (replace [BRACKETS]):** Preview step [CREATE FLOW] [APP] [POST/LISTING] exactly as others see, [EDIT] and [PUBLISH]. Transition 250ms fade/slide instant reduced-motion. Mobile true device width, Publish bottom thumb zone, focus preview heading entry return Edit, focus rings throughout.
+
+**Watch out for:** Preview must match real rendering.
+
+**Source reel:** @arshan.adili — Ten small app-UI decisions that feel premium
+(14 Dec 2026)
+
+## 285 · Live results as user types
+
+**Category:** @arshan.adili — App UI / Search
+
+**What it does (plain English):** Search/filter updates instantly instead waiting submit.
+
+**Best used on:** Search, filters, username check, calculators
+
+**Copy-paste prompt (replace [BRACKETS]):** Make [SEARCH/FILTER] [APP] live typing debounced ~200ms subtle 150ms fade changed results clear empty '[NO RESULTS]'. Disable animation reduced-motion reserve space/skeletons no jumping. Mobile input visible above keyboard inputmode/search, aria-live result counts, focus rows without stealing input focus.
+
+**Watch out for:** Debounce/cancel stale; never move focus/scroll typing.
+
+**Source reel:** @arshan.adili — Ten small app-UI decisions that feel premium
+(14 Dec 2026)
+
+## 286 · Make whole row tappable
+
+**Category:** @arshan.adili — App UI / Components
+
+**What it does (plain English):** Tap target entire list row not small chevron.
+
+**Best used on:** Settings, menus, message/product lists, nav rows
+
+**Copy-paste prompt (replace [BRACKETS]):** In [APP] [LIST] each entire row one link/button min height 52px title [TITLE] subtitle [SUBTITLE] trailing chevron. Pressed background 150ms no scale reduced-motion. Mobile nested actions separate targets spacing, full-row focus outline keyboard.
+
+**Watch out for:** Nested interactive inside row invalid/confusing.
+
+**Source reel:** @arshan.adili — Ten small app-UI decisions that feel premium
+(14 Dec 2026)
+
+## 287 · Drop label above title
+
+**Category:** @arshan.adili — Home Screen / Typography
+
+**What it does (plain English):** Remove eyebrow/kicker above hero title when adds no information.
+
+**Best used on:** App homes, landing heroes, onboarding
+
+**Copy-paste prompt (replace [BRACKETS]):** On [APP] home hero remove eyebrow above [TITLE] title leads tighten top spacing hierarchy size/weight. Fold info into [SUBTITLE] if carried. Entrance fade 250ms removed reduced-motion. Mobile title clears status/app bar, single h1 semantic, hero CTA focus unaffected.
+
+**Watch out for:** Keep eyebrows carrying real context.
+
+**Source reel:** @arshan.adili — Fixing a generic-looking app home screen
+(12 Dec 2026)
+
+## 288 · Cut fluff text that doesn't explain app
+
+**Category:** @arshan.adili — Home Screen / Copy
+
+**What it does (plain English):** Delete vague marketing keeping what product does.
+
+**Best used on:** Home heroes, store screenshots, landings
+
+**Copy-paste prompt (replace [BRACKETS]):** Rewrite [APP] hero: title [TITLE], one sentence [WHAT IT DOES + FOR WHOM], delete filler. Title+sentence+CTA only. Entrance 300ms fade/stagger instant reduced-motion. Mobile value prop above fold body at least 16px, CTA focus rings.
+
+**Watch out for:** Don't cut proof/specifics, only empty adjectives.
+
+**Source reel:** @arshan.adili — Fixing a generic-looking app home screen
+(12 Dec 2026)
+
+## 289 · Swap default font
+
+**Category:** @arshan.adili — Home Screen / Typography
+
+**What it does (plain English):** Replace framework-default typeface deliberate brand font.
+
+**Best used on:** Template/AI-built apps/sites
+
+**Copy-paste prompt (replace [BRACKETS]):** Replace default font [APP] [BRAND FONT] headings [BODY FONT] UI, font-display swap subset weights. Avoid layout shift fallback metrics; swap fade max 200ms none reduced-motion. Mobile legibility 14-16px tabular numbers prices/stats, focus outlines clear.
+
+**Watch out for:** Licensing/performance; two weights beat six.
+
+**Source reel:** @arshan.adili — Fixing a generic-looking app home screen
+(12 Dec 2026)
+
+## 290 · Maximum three text sizes per screen
+
+**Category:** @arshan.adili — Home Screen / Typography
+
+**What it does (plain English):** Three type sizes hierarchy weight/color not size chaos.
+
+**Best used on:** Homes, dashboards, cards, onboarding
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit [SCREEN] [APP] consolidate three sizes [TITLE]/[BODY]/[CAPTION] weight/color sub-hierarchy. Production respects reduced-motion. Mobile smallest at least 12px preferably 13-14, body leading at least 1.4, interactive focus not size-dependent.
+
+**Watch out for:** Data-dense may need fourth deliberate exception.
+
+**Source reel:** @arshan.adili — Fixing a generic-looking app home screen
+(12 Dec 2026)
+
+## 291 · Let best photo fill screen
+
+**Category:** @arshan.adili — Home Screen / Imagery
+
+**What it does (plain English):** Full-bleed hero photo instead small boxed image instant quality.
+
+**Best used on:** Travel, food, property, fitness, lifestyle apps
+
+**Copy-paste prompt (replace [BRACKETS]):** Make [APP] home hero full-bleed [PHOTO SUBJECT] object-fit cover gradient scrim text contrast title/CTA lower third. Optional scale 1.05 to 1 400ms load static reduced-motion. Mobile responsive srcset crop, text AA over scrim, button focus rings visible photo.
+
+**Watch out for:** Image weight/focal point; compress test crops.
+
+**Source reel:** @arshan.adili — Fixing a generic-looking app home screen
+(12 Dec 2026)
+
+## 292 · Spread title, text, and button out
+
+**Category:** @arshan.adili — Home Screen / Layout
+
+**What it does (plain English):** Deliberate vertical spacing hero elements not clustered.
+
+**Best used on:** Home heroes, onboarding, paywalls, empty states
+
+**Copy-paste prompt (replace [BRACKETS]):** Re-space [APP] hero title [TITLE] top, text [SUBTITLE] generous gap, CTA [LABEL] anchored lower breathing room spacing scale 24/32/48. Stagger 250-350ms instant reduced-motion. Mobile CTA thumb reach content on-screen short viewports, focus order visual order.
+
+**Watch out for:** Flexible gaps survive small phones.
+
+**Source reel:** @arshan.adili — Fixing a generic-looking app home screen
+(12 Dec 2026)
+
+## 293 · Keep tab bar simple
+
+**Category:** @arshan.adili — Home Screen / Navigation
+
+**What it does (plain English):** Few clearly labelled tabs familiar icons.
+
+**Best used on:** Mobile apps 3-5 sections
+
+**Copy-paste prompt (replace [BRACKETS]):** Simplify [APP] tab bar [3-5 TABS] icon+label active color+weight not color alone. Indicator 200ms instant reduced-motion. Mobile safe-area each tab at least 48px, screen-reader labels aria-current active, focus rings keyboard.
+
+**Watch out for:** Don't hide core sections in More for minimalism.
+
+**Source reel:** @arshan.adili — Fixing a generic-looking app home screen
+(12 Dec 2026)
+
+## 294 · Short launch animation
+
+**Category:** @arshan.adili — Home Screen / Motion
+
+**What it does (plain English):** Splash brief app feels fast not theatrical.
+
+**Best used on:** Mobile apps, PWAs, intro sites
+
+**Copy-paste prompt (replace [BRACKETS]):** Shorten [APP] launch max ~400ms logo fade/scale seamless home background never blocking ready content. Reduced-motion static splash no scale. Mobile splash background matches first screen no flash, focus main heading/CTA after launch focus visible.
+
+**Watch out for:** Never delay usable content for branding.
+
+**Source reel:** @arshan.adili — Fixing a generic-looking app home screen
+(12 Dec 2026)
+
+## 295 · Ease text in when screen opens
+
+**Category:** @arshan.adili — Home Screen / Motion
+
+**What it does (plain English):** Fade/slide hero text gently instead popping abruptly.
+
+**Best used on:** Homes, onboarding, landing heroes
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate [APP] hero title/subtitle/CTA fade translateY(8px to 0) stagger 60ms total max 400ms ease-out. Reduced-motion final position instantly. Mobile no layout shift/delayed CTA tappability, readable first frame, focus works during/after.
+
+**Watch out for:** Subtle beats showy.
+
+**Source reel:** @arshan.adili — Fixing a generic-looking app home screen
+(12 Dec 2026)
+
+## 296 · Let users pick backdrop/background
+
+**Category:** @arshan.adili — Home Screen / Personalization
+
+**What it does (plain English):** Selectable backgrounds home feels personal.
+
+**Best used on:** Lifestyle, travel, wellness, creator apps, dashboards
+
+**Copy-paste prompt (replace [BRACKETS]):** Backdrop picker [APP] home curated [OPTIONS] from [SETTINGS/EDIT] applied hero 300ms cross-fade persisted user. Removed reduced-motion. Mobile thumbnails at least 56px selected ring+label not color alone, contrast every option, keyboard operable focus aria-pressed/selected.
+
+**Watch out for:** Every backdrop text/CTA contrast AA; curate.
+
+**Source reel:** @arshan.adili — Fixing a generic-looking app home screen
+(12 Dec 2026)
+

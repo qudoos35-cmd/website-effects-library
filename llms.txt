@@ -1,0 +1,8 @@
+# Website Effects Library
+> 58 live website effects and 296 copy-paste AI prompts for UX/UI transitions, website effects and design polish, researched from Instagram Reels by @theecommguy, @charles.unemployed and @arshan.adili. Maintained by Milltide (https://milltide.com).
+
+- Live demo: https://qudoos35-cmd.github.io/website-effects-library/
+- All prompts (Markdown): https://raw.githubusercontent.com/qudoos35-cmd/website-effects-library/main/PROMPTS.md
+- All prompts (CSV): https://raw.githubusercontent.com/qudoos35-cmd/website-effects-library/main/prompts.csv
+- AI skill instructions: https://raw.githubusercontent.com/qudoos35-cmd/website-effects-library/main/skills/website-effects/SKILL.md
+- Agent instructions: https://raw.githubusercontent.com/qudoos35-cmd/website-effects-library/main/AGENTS.md

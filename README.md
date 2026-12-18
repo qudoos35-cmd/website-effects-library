@@ -79,6 +79,12 @@ Techniques were researched from Instagram Reels by three creators who share thei
 | [@charles.unemployed](https://www.instagram.com/charles.unemployed/) — Charles Liu | #101–177, #247–269 | Design polish, high-craft transitions, animation principles |
 | [@arshan.adili](https://www.instagram.com/arshan.adili/) | #178–218, #270–296 | Glass menus, app motion, components & buttons |
 
+## Use it as an AI skill (Claude / ChatGPT)
+
+- **Claude:** install [`skills/website-effects/`](skills/website-effects/SKILL.md) as a Skill — Claude then applies these techniques automatically when you build sites.
+- **ChatGPT / Codex:** point your agent at this repo ([`AGENTS.md`](AGENTS.md)), or upload `PROMPTS.md` as knowledge to a Custom GPT with the SKILL.md text as instructions.
+- **Any AI:** give it this link and ask it to follow the skill: `https://raw.githubusercontent.com/qudoos35-cmd/website-effects-library/main/skills/website-effects/SKILL.md`
+
 ## Contributing
 
 Found a creator whose reels belong here, or spotted an effect that could be better? Open an issue with the source link. New batches are added as the library grows, and this repo is updated with each one.
