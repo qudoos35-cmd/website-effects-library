@@ -9,6 +9,61 @@
 <style>
   button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
   body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+
+/* ---------- Batch 5 (59-68) ---------- */
+.b5-tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);border:1px solid var(--line);border-radius:999px;padding:5px 11px;margin-bottom:10px}
+.b5-box{width:min(440px,100%);background:var(--panel2);border:1px solid var(--line2);border-radius:16px;padding:16px}
+.b5-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.b5-chip{appearance:none;cursor:pointer;font:inherit;font-weight:750;font-size:13.5px;border-radius:999px;padding:8px 14px;min-height:44px;background:var(--panel);color:var(--muted);border:1px solid var(--line2)}
+.b5-chip[aria-pressed="true"]{background:var(--teal);color:var(--teal-ink);border-color:var(--teal)}
+.b5-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.b5-card{background:var(--panel);border:1px solid var(--line2);border-radius:12px;padding:14px 10px;text-align:center;font-weight:750;font-size:13.5px;transition:opacity .3s ease,transform .35s cubic-bezier(.22,1,.36,1)}
+.b5-card.hide{display:none}
+.b5-card small{display:block;color:var(--muted);font-weight:600;margin-top:3px}
+.b5-split{display:grid;grid-template-columns:1fr;gap:12px;transition:all .35s ease}
+.b5-split.wide{grid-template-columns:1.35fr 1fr}
+.b5-pane{background:var(--panel);border:1px solid var(--line2);border-radius:12px;padding:14px;min-height:120px}
+.b5-pane h4{margin:0 0 6px;font-size:15px}.b5-pane p{margin:0;color:var(--muted);font-size:13.5px}
+.b5-actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.b5-big{font-size:34px;font-weight:850;letter-spacing:-.02em;color:var(--teal)}
+.b5-poster{border-radius:14px;padding:26px 18px;text-align:center;background:linear-gradient(150deg,#0a2a44,#0d9488);color:#eaf6f5;min-height:170px;display:grid;place-items:center}
+.b5-poster b{font-size:24px;line-height:1.2;display:block}
+.b5-poster span{opacity:.85;font-size:13.5px}
+.b5-side{font-size:14px}
+.b5-side .grp{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.1em;margin:12px 0 6px}
+.b5-side .item{padding:7px 10px;border-radius:8px;background:var(--panel);margin-bottom:5px;position:relative}
+.b5-lines .item{outline:1px dashed rgba(251,191,36,.55)}
+.b5-lines .item::before{content:"";position:absolute;left:10px;top:-4px;bottom:-4px;width:1px;background:rgba(251,191,36,.8)}
+.b5-prox div{transition:margin .35s ease}
+.b5-prox.even div{margin:0 0 14px}
+.b5-prox.grouped .tight{margin:0 0 3px}
+.b5-prox.grouped .gap{margin:0 0 26px}
+.b5-prox b{display:block;font-size:17px}.b5-prox span{color:var(--muted);font-size:13.5px}
+.b5-opt{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.b5-iconbtn{display:inline-flex;align-items:center;gap:8px;background:var(--teal);color:var(--teal-ink);border:0;border-radius:999px;font:inherit;font-weight:800;padding:12px 12px;min-height:48px;cursor:pointer}
+.b5-opt.fixed .b5-iconbtn{padding:12px 9px 12px 14px}
+.b5-circle{width:64px;height:64px;border-radius:50%;background:var(--panel);border:1px solid var(--line2);display:grid;place-items:center;font-size:22px;color:var(--teal)}
+.b5-opt.fixed .b5-circle span{transform:translateX(3px)}
+.b5-table{width:100%;border-collapse:collapse;font-size:13.5px}
+.b5-table th,.b5-table td{padding:9px 8px;text-align:left;border:1px solid var(--line2)}
+.b5-table .num{text-align:left}
+.b5-box.fixed .b5-table th,.b5-box.fixed .b5-table td{border:0;padding:11px 8px}
+.b5-box.fixed .b5-table thead th{color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.09em;border-bottom:1px solid var(--line2)}
+.b5-box.fixed .b5-table .num{text-align:right;font-variant-numeric:tabular-nums}
+.pill{display:inline-block;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800;background:rgba(45,212,191,.15);color:var(--teal)}
+.pill.warn{background:rgba(251,191,36,.16);color:var(--amber)}
+.pill.bad{background:rgba(251,113,133,.16);color:var(--red)}
+.b5-checks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.b5-check{display:flex;gap:8px;align-items:center;font-size:13.5px;font-weight:700;background:var(--panel);border:1px solid var(--line2);border-radius:10px;padding:10px;min-height:44px;cursor:pointer}
+.b5-preview{margin-top:14px;border-radius:12px;padding:16px;background:rgba(45,212,191,.14);border:1px solid var(--line);backdrop-filter:blur(6px)}
+.b5-preview.solid{background:var(--panel);backdrop-filter:none}
+.b5-preview.contrast{border-width:2px}
+.b5-preview.contrast p{color:var(--ink)}
+.b5-slide{border-radius:14px;background:var(--panel);border:1px solid var(--line2);padding:20px;min-height:150px}
+.b5-slide b{font-size:20px;display:block;margin-bottom:6px}
+.b5-slide p{color:var(--muted);margin:0;font-size:14px}
+.b5-status{color:var(--muted);font-size:13.5px;margin:12px 0 0}
+@media (max-width:520px){.b5-grid{grid-template-columns:repeat(2,1fr)}.b5-checks{grid-template-columns:1fr}.b5-split.wide{grid-template-columns:1fr}}
 </style>
 <style>
 *{box-sizing:border-box}
@@ -952,9 +1007,9 @@ footer a{font-weight:600}
 
   <header class="hero">
     <div class="hero-main">
-      <span class="kicker"><span class="dot"></span> Live playground · 58 demos · Batch 4 added · 296 prompts from 30 Reels</span>
+      <span class="kicker"><span class="dot"></span> Live playground · 68 demos · Batch 5 added · 348 prompts from 40 Reels</span>
       <h1>Feel the effect.<br>Then <span class="hl">steal the prompt.</span></h1>
-      <p class="lede">58 live effects distilled from 296 prompts across 30 Reels by @theecommguy, @charles.unemployed and @arshan.adili — running live on this page, not screenshots. Try each one with your finger or cursor, and when one fits a client site, copy its ready-made prompt straight into your AI builder.</p>
+      <p class="lede">68 live effects distilled from 348 prompts across 40 Reels by @theecommguy, @charles.unemployed and @arshan.adili — running live on this page, not screenshots. Try each one with your finger or cursor, and when one fits a client site, copy its ready-made prompt straight into your AI builder.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#transitions">Start trying ↓</a>
         <button class="btn btn-ghost" id="headerTheme" type="button" aria-label="Toggle light and dark theme">☀️&nbsp; Switch theme</button>
@@ -978,7 +1033,8 @@ footer a{font-weight:600}
     <a href="#batch2">Batch 2 · 14</a>
     <a href="#batch3-charles">Batch 3 · Charles · 10</a>
     <a href="#batch3-arshan">Batch 3 · Arshan · 6</a>
-    <a href="#batch4">Batch 4 · New · 10</a>
+    <a href="#batch4">Batch 4 · 10</a>
+    <a href="#batch5">Batch 5 · New · 10</a>
   </nav>
 
   <!-- ================= TRANSITIONS ================= -->
@@ -2094,6 +2150,148 @@ footer a{font-weight:600}
     </div>
   </section>
 
+  <section id="batch5">
+    <div class="sec-head">
+      <h2>Batch 5 — 10 more Reels</h2>
+      <p>Effects 59–68, from the 20 Dec 2026 research round: rows 297–348 of the prompt sheet (348 prompts, 40 Reels total).</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top"><span class="num">59</span><h3>Filter reflow</h3>
+          <button class="copy-btn" type="button" data-copy="filterreflow">Copy prompt</button></div>
+        <span class="b5-tag" style="margin-top:10px">@theecommguy · Batch 5</span>
+        <p class="desc">Filtering glides surviving cards to their new spots instead of the grid snapping. Watch the layout settle, and the result count update.</p>
+        <div class="stage"><div class="b5-box"><div class="b5-row" role="group" aria-label="Filter demo">
+<button class="b5-chip" type="button" data-b5filter="all" aria-pressed="true">All</button>
+<button class="b5-chip" type="button" data-b5filter="logo" aria-pressed="false">Logo</button>
+<button class="b5-chip" type="button" data-b5filter="cv" aria-pressed="false">CV</button>
+<button class="b5-chip" type="button" data-b5filter="social" aria-pressed="false">Social</button></div>
+<div class="b5-grid" id="b5Grid">
+<div class="b5-card" data-cat="logo">Logo design<small>from AED 299</small></div>
+<div class="b5-card" data-cat="cv">ATS CV<small>from AED 99</small></div>
+<div class="b5-card" data-cat="social">Social pack<small>10 posts</small></div>
+<div class="b5-card" data-cat="logo">Brand kit<small>logo + colours</small></div>
+<div class="b5-card" data-cat="cv">LinkedIn<small>profile polish</small></div>
+<div class="b5-card" data-cat="social">Reels<small>monthly plan</small></div></div>
+<p class="b5-status" id="b5FilterStatus" aria-live="polite">Showing 6 services</p></div></div>
+        <div class="controls"><span class="try"><b>Try:</b> tap each filter chip</span></div>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">60</span><h3>Split-pane unfolded layout</h3>
+          <button class="copy-btn" type="button" data-copy="splitpane">Copy prompt</button></div>
+        <span class="b5-tag" style="margin-top:10px">@theecommguy · Batch 5</span>
+        <p class="desc">Wide and foldable screens deserve their own layout: content big on the left, comments on the right, actions visible — not a stretched phone column.</p>
+        <div class="stage"><div class="b5-box"><div class="b5-row"><button class="b5-chip" type="button" id="b5Phone" aria-pressed="true">Phone</button>
+<button class="b5-chip" type="button" id="b5Wide" aria-pressed="false">Unfolded / wide</button></div>
+<div class="b5-split" id="b5Split" style="margin-top:14px">
+<div class="b5-pane"><h4>Milltide post</h4><p>The post starts at the top and uses the width it is given.</p>
+<div class="b5-actions"><button class="b5-chip" type="button">Like</button><button class="b5-chip" type="button">Comment</button><button class="b5-chip" type="button">Save</button></div></div>
+<div class="b5-pane" id="b5Comments"><h4>Comments</h4><p>Read and reply here — the post stays uncovered.</p></div>
+</div></div></div>
+        <div class="controls"><span class="try"><b>Try:</b> switch Phone / Unfolded</span></div>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">61</span><h3>Cost-per-use price framing</h3>
+          <button class="copy-btn" type="button" data-copy="peruse">Copy prompt</button></div>
+        <span class="b5-tag" style="margin-top:10px">@theecommguy · Batch 5</span>
+        <p class="desc">A premium price feels justifiable per night or per use — with the honest total right beside it. Drag the nights and watch both numbers.</p>
+        <div class="stage"><div class="b5-box"><p style="margin:0;color:var(--muted)">Premium sleep tee · full price</p>
+<div class="b5-big">AED 440</div>
+<p style="margin:4px 0 12px">That is <b id="b5Per">AED 1.21</b> per night over <b id="b5NightsLabel">365</b> nights.</p>
+<label for="b5Nights" style="font-weight:750;font-size:13.5px">Nights of use</label>
+<input id="b5Nights" type="range" min="30" max="730" step="5" value="365" style="width:100%;min-height:44px">
+<p class="b5-status">Total never hides. The small number only helps justify it.</p></div></div>
+        <div class="controls"><span class="try"><b>Try:</b> drag the nights slider</span></div>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">62</span><h3>Unrelated-pair poster</h3>
+          <button class="copy-btn" type="button" data-copy="randompair">Copy prompt</button></div>
+        <span class="b5-tag" style="margin-top:10px">@theecommguy · Batch 5</span>
+        <p class="desc">Pair two unrelated things and merge them into one visual metaphor — an instant original concept for a hero or poster.</p>
+        <div class="stage"><div class="b5-box"><div class="b5-poster"><div><b id="b5Pair">A typewriter, blooming</b><span id="b5PairSub">Two unrelated things, one clear idea.</span></div></div>
+<div class="b5-row" style="margin-top:14px"><button class="btn btn-primary btn-small" type="button" id="b5Shuffle">Shuffle the pairing</button></div></div></div>
+        <div class="controls"><span class="try"><b>Try:</b> shuffle until one clicks in 2 seconds</span></div>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">63</span><h3>Count your alignment lines</h3>
+          <button class="copy-btn" type="button" data-copy="alignlines">Copy prompt</button></div>
+        <span class="b5-tag" style="margin-top:10px">@charles.unemployed · Batch 5</span>
+        <p class="desc">Chaos is often just too many invisible left edges. Move everything onto lines that already exist — six lines become three.</p>
+        <div class="stage"><div class="b5-box b5-side" id="b5Side">
+<div class="grp" style="margin-top:0">Milltide</div>
+<div class="item" data-off="26">› Publishing</div><div class="item" data-off="10">Posts</div><div class="item" data-off="34">Reels</div>
+<div class="grp">Projects</div>
+<div class="item" data-off="18">› Website</div><div class="item" data-off="42">CV service</div>
+<p class="b5-status" id="b5AlignStatus" aria-live="polite">Alignment lines: 6 — chaotic</p>
+<div class="b5-row" style="margin-top:10px"><button class="btn btn-primary btn-small" type="button" id="b5AlignBtn" aria-pressed="false">Align to 3 lines</button></div></div></div>
+        <div class="controls"><span class="try"><b>Try:</b> press Align, watch the edges line up</span></div>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">64</span><h3>Never space everything evenly</h3>
+          <button class="copy-btn" type="button" data-copy="proximity">Copy prompt</button></div>
+        <span class="b5-tag" style="margin-top:10px">@charles.unemployed · Batch 5</span>
+        <p class="desc">Equal gaps read as one long list. Tight inside a group, at least double between groups — structure you can see at a glance.</p>
+        <div class="stage"><div class="b5-box b5-prox even" id="b5Prox">
+<div><b>Two Pianos</b></div><div><span>Morven Gilchrist · Emrik Asku</span></div>
+<div><span>Saturday 20 February</span></div><div><span>Doors 19:00 · Concert 19:30</span></div>
+<div><span>Govan Sail Loft, Glasgow</span></div><div><span>AED 65 on the door</span></div>
+<div class="b5-row"><button class="btn btn-primary btn-small" type="button" id="b5ProxBtn" aria-pressed="false">Group by meaning</button></div></div></div>
+        <div class="controls"><span class="try"><b>Try:</b> toggle grouping on and off</span></div>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">65</span><h3>Optical alignment by eye</h3>
+          <button class="copy-btn" type="button" data-copy="optical">Copy prompt</button></div>
+        <span class="b5-tag" style="margin-top:10px">@charles.unemployed · Batch 5</span>
+        <p class="desc">Pixel-centred can still look off: icons carry built-in blank space. Nudge and trim padding until it looks centred.</p>
+        <div class="stage"><div class="b5-box"><div class="b5-opt" id="b5Opt">
+<button class="b5-iconbtn" type="button">Share <span aria-hidden="true">→</span></button>
+<div class="b5-circle" aria-hidden="true"><span>▶</span></div>
+<div><b id="b5OptLabel">Mathematically centred</b><p class="b5-status" style="margin:2px 0 0">…but the arrow and play triangle look off.</p></div></div>
+<div class="b5-row" style="margin-top:14px"><button class="btn btn-primary btn-small" type="button" id="b5OptBtn" aria-pressed="false">Align optically</button></div></div></div>
+        <div class="controls"><span class="try"><b>Try:</b> toggle and compare the arrow side</span></div>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">66</span><h3>Readable order table</h3>
+          <button class="copy-btn" type="button" data-copy="readabletable">Copy prompt</button></div>
+        <span class="b5-tag" style="margin-top:10px">@arshan.adili · Batch 5</span>
+        <p class="desc">Five fixes: drop the grid, right-align numbers, status pills, one row menu, quiet header — plus one format for every cell.</p>
+        <div class="stage"><div class="b5-box" id="b5TableBox" style="width:min(480px,100%)">
+<table class="b5-table"><thead><tr><th>Customer</th><th class="num">Amount</th><th>Status</th><th><span class="sr-only">Actions</span></th></tr></thead>
+<tbody>
+<tr><td>Theo Laurent</td><td class="num">AED 96.50</td><td><span class="pill warn" data-pill>PENDING</span></td><td><button class="b5-chip" type="button">···</button></td></tr>
+<tr><td>Priya Nair</td><td class="num">AED 420.00</td><td><span class="pill" data-pill>paid ok</span></td><td><button class="b5-chip" type="button">···</button></td></tr>
+<tr><td>Mei Tanaka</td><td class="num">AED 318.00</td><td><span class="pill bad" data-pill>FAILED!!</span></td><td><button class="b5-chip" type="button">···</button></td></tr>
+</tbody></table>
+<div class="b5-row" style="margin-top:14px"><button class="btn btn-primary btn-small" type="button" id="b5TableBtn" aria-pressed="false">Apply the 5 rules</button></div></div></div>
+        <div class="controls"><span class="try"><b>Try:</b> apply the rules, then undo them</span></div>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">67</span><h3>Accessibility settings survival</h3>
+          <button class="copy-btn" type="button" data-copy="a11yqa">Copy prompt</button></div>
+        <span class="b5-tag" style="margin-top:10px">@arshan.adili · Batch 5</span>
+        <p class="desc">Your design must survive Reduce Motion, Reduce Transparency, Increase Contrast and friends. Tick them and watch the preview adapt.</p>
+        <div class="stage"><div class="b5-box"><div class="b5-preview" id="b5Preview"><b>Milltide dashboard</b>
+<p style="margin:4px 0 0;color:var(--muted);font-size:13.5px">Glass card, muted text, one clear status: <span class="pill">● Paid</span></p></div>
+<div class="b5-checks">
+<label class="b5-check"><input type="checkbox" data-a11y="motion"> Reduce Motion</label>
+<label class="b5-check"><input type="checkbox" data-a11y="transparency"> Reduce Transparency</label>
+<label class="b5-check"><input type="checkbox" data-a11y="contrast"> Increase Contrast</label>
+<label class="b5-check"><input type="checkbox" data-a11y="color"> No colour alone</label></div>
+<p class="b5-status" id="b5A11yStatus" aria-live="polite">0 of 4 settings on — turn them on and check nothing breaks.</p></div></div>
+        <div class="controls"><span class="try"><b>Try:</b> tick all four settings</span></div>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">68</span><h3>Carousel format picker</h3>
+          <button class="copy-btn" type="button" data-copy="carouselformats">Copy prompt</button></div>
+        <span class="b5-tag" style="margin-top:10px">@arshan.adili · Batch 5</span>
+        <p class="desc">Nine carousel formats that sell: step-by-step, before/after, mistakes, myth vs truth, this vs that, teardown, checklist, tools, how we built it.</p>
+        <div class="stage"><div class="b5-box"><div class="b5-slide"><b id="b5SlideTitle">1 · Step by step</b><p id="b5SlideBody">Cover promises the outcome, one numbered step per slide, recap + CTA at the end.</p></div>
+<div class="b5-row" style="margin-top:14px" role="group" aria-label="Carousel formats" id="b5Formats"></div></div></div>
+        <div class="controls"><span class="try"><b>Try:</b> tap each format</span></div>
+      </article>
+    </div>
+  </section>
+
   <footer>
     <div class="foot-grid">
       <div>
@@ -2111,7 +2309,8 @@ footer a{font-weight:600}
           <li><b>@charles.unemployed</b> (Charles Liu) — demos 33–42: <a href="https://www.instagram.com/reel/Dg0WMxQxsHx/" target="_blank" rel="noopener">watch reel 1</a> · <a href="https://www.instagram.com/reel/Dg3BkP1ofYV/" target="_blank" rel="noopener">watch reel 2</a></li>
           <li><b>@arshan.adili</b> (Arshan Adili) — demos 43–48: <a href="https://www.instagram.com/reel/Dg8l2qnSROo/" target="_blank" rel="noopener">watch reel 1</a> · <a href="https://www.instagram.com/reel/Dg80dWayKJY/" target="_blank" rel="noopener">watch reel 2</a></li>
         </ul>
-        <p style="margin-top:12px"><b>Batch 4 (demos 49–58)</b> comes from 10 more Reels by the same three creators — @theecommguy, @charles.unemployed and @arshan.adili — taking the library to <b>296 prompts from 30 Reels</b> (new rows 219–296 in the prompt sheet).</p>
+        <p style="margin-top:12px"><b>Batch 4 (demos 49–58)</b> comes from 10 more Reels by the same three creators — @theecommguy, @charles.unemployed and @arshan.adili — taking the library to <b>296 prompts from 30 Reels</b> (rows 219–296).</p>
+        <p style="margin-top:12px"><b>Batch 5 (demos 59–68)</b> adds 10 more Reels from the same three creators (20 Dec 2026 round), taking the library to <b>348 prompts from 40 Reels</b> (new rows 297–348).</p>
       </div>
       <div>
         <h3>Before you ship an effect</h3>
@@ -2196,6 +2395,17 @@ focal:"Apply the one-focal-point rule to [section/grid/pricing]: keep every item
 unslop:"Unslop [page/card/hero]: remove the generic AI-generated look — purple-to-blue gradients, glowing pills/badges, floating blurred blobs, glassmorphism everywhere, emoji sparkles — and restyle it in the clean brand system: flat [brand colour] surfaces, one accent colour used sparingly, real typography hierarchy from the type scale, plain-language headline that says what [service] actually does, and a single clear CTA. Keep every word of real content and every link working; only the styling changes. Show me before/after side by side and list each visual change you made and why. Contrast must improve, not just change."+UXTAIL,
 footergallery:"Design an illustrated footer for [site] in ONE of these moods (ask me which, or show all four as a switchable gallery): (a) seascape wash — layered deep-teal gradient like water; (b) single accent glow — near-black footer with one soft [brand accent] radial glow; (c) pen-and-ink symmetry — light paper background, centred symmetrical layout, fine rules/ornaments; (d) film-grain monochrome — dark greys with a fine noise-grain overlay. Build it with CSS/SVG only (no image files), keep footer links and text at 4.5:1 contrast or better in the chosen mood, tap targets 44px+, and make sure decorative layers are pointer-events none and never cover links. Switching moods cross-fades over about 400ms."+UXTAIL,
 backdrop:"Build a backdrop picker for [app/home screen/profile]: a phone-style preview where choosing a backdrop thumbnail cross-fades the background (450-600ms) while the foreground UI (clock, date, name, labels) stays fixed and readable on EVERY backdrop — darken/scrim busy backdrops as needed so white text keeps 4.5:1 contrast. The selected thumbnail shows a clear ring PLUS its name label (never colour alone), options are real radio buttons with arrow-key support, the choice is announced via aria-live, and the preview clock shows live local time for [Asia/Dubai] in tabular numbers. Works at 360px, instant swap with reduced motion."+TAIL
+,
+filterreflow:"When [filter] changes in [grid], animate surviving cards from their old positions to their new ones (FLIP technique, 300-400ms), fade/scale out removed cards and fade in new ones. Keep scroll position and focus on the filter control, announce the result count politely, and show a helpful empty state. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
+splitpane:"At wide widths, split [screen] into two panes: main content larger on the left, secondary content (comments/details) on the right, each scrolling independently. Below the breakpoint it collapses to the single-column phone layout in the same reading order. No horizontal scroll at any width. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
+peruse:"On [product page], show the honest cost-per-use next to the full price: '[full price] — about [x] per [night/use] over [realistic period]'. Compute it from real expected use, keep the full price equally prominent, and never hide fees or the total. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
+randompair:"Generate hero/poster concepts for [brand] by pairing [product/subject] with one unrelated object from [theme], merging them into a single clear visual metaphor. Produce 3 pairings, pick the one a stranger understands in 2 seconds, and keep headline/CTA readable over it. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
+alignlines:"Audit [sidebar/layout]: draw vertical lines through every left edge (logo, icons, headers, labels) and count them. Reduce to at most 3 by moving elements onto lines that already exist, without adding decoration. Show before/after with the lines visible. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
+proximity:"Re-space [layout] by meaning: pull related lines into tight groups (small internal gaps) and push groups apart. Remove any gap that is equal to its neighbours without a reason; the structure should be visible with the text blurred. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
+optical:"Optically centre [icon/button content]: if it looks bottom-heavy or off-centre despite equal padding, nudge by 1-3px (e.g. less top padding) until it looks balanced. Document the nudge as a token so it is consistent, and re-check at 2x zoom. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
+readabletable:"Restyle [table]: remove vertical lines and heavy row borders, keep generous row padding and one subtle header divider. Rows must still scan across easily — use alignment and spacing, not boxes. Test with real long names/amounts. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
+a11yqa:"Test [app/site] with Reduce Motion on: replace slides/springs/parallax with instant or simple fades, keep every state change understandable without movement, and never gate content behind an animation finishing. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
+carouselformats:"Design a carousel for [offer]: cover promises the outcome, then one numbered step per slide ([5] steps, big numerals, one screenshot/example each), final slide recaps + one CTA. Keep type large enough to read on a phone feed. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged."
 };
 document.querySelectorAll("[data-copy]").forEach(function(btn){
   on(btn,"click",function(){
@@ -3658,6 +3868,158 @@ function replayClass(el,cls){
       if(e.key==="ArrowRight"||e.key==="ArrowDown"){e.preventDefault();select(thumbs[(i+1)%thumbs.length],true)}
       if(e.key==="ArrowLeft"||e.key==="ArrowUp"){e.preventDefault();select(thumbs[(i-1+thumbs.length)%thumbs.length],true)}
     });
+  });
+})();
+
+
+/* ============ Batch 5 · 59 filter reflow ============ */
+(function(){
+  var grid=$("b5Grid"); if(!grid)return;
+  document.querySelectorAll("[data-b5filter]").forEach(function(btn){
+    on(btn,"click",function(){
+      var f=btn.getAttribute("data-b5filter"),shown=0;
+      document.querySelectorAll("[data-b5filter]").forEach(function(b){b.setAttribute("aria-pressed",String(b===btn))});
+      grid.querySelectorAll(".b5-card").forEach(function(c){
+        var show=f==="all"||c.getAttribute("data-cat")===f;
+        c.classList.toggle("hide",!show); if(show)shown++;
+        if(show&&!reduced){c.style.opacity="0";c.style.transform="translateY(8px) scale(.97)";
+          requestAnimationFrame(function(){requestAnimationFrame(function(){c.style.opacity="";c.style.transform=""})});}
+      });
+      $("b5FilterStatus").textContent="Showing "+shown+" service"+(shown===1?"":"s");
+    });
+  });
+})();
+/* ============ Batch 5 · 60 split pane ============ */
+(function(){
+  var split=$("b5Split"); if(!split)return;
+  function set(wide){
+    split.classList.toggle("wide",wide);
+    $("b5Phone").setAttribute("aria-pressed",String(!wide));
+    $("b5Wide").setAttribute("aria-pressed",String(wide));
+    $("b5Comments").style.display=wide?"":"none";
+  }
+  on($("b5Phone"),"click",function(){set(false)});
+  on($("b5Wide"),"click",function(){set(true)});
+  set(false);
+})();
+/* ============ Batch 5 · 61 cost per use ============ */
+(function(){
+  var r=$("b5Nights"); if(!r)return;
+  function upd(){
+    var n=+r.value;
+    $("b5NightsLabel").textContent=n;
+    $("b5Per").textContent="AED "+(440/n).toFixed(2);
+  }
+  on(r,"input",upd); upd();
+})();
+/* ============ Batch 5 · 62 random pair ============ */
+(function(){
+  var btn=$("b5Shuffle"); if(!btn)return;
+  var pairs=[["A typewriter, blooming","Two unrelated things, one clear idea."],
+  ["A coffee cup you can swim in","Unexpected — and instantly readable."],
+  ["A piano under a waterfall","No correlation. Great poster."],
+  ["A bicycle in a dandelion field","Summer, in one image."],
+  ["A wedding card as a garden gate","Open it, walk into the celebration."],
+  ["A CV wearing a superhero cape","Career change, visualised in one second."]];
+  var i=0;
+  on(btn,"click",function(){
+    i=(i+1)%pairs.length;
+    $("b5Pair").textContent=pairs[i][0];
+    $("b5PairSub").textContent=pairs[i][1];
+  });
+})();
+/* ============ Batch 5 · 63 alignment lines ============ */
+(function(){
+  var side=$("b5Side"),btn=$("b5AlignBtn"); if(!side||!btn)return;
+  var items=side.querySelectorAll(".item");
+  function set(aligned){
+    side.classList.toggle("b5-lines",true);
+    items.forEach(function(it){it.style.marginLeft=aligned?"0px":it.getAttribute("data-off")+"px"});
+    btn.setAttribute("aria-pressed",String(aligned));
+    btn.textContent=aligned?"Show the chaos again":"Align to 3 lines";
+    $("b5AlignStatus").textContent=aligned?"Alignment lines: 3 — calm":"Alignment lines: 6 — chaotic";
+  }
+  var state=false; set(false);
+  on(btn,"click",function(){state=!state;set(state)});
+})();
+/* ============ Batch 5 · 64 proximity ============ */
+(function(){
+  var box=$("b5Prox"),btn=$("b5ProxBtn"); if(!box||!btn)return;
+  var divs=box.querySelectorAll("div:not(.b5-row)");
+  function set(grouped){
+    box.classList.toggle("grouped",grouped); box.classList.toggle("even",!grouped);
+    divs.forEach(function(d,i){
+      d.className=(i===1||i===3||i===5)?"gap":"tight";
+    });
+    btn.setAttribute("aria-pressed",String(grouped));
+    btn.textContent=grouped?"Space everything evenly":"Group by meaning";
+  }
+  var state=false; set(false);
+  on(btn,"click",function(){state=!state;set(state)});
+})();
+/* ============ Batch 5 · 65 optical ============ */
+(function(){
+  var box=$("b5Opt"),btn=$("b5OptBtn"); if(!box||!btn)return;
+  var state=false;
+  on(btn,"click",function(){
+    state=!state; box.classList.toggle("fixed",state);
+    btn.setAttribute("aria-pressed",String(state));
+    btn.textContent=state?"Back to pixel-centred":"Align optically";
+    $("b5OptLabel").textContent=state?"Optically centred":"Mathematically centred";
+  });
+})();
+/* ============ Batch 5 · 66 readable table ============ */
+(function(){
+  var box=$("b5TableBox"),btn=$("b5TableBtn"); if(!box||!btn)return;
+  var pills=box.querySelectorAll("[data-pill]");
+  var messy=["PENDING","paid ok","FAILED!!"], clean=["Pending","Paid","Failed"];
+  var state=false;
+  on(btn,"click",function(){
+    state=!state; box.classList.toggle("fixed",state);
+    pills.forEach(function(p,i){p.textContent=state?clean[i]:messy[i]});
+    btn.setAttribute("aria-pressed",String(state));
+    btn.textContent=state?"Undo the rules":"Apply the 5 rules";
+  });
+})();
+/* ============ Batch 5 · 67 accessibility QA ============ */
+(function(){
+  var prev=$("b5Preview"); if(!prev)return;
+  var boxes=document.querySelectorAll("[data-a11y]");
+  function upd(){
+    var onCount=0,state={};
+    boxes.forEach(function(b){state[b.getAttribute("data-a11y")]=b.checked; if(b.checked)onCount++});
+    prev.classList.toggle("solid",!!state.transparency);
+    prev.classList.toggle("contrast",!!state.contrast);
+    prev.style.transition=state.motion?"none":"";
+    var pill=prev.querySelector(".pill");
+    if(pill)pill.textContent=state.color?"✓ Paid (label + icon)":"● Paid";
+    $("b5A11yStatus").textContent=onCount+" of 4 settings on"+(onCount===4?" — still readable, still usable. That is the test.":" — turn them on and check nothing breaks.");
+  }
+  boxes.forEach(function(b){on(b,"change",upd)}); upd();
+})();
+/* ============ Batch 5 · 68 carousel formats ============ */
+(function(){
+  var wrap=$("b5Formats"); if(!wrap)return;
+  var formats=[["Step by step","Cover promises the outcome, one numbered step per slide, recap + CTA at the end."],
+  ["Before / after","Same framing both sides, then what changed and why. Real examples only."],
+  ["Mistakes list","One mistake + one fix per slide. Save-worthy and honest."],
+  ["Myth vs truth","The myth muted, the truth with one line of proof."],
+  ["This vs that","One criterion per slide, honest wins on both sides."],
+  ["Teardown","Annotate a real screen: why this design gets a yes."],
+  ["Checklist","One tickable item per slide, full list recap to save."],
+  ["Tools I use","One tool per slide, what it does in your real workflow."],
+  ["How we built it","Problem, constraint, decision, result — honest numbers."]];
+  formats.forEach(function(f,i){
+    var b=document.createElement("button");
+    b.type="button"; b.className="b5-chip"; b.textContent=(i+1)+" "+f[0];
+    b.setAttribute("aria-pressed",String(i===0));
+    on(b,"click",function(){
+      wrap.querySelectorAll(".b5-chip").forEach(function(x){x.setAttribute("aria-pressed","false")});
+      b.setAttribute("aria-pressed","true");
+      $("b5SlideTitle").textContent=(i+1)+" · "+f[0];
+      $("b5SlideBody").textContent=f[1];
+    });
+    wrap.appendChild(b);
   });
 })();
 

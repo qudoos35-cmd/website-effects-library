@@ -1,4 +1,4 @@
-# Website Effects Prompt Library — 296 techniques
+# Website Effects Prompt Library — 348 techniques
 
 Copy any prompt into your AI builder (Claude, Cursor, v0...). Techniques researched from Instagram Reels by @theecommguy, @charles.unemployed and @arshan.adili; summaries and prompts written for this library.
 
@@ -4442,3 +4442,782 @@ Copy any prompt into your AI builder (Claude, Cursor, v0...). Techniques researc
 **Source reel:** @arshan.adili — Fixing a generic-looking app home screen
 (12 Dec 2026)
 
+## 297 · Filter reflow
+
+**Category:** @theecommguy — Transitions
+
+**What it does (plain English):** Filtering a grid glides surviving cards to their new places instead of snapping.
+
+**Best used on:** Shop grids, galleries, dashboards
+
+**Copy-paste prompt (replace [BRACKETS]):** When [filter] changes in [grid], animate surviving cards from their old positions to their new ones (FLIP technique, 300-400ms), fade/scale out removed cards and fade in new ones. Keep scroll position and focus on the filter control, announce the result count politely, and show a helpful empty state. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Cards flying across the whole page; focus lost after filtering.
+
+**Source reel:** @theecommguy — 10 transitions that make it feel expensive
+(18 Dec 2026) https://www.instagram.com/reel/DhG1sPCC21S/
+
+## 298 · Spotlight border
+
+**Category:** @theecommguy — Transitions
+
+**What it does (plain English):** A soft light traces the card edge nearest the cursor.
+
+**Best used on:** Pricing cards, feature cards, premium plans
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a spotlight border to [card]: a radial highlight follows the pointer along the card edge (border/glow brightest near the cursor), fading out on leave. Desktop pointer only; on touch/keyboard show a static accent border on focus. Text contrast must not change. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Glow so strong it looks like an error state; applying to every card at once.
+
+**Source reel:** @theecommguy — 10 transitions that make it feel expensive
+(18 Dec 2026) https://www.instagram.com/reel/DhG1sPCC21S/
+
+## 299 · Bottom sheet spring
+
+**Category:** @theecommguy — Transitions
+
+**What it does (plain English):** A sheet rises, overshoots a touch, then settles like a physical object.
+
+**Best used on:** Mobile filters, share sheets, product options
+
+**Copy-paste prompt (replace [BRACKETS]):** Make [sheet] slide up from the bottom with a spring that overshoots by a few px then settles (350-450ms). Support drag-to-dismiss with velocity, a visible handle, Esc/backdrop close, focus trapped inside while open and returned to the trigger on close. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Overshoot bouncing like a toy; sheet covering the CTA it came from.
+
+**Source reel:** @theecommguy — 10 transitions that make it feel expensive
+(18 Dec 2026) https://www.instagram.com/reel/DhG1sPCC21S/
+
+## 300 · Floating label
+
+**Category:** @theecommguy — Transitions
+
+**What it does (plain English):** The field label shrinks and floats above the input as typing starts.
+
+**Best used on:** Signup, checkout and contact forms
+
+**Copy-paste prompt (replace [BRACKETS]):** In [form], labels start inside the empty field and float up, shrinking, when the field is focused or filled (180-240ms). The label must stay visible at all times (never placeholder-only), errors appear below without shifting other fields, and autofill triggers the floated state too. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Label disappearing once typing starts; floated label too small to read.
+
+**Source reel:** @theecommguy — 10 transitions that make it feel expensive
+(18 Dec 2026) https://www.instagram.com/reel/DhG1sPCC21S/
+
+## 301 · Sticky header shrink
+
+**Category:** @theecommguy — Transitions
+
+**What it does (plain English):** The header compacts smoothly as the page scrolls, giving content room.
+
+**Best used on:** Long landing pages, shops, blogs
+
+**Copy-paste prompt (replace [BRACKETS]):** Make [header] shrink on scroll: height and logo scale down smoothly after ~80px of scrolling and expand again at the top, 250-350ms ease-out, without the page content jumping (reserve space or overlay). Keep nav links and CTA tappable at 44px in both states. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Header jittering near the threshold; content jumping under it.
+
+**Source reel:** @theecommguy — 10 transitions that make it feel expensive
+(18 Dec 2026) https://www.instagram.com/reel/DhG1sPCC21S/
+
+## 302 · Accordion glide
+
+**Category:** @theecommguy — Transitions
+
+**What it does (plain English):** Sections expand while everything below slides — no jump.
+
+**Best used on:** FAQs, product details, settings
+
+**Copy-paste prompt (replace [BRACKETS]):** Build [accordion] so opening a section animates its height and pushes content below smoothly (300-400ms ease-out), chevron rotates, only one section open at a time if that suits the content. Real buttons with aria-expanded, keyboard operable, deep-linkable if it is an FAQ. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Height animation stuttering on long content; nested accordions.
+
+**Source reel:** @theecommguy — 10 transitions that make it feel expensive
+(18 Dec 2026) https://www.instagram.com/reel/DhG1sPCC21S/
+
+## 303 · Badge pop
+
+**Category:** @theecommguy — Transitions
+
+**What it does (plain English):** A count badge springs in with a small overshoot when it changes.
+
+**Best used on:** Cart count, notifications, inbox
+
+**Copy-paste prompt (replace [BRACKETS]):** When [count] changes, pop the badge: scale 0.6 to 1.15 to 1 over ~300ms with a spring, only on change (not on page load). Cap display at 99+, keep the number readable, and announce changes politely without stealing focus. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Popping on every render; badge hiding the icon it sits on.
+
+**Source reel:** @theecommguy — 10 transitions that make it feel expensive
+(18 Dec 2026) https://www.instagram.com/reel/DhG1sPCC21S/
+
+## 304 · Scroll reveal stagger
+
+**Category:** @theecommguy — Transitions
+
+**What it does (plain English):** Items fade up one after another as they enter the viewport.
+
+**Best used on:** Feature lists, galleries, testimonials
+
+**Copy-paste prompt (replace [BRACKETS]):** Reveal [list] items on scroll: each fades and rises 12-16px, staggered ~60ms apart, once only, starting when ~20% visible. Content must be readable if JavaScript or the observer fails, and nothing important may wait below the fold to exist. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Replaying on every scroll up/down; slow stagger delaying reading.
+
+**Source reel:** @theecommguy — 10 transitions that make it feel expensive
+(18 Dec 2026) https://www.instagram.com/reel/DhG1sPCC21S/
+
+## 305 · OTP auto-advance
+
+**Category:** @theecommguy — Transitions
+
+**What it does (plain English):** Each code digit fills and focus hops to the next box automatically.
+
+**Best used on:** Login codes, checkout verification
+
+**Copy-paste prompt (replace [BRACKETS]):** Build [code input] as separate digit boxes: typing advances focus, backspace on an empty box moves back, pasting a full code fills all boxes, and completion submits or enables Verify. Support SMS autofill (autocomplete one-time-code), numeric keyboard on mobile, and a clear error state that does not clear the code. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Paste not working; auto-submit before the user can check the code.
+
+**Source reel:** @theecommguy — 10 transitions that make it feel expensive
+(18 Dec 2026) https://www.instagram.com/reel/DhG1sPCC21S/
+
+## 306 · Underline sweep
+
+**Category:** @theecommguy — Transitions
+
+**What it does (plain English):** The nav underline slides between tabs instead of blinking on/off.
+
+**Best used on:** Tab bars, section nav, pricing toggles
+
+**Copy-paste prompt (replace [BRACKETS]):** Give [tabs] a sliding underline: it moves and stretches between the old and new tab (280-360ms ease-out) while labels cross-fade weight/colour. Arrow-key navigation, aria-selected, and the underline must track correctly after resize or font load. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Underline width wrong after resize; colour-only active state.
+
+**Source reel:** @theecommguy — 10 transitions that make it feel expensive
+(18 Dec 2026) https://www.instagram.com/reel/DhG1sPCC21S/
+
+## 307 · Split-pane unfolded layout
+
+**Category:** @theecommguy — Foldable / responsive
+
+**What it does (plain English):** On a wide/folded-open screen, content and conversation sit side by side instead of one stretched column.
+
+**Best used on:** Feeds, inboxes, product + reviews, dashboards
+
+**Copy-paste prompt (replace [BRACKETS]):** At wide widths, split [screen] into two panes: main content larger on the left, secondary content (comments/details) on the right, each scrolling independently. Below the breakpoint it collapses to the single-column phone layout in the same reading order. No horizontal scroll at any width. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Stretching the phone layout wider instead of using the space; panes trapping scroll.
+
+**Source reel:** @theecommguy — Foldable-phone feed fix
+(17 Dec 2026) https://www.instagram.com/reel/DhENMV9Co0r/
+
+## 308 · Primary actions above the fold
+
+**Category:** @theecommguy — Foldable / responsive
+
+**What it does (plain English):** Like/comment/share/save stay visible without scrolling on large screens.
+
+**Best used on:** Feed cards, product pages, media viewers
+
+**Copy-paste prompt (replace [BRACKETS]):** Keep [primary actions] visible with the content they act on at every screen size: place them beside/under the media within the first viewport, never pushed below a tall image. On small screens use a compact action row; keep 44px targets and text labels or tooltips. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Actions separated from their content; icon-only actions with no label.
+
+**Source reel:** @theecommguy — Foldable-phone feed fix
+(17 Dec 2026) https://www.instagram.com/reel/DhENMV9Co0r/
+
+## 309 · Side comments, content uncovered
+
+**Category:** @theecommguy — Foldable / responsive
+
+**What it does (plain English):** Reading and replying to comments does not cover the post itself.
+
+**Best used on:** Social feeds, video pages, review sections
+
+**Copy-paste prompt (replace [BRACKETS]):** Open [comments] in a side panel next to [content] on wide screens so the content stays fully visible while reading/replying; on phones use a bottom sheet. Reply box stays pinned, new comments announce politely, and closing returns focus to the comment button. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Modal covering the thing being discussed; reply box scrolling away.
+
+**Source reel:** @theecommguy — Foldable-phone feed fix
+(17 Dec 2026) https://www.instagram.com/reel/DhENMV9Co0r/
+
+## 310 · Design for the unfolded state
+
+**Category:** @theecommguy — Foldable / responsive
+
+**What it does (plain English):** Treat foldable/wide screens as their own layout, not a zoomed phone.
+
+**Best used on:** Responsive sites and apps generally
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit [site/app] at phone, unfolded-foldable (~700-900px) and desktop widths: fix wasted half-width columns, cut-off media and actions below the fold at the middle size specifically. Use container queries or breakpoints so components adapt to their pane, not just the viewport. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Only testing phone + desktop and missing the in-between size.
+
+**Source reel:** @theecommguy — Foldable-phone feed fix
+(17 Dec 2026) https://www.instagram.com/reel/DhENMV9Co0r/
+
+## 311 · Cost-per-use framing
+
+**Category:** @theecommguy — E-commerce pricing
+
+**What it does (plain English):** A high price reframed per night/use feels justifiable.
+
+**Best used on:** Premium products, subscriptions, services
+
+**Copy-paste prompt (replace [BRACKETS]):** On [product page], show the honest cost-per-use next to the full price: '[full price] — about [x] per [night/use] over [realistic period]'. Compute it from real expected use, keep the full price equally prominent, and never hide fees or the total. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Invented usage period; per-use price replacing the real total.
+
+**Source reel:** @theecommguy — Cost-per-night price framing
+(3 Nov 2026) https://www.instagram.com/reel/DfS-WXRCIIV/
+
+## 312 · Total beside the small number
+
+**Category:** @theecommguy — E-commerce pricing
+
+**What it does (plain English):** Both numbers together build trust: small per-use, clear total.
+
+**Best used on:** Pricing tables, checkout, product cards
+
+**Copy-paste prompt (replace [BRACKETS]):** Wherever [per-use/monthly figure] appears, place [total price] immediately beside it in the same visual group, same currency, no fine-print hiding. If plans differ, compare totals for the same period. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Small number big, total tiny or on the next screen.
+
+**Source reel:** @theecommguy — Cost-per-night price framing
+(3 Nov 2026) https://www.instagram.com/reel/DfS-WXRCIIV/
+
+## 313 · Justify, do not discount
+
+**Category:** @theecommguy — E-commerce pricing
+
+**What it does (plain English):** Help buyers justify a premium price with value math instead of cutting it.
+
+**Best used on:** Premium brands, agency services
+
+**Copy-paste prompt (replace [BRACKETS]):** For [offer], add a value-justification block: cost per use/day, what it replaces, and how long it lasts, using only true figures. Keep one clear CTA and the full price visible; no fake strikethrough or invented savings. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Made-up comparisons or savings; sounding like a trick.
+
+**Source reel:** @theecommguy — Cost-per-night price framing
+(3 Nov 2026) https://www.instagram.com/reel/DfS-WXRCIIV/
+
+## 314 · Unrelated-pair concept
+
+**Category:** @theecommguy — Creative direction
+
+**What it does (plain English):** Combining two unrelated objects creates an original visual idea.
+
+**Best used on:** Hero imagery, posters, social creatives
+
+**Copy-paste prompt (replace [BRACKETS]):** Generate hero/poster concepts for [brand] by pairing [product/subject] with one unrelated object from [theme], merging them into a single clear visual metaphor. Produce 3 pairings, pick the one a stranger understands in 2 seconds, and keep headline/CTA readable over it. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Pairing so random nobody gets it; cluttered collage.
+
+**Source reel:** @theecommguy — Combine unrelated things
+(2 Nov 2026) https://www.instagram.com/reel/DfQltDkteD4/
+
+## 315 · One visual metaphor per creative
+
+**Category:** @theecommguy — Creative direction
+
+**What it does (plain English):** Each poster/hero carries a single merged idea, not a pile of elements.
+
+**Best used on:** Ads, landing heroes, wedding/event cards
+
+**Copy-paste prompt (replace [BRACKETS]):** Design [creative] around ONE visual metaphor: [object A] merged with [object B], generous empty space, one headline, one CTA. Remove every element that does not serve the metaphor; test it as a small thumbnail for instant readability. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Multiple competing ideas; text fighting the image.
+
+**Source reel:** @theecommguy — Combine unrelated things
+(2 Nov 2026) https://www.instagram.com/reel/DfQltDkteD4/
+
+## 316 · Concept series from one pairing rule
+
+**Category:** @theecommguy — Creative direction
+
+**What it does (plain English):** A repeatable pairing rule generates a whole campaign series.
+
+**Best used on:** Social content, product launches, portfolios
+
+**Copy-paste prompt (replace [BRACKETS]):** Create a series for [campaign] using one rule — [subject] + [unrelated object category] — with consistent layout, type and colour across [6] pieces so each is surprising alone and recognisable together. Keep a template so new pieces take minutes. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Series drifting in style; novelty wearing off by piece three.
+
+**Source reel:** @theecommguy — Combine unrelated things
+(2 Nov 2026) https://www.instagram.com/reel/DfQltDkteD4/
+
+## 317 · Count your alignment lines
+
+**Category:** @charles.unemployed — Alignment
+
+**What it does (plain English):** Fewer invisible vertical lines = calmer, more organised layout.
+
+**Best used on:** Sidebars, navs, dashboards, forms
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit [sidebar/layout]: draw vertical lines through every left edge (logo, icons, headers, labels) and count them. Reduce to at most 3 by moving elements onto lines that already exist, without adding decoration. Show before/after with the lines visible. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Adding lines for every element; aligning to a grid nobody can see.
+
+**Source reel:** @charles.unemployed — Fewer alignment lines in a sidebar
+(18 Dec 2026) https://www.instagram.com/reel/DhGbfABxDmw/
+
+## 318 · Move onto existing lines
+
+**Category:** @charles.unemployed — Alignment
+
+**What it does (plain English):** Fix chaos by reusing the logo's/content's line, not inventing new offsets.
+
+**Best used on:** App sidebars, headers, card lists
+
+**Copy-paste prompt (replace [BRACKETS]):** In [component], align arrows/icons to the same left line as [logo/first element] and section headers to the line of the words below them. Use one spacing scale for the remaining gaps; check at mobile width that nothing re-introduces extra lines. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** One-off pixel nudges that break at other widths.
+
+**Source reel:** @charles.unemployed — Fewer alignment lines in a sidebar
+(18 Dec 2026) https://www.instagram.com/reel/DhGbfABxDmw/
+
+## 319 · Headers line up with their content
+
+**Category:** @charles.unemployed — Alignment
+
+**What it does (plain English):** Section headers sharing the content's edge read as one group.
+
+**Best used on:** Settings, docs, dashboards, menus
+
+**Copy-paste prompt (replace [BRACKETS]):** Align each [section header] exactly with the left edge of its items, and keep icon columns on one shared line. Group spacing (proximity) does the separating — no extra rules or boxes needed. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Header indented differently from its own list.
+
+**Source reel:** @charles.unemployed — Fewer alignment lines in a sidebar
+(18 Dec 2026) https://www.instagram.com/reel/DhGbfABxDmw/
+
+## 320 · Never space everything evenly
+
+**Category:** @charles.unemployed — Spacing
+
+**What it does (plain English):** Equal gaps make everything look like one long list.
+
+**Best used on:** Posters, cards, forms, pricing, footers
+
+**Copy-paste prompt (replace [BRACKETS]):** Re-space [layout] by meaning: pull related lines into tight groups (small internal gaps) and push groups apart. Remove any gap that is equal to its neighbours without a reason; the structure should be visible with the text blurred. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Even spacing everywhere; groups only separated by lines/boxes.
+
+**Source reel:** @charles.unemployed — Never space everything evenly
+(14 Dec 2026) https://www.instagram.com/reel/Dg8AXCTSR1u/
+
+## 321 · Double-gap group rule
+
+**Category:** @charles.unemployed — Spacing
+
+**What it does (plain English):** Space between groups at least double the space inside a group.
+
+**Best used on:** Event details, contact blocks, checkout summaries
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply the double-gap rule to [layout]: gap between groups >= 2x the gap inside each group (e.g. 8px inside, 24px+ between). Keep it consistent down the page and on mobile when groups stack. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Ratio collapsing on mobile; huge gaps wasting the fold.
+
+**Source reel:** @charles.unemployed — Never space everything evenly
+(14 Dec 2026) https://www.instagram.com/reel/Dg8AXCTSR1u/
+
+## 322 · Glance test for grouping
+
+**Category:** @charles.unemployed — Spacing
+
+**What it does (plain English):** If structure is not clear at a glance, spacing is not doing its job.
+
+**Best used on:** Landing sections, dashboards, posters
+
+**Copy-paste prompt (replace [BRACKETS]):** Test [page] at a glance: squint/blur screenshot — a stranger should still see [number] clear groups. If not, tighten inside groups and widen between them before changing colours, fonts or adding dividers. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Fixing grouping with colour instead of space.
+
+**Source reel:** @charles.unemployed — Never space everything evenly
+(14 Dec 2026) https://www.instagram.com/reel/Dg8AXCTSR1u/
+
+## 323 · Align by eye, not only pixels
+
+**Category:** @charles.unemployed — Optical alignment
+
+**What it does (plain English):** Mathematically centred can still look off; nudge until it looks centred.
+
+**Best used on:** Buttons, icon rows, badges, logos
+
+**Copy-paste prompt (replace [BRACKETS]):** Optically centre [icon/button content]: if it looks bottom-heavy or off-centre despite equal padding, nudge by 1-3px (e.g. less top padding) until it looks balanced. Document the nudge as a token so it is consistent, and re-check at 2x zoom. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Pixel-perfect but visually wrong; random nudges per component.
+
+**Source reel:** @charles.unemployed — Optical alignment by eye
+(13 Dec 2026) https://www.instagram.com/reel/Dg5TzkfSU9-/
+
+## 324 · Trim built-in icon padding
+
+**Category:** @charles.unemployed — Optical alignment
+
+**What it does (plain English):** Icons carry blank space inside their box; compensate in the button padding.
+
+**Best used on:** Buttons with arrows, play buttons, dropdowns
+
+**Copy-paste prompt (replace [BRACKETS]):** For [button with icon], account for the icon's built-in blank space: reduce padding on the icon side (e.g. 12px text side, 9px icon side) so the visible content looks centred. Check hover/focus states keep the same geometry. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Equal padding around unequal visible shapes.
+
+**Source reel:** @charles.unemployed — Optical alignment by eye
+(13 Dec 2026) https://www.instagram.com/reel/Dg5TzkfSU9-/
+
+## 325 · Play and arrow optical check
+
+**Category:** @charles.unemployed — Optical alignment
+
+**What it does (plain English):** Triangles and arrows need a small shift to look centred in circles/buttons.
+
+**Best used on:** Video play buttons, carousels, CTAs
+
+**Copy-paste prompt (replace [BRACKETS]):** Centre [play/arrow icon] optically: shift triangles slightly right of mathematical centre inside [circle/button], and verify dropdown arrows sit level with their label baseline. Keep tap target unchanged (at least 44px). Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Play button looking left-heavy; arrow floating above text.
+
+**Source reel:** @charles.unemployed — Optical alignment by eye
+(13 Dec 2026) https://www.instagram.com/reel/Dg5TzkfSU9-/
+
+## 326 · Drop the table grid
+
+**Category:** @arshan.adili — Tables
+
+**What it does (plain English):** Removing row gridlines makes orders/payments calmer to read.
+
+**Best used on:** Order lists, invoices, admin tables
+
+**Copy-paste prompt (replace [BRACKETS]):** Restyle [table]: remove vertical lines and heavy row borders, keep generous row padding and one subtle header divider. Rows must still scan across easily — use alignment and spacing, not boxes. Test with real long names/amounts. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Rows so loose the eye loses the line; zebra stripes as a crutch.
+
+**Source reel:** @arshan.adili — 5 rules for readable order tables
+(15 Dec 2026) https://www.instagram.com/reel/Dg_zRaqSfvQ/
+
+## 327 · Right-align numbers
+
+**Category:** @arshan.adili — Tables
+
+**What it does (plain English):** Numbers right-aligned (tabular) compare instantly down a column.
+
+**Best used on:** Amounts, quantities, stats tables
+
+**Copy-paste prompt (replace [BRACKETS]):** Right-align [amount/number columns] with tabular figures and consistent decimals ([2] places) so digits line up. Headers for numeric columns right-align too; currency symbol placement stays consistent. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Centred numbers; mixed decimals breaking the column.
+
+**Source reel:** @arshan.adili — 5 rules for readable order tables
+(15 Dec 2026) https://www.instagram.com/reel/Dg_zRaqSfvQ/
+
+## 328 · Status pill, one format
+
+**Category:** @arshan.adili — Tables
+
+**What it does (plain English):** Status as a consistent pill (Paid/Pending/Failed) scans faster than shouting text.
+
+**Best used on:** Orders, payments, bookings, tickets
+
+**Copy-paste prompt (replace [BRACKETS]):** Show [status] as a pill with one consistent format and casing for every state, colour plus text label (never colour alone), same size for all rows. Map every backend status to a human label; unknown statuses get a neutral pill, not raw codes. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** ALL-CAPS mixed with lowercase; colour-only meaning.
+
+**Source reel:** @arshan.adili — 5 rules for readable order tables
+(15 Dec 2026) https://www.instagram.com/reel/Dg_zRaqSfvQ/
+
+## 329 · One row menu, not three buttons
+
+**Category:** @arshan.adili — Tables
+
+**What it does (plain English):** Row actions collapse into a single menu, keeping rows clean.
+
+**Best used on:** Admin lists, carts, file managers
+
+**Copy-paste prompt (replace [BRACKETS]):** Replace per-row [Edit/Delete/...] buttons in [table] with one menu button per row (44px target) opening the actions, destructive action last and clearly labelled, with confirm/undo for delete. Keyboard: menu opens with Enter, Esc closes and returns focus. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Hiding the one action everyone uses; menu clipped by table overflow.
+
+**Source reel:** @arshan.adili — 5 rules for readable order tables
+(15 Dec 2026) https://www.instagram.com/reel/Dg_zRaqSfvQ/
+
+## 330 · Quiet table header
+
+**Category:** @arshan.adili — Tables
+
+**What it does (plain English):** A muted, small header lets the data be the loud part.
+
+**Best used on:** Dashboards, reports, order tables
+
+**Copy-paste prompt (replace [BRACKETS]):** Make [table header] quiet: small caps or muted 12-13px labels, no heavy background, aligned with their columns (numbers right). Sortable headers still show a clear sort indicator and are real buttons. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Header competing with data; sort state invisible.
+
+**Source reel:** @arshan.adili — 5 rules for readable order tables
+(15 Dec 2026) https://www.instagram.com/reel/Dg_zRaqSfvQ/
+
+## 331 · Consistent formats in every cell
+
+**Category:** @arshan.adili — Tables
+
+**What it does (plain English):** One date format, one money format, one casing — everywhere.
+
+**Best used on:** Tables, receipts, dashboards
+
+**Copy-paste prompt (replace [BRACKETS]):** Normalise [table] data display: one date format ([12 Dec 2026]), one money format ([AED 1,120.00]), one status casing, IDs in muted mono. Format at display time only; sorting/filtering still uses real values. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Mixed formats from different data sources showing through.
+
+**Source reel:** @arshan.adili — 5 rules for readable order tables
+(15 Dec 2026) https://www.instagram.com/reel/Dg_zRaqSfvQ/
+
+## 332 · Survive Reduce Motion
+
+**Category:** @arshan.adili — Accessibility QA
+
+**What it does (plain English):** With Reduce Motion on, the app stays fully usable with no essential animation.
+
+**Best used on:** All apps and animated sites
+
+**Copy-paste prompt (replace [BRACKETS]):** Test [app/site] with Reduce Motion on: replace slides/springs/parallax with instant or simple fades, keep every state change understandable without movement, and never gate content behind an animation finishing. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Content invisible because an animation was disabled.
+
+**Source reel:** @arshan.adili — 8 phone settings your app must survive
+(15 Dec 2026) https://www.instagram.com/reel/Dg_nvE5y80S/
+
+## 333 · Survive Reduce Transparency
+
+**Category:** @arshan.adili — Accessibility QA
+
+**What it does (plain English):** Frosted glass must become solid enough to read when transparency is reduced.
+
+**Best used on:** Glass menus, overlays, sticky bars
+
+**Copy-paste prompt (replace [BRACKETS]):** Test [glass/blur surfaces] with Reduce Transparency: fall back to solid/scrim backgrounds keeping text at 4.5:1 contrast, borders still visible, and no information carried by blur alone. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** White text on near-clear glass over busy photos.
+
+**Source reel:** @arshan.adili — 8 phone settings your app must survive
+(15 Dec 2026) https://www.instagram.com/reel/Dg_nvE5y80S/
+
+## 334 · Survive Increase Contrast
+
+**Category:** @arshan.adili — Accessibility QA
+
+**What it does (plain English):** Borders, text and controls stay clear when contrast is increased.
+
+**Best used on:** All UI, especially muted/grey text
+
+**Copy-paste prompt (replace [BRACKETS]):** Test [app/site] with Increase Contrast: muted text, hairline borders, placeholders and disabled states must remain distinguishable; strengthen alpha borders and secondary text rather than relying on subtle greys. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Hairlines and grey text vanishing entirely.
+
+**Source reel:** @arshan.adili — 8 phone settings your app must survive
+(15 Dec 2026) https://www.instagram.com/reel/Dg_nvE5y80S/
+
+## 335 · Survive Button Shapes
+
+**Category:** @arshan.adili — Accessibility QA
+
+**What it does (plain English):** Tappable things still look tappable when button shapes are emphasised.
+
+**Best used on:** Nav, toolbars, text-button UIs
+
+**Copy-paste prompt (replace [BRACKETS]):** Test [app/site] with Button Shapes on: links/actions that act as buttons get a visible shape/underline affordance, tap targets stay at least 44px, and layout does not break when shapes appear. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Text-only actions nobody recognises as tappable.
+
+**Source reel:** @arshan.adili — 8 phone settings your app must survive
+(15 Dec 2026) https://www.instagram.com/reel/Dg_nvE5y80S/
+
+## 336 · Survive Smart Invert
+
+**Category:** @arshan.adili — Accessibility QA
+
+**What it does (plain English):** Images and media must not invert into nonsense; UI stays readable.
+
+**Best used on:** Dark-mode apps, media-heavy pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Test [app/site] with Smart Invert: photos/video/maps keep correct colours (mark media to not invert where the platform allows), icons and charts remain legible, and no meaning flips with inverted colours. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Inverted photos and unreadable charts.
+
+**Source reel:** @arshan.adili — 8 phone settings your app must survive
+(15 Dec 2026) https://www.instagram.com/reel/Dg_nvE5y80S/
+
+## 337 · Differentiate without colour
+
+**Category:** @arshan.adili — Accessibility QA
+
+**What it does (plain English):** States must read by label/icon/shape, not colour alone.
+
+**Best used on:** Status, charts, form errors, toggles
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit [app/site] in greyscale: every colour-coded state (status, error, selected, chart series) also carries a label, icon or pattern. Fix any place where removing colour removes the meaning. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Red/green as the only difference between states.
+
+**Source reel:** @arshan.adili — 8 phone settings your app must survive
+(15 Dec 2026) https://www.instagram.com/reel/Dg_nvE5y80S/
+
+## 338 · On/off labels on switches
+
+**Category:** @arshan.adili — Accessibility QA
+
+**What it does (plain English):** Switches show I/O or On/Off text, not just position and colour.
+
+**Best used on:** Settings, filters, feature toggles
+
+**Copy-paste prompt (replace [BRACKETS]):** Add visible On/Off (or I/O) labels to [switches] that stay correct in both states, keep aria-checked and a text label for the setting itself, and test with the labels forced on by the OS setting. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** State readable only by knob position/colour.
+
+**Source reel:** @arshan.adili — 8 phone settings your app must survive
+(15 Dec 2026) https://www.instagram.com/reel/Dg_nvE5y80S/
+
+## 339 · Survive Low Data Mode
+
+**Category:** @arshan.adili — Accessibility QA
+
+**What it does (plain English):** On low data, the page still loads its essentials fast and complete.
+
+**Best used on:** Image-heavy sites, shops, portfolios
+
+**Copy-paste prompt (replace [BRACKETS]):** Test [site/app] with Low Data Mode / slow 3G: defer heavy media, serve smaller images, pause autoplay, and ensure text, prices and CTAs arrive first and work without the hero media. Show honest loading states, not blank boxes. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Blank page until a 5MB hero loads; broken layout without images.
+
+**Source reel:** @arshan.adili — 8 phone settings your app must survive
+(15 Dec 2026) https://www.instagram.com/reel/Dg_nvE5y80S/
+
+## 340 · Step-by-step carousel
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** Teach the outcome in numbered steps, one per slide.
+
+**Best used on:** App/service social posts, onboarding
+
+**Copy-paste prompt (replace [BRACKETS]):** Design a carousel for [offer]: cover promises the outcome, then one numbered step per slide ([5] steps, big numerals, one screenshot/example each), final slide recaps + one CTA. Keep type large enough to read on a phone feed. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Two steps crammed per slide; no payoff slide.
+
+**Source reel:** @arshan.adili — 9 carousel formats that sell an app
+(14 Dec 2026) https://www.instagram.com/reel/Dg9CeAmSagD/
+
+## 341 · Before/after carousel
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** Show the transformation across slides, same framing both sides.
+
+**Best used on:** Design, fitness, home, CV/services
+
+**Copy-paste prompt (replace [BRACKETS]):** Design a before/after carousel for [service]: slide 1 the honest before, slide 2 the after in identical framing/crop, then 2-3 slides on what changed and why, final CTA. Only use real, consented examples — never fabricate results. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Different crops exaggerating the change; fake before/after.
+
+**Source reel:** @arshan.adili — 9 carousel formats that sell an app
+(14 Dec 2026) https://www.instagram.com/reel/Dg9CeAmSagD/
+
+## 342 · Mistakes-list carousel
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** Name the mistakes your audience is making, one per slide.
+
+**Best used on:** Educational marketing for any service
+
+**Copy-paste prompt (replace [BRACKETS]):** Design a mistakes carousel for [audience]: cover '[N] mistakes that [cost them]', one mistake + one fix per slide, final slide the checklist recap + CTA. Keep each fix doable today, not a sales pitch in disguise. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Shaming tone; mistakes with no fix given.
+
+**Source reel:** @arshan.adili — 9 carousel formats that sell an app
+(14 Dec 2026) https://www.instagram.com/reel/Dg9CeAmSagD/
+
+## 343 · Myth vs truth carousel
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** Correct one expensive misconception per slide.
+
+**Best used on:** Pricing, health, tech, career content
+
+**Copy-paste prompt (replace [BRACKETS]):** Design a myth-vs-truth carousel for [topic]: each slide pairs the myth (crossed/muted) with the truth and one line of proof, cover names the biggest myth, final slide CTA. Only claim what you can back up. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Straw-man myths; truths that are just opinions.
+
+**Source reel:** @arshan.adili — 9 carousel formats that sell an app
+(14 Dec 2026) https://www.instagram.com/reel/Dg9CeAmSagD/
+
+## 344 · This vs that carousel
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** Compare two options honestly so the reader can choose.
+
+**Best used on:** Product comparisons, plan choices, tools
+
+**Copy-paste prompt (replace [BRACKETS]):** Design a this-vs-that carousel for [options]: one comparison criterion per slide, same layout both sides, honest wins for each where true, final slide a recommendation by use case + CTA. Prices/specs must be current and sourced. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Rigged comparison; outdated competitor claims.
+
+**Source reel:** @arshan.adili — 9 carousel formats that sell an app
+(14 Dec 2026) https://www.instagram.com/reel/Dg9CeAmSagD/
+
+## 345 · Screenshot teardown carousel
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** Annotate a real screen: why this design gets a yes.
+
+**Best used on:** Design services, app marketing, portfolios
+
+**Copy-paste prompt (replace [BRACKETS]):** Design a teardown carousel for [screen/page]: full screenshot first, then zoomed details with one annotation per slide (what works and why), final slide the 3 takeaways + CTA. Get permission for client work; blur private data. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Annotations too small to read; exposing client data.
+
+**Source reel:** @arshan.adili — 9 carousel formats that sell an app
+(14 Dec 2026) https://www.instagram.com/reel/Dg9CeAmSagD/
+
+## 346 · Checklist carousel
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** A save-worthy checklist, one item per slide.
+
+**Best used on:** Launch, travel, wedding, exam, moving content
+
+**Copy-paste prompt (replace [BRACKETS]):** Design a checklist carousel for [task]: cover names the moment ('the night before...'), one checkable item per slide with a checkbox motif, final slide the full list on one screen for saving + CTA. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Items too vague to tick off; no recap slide to save.
+
+**Source reel:** @arshan.adili — 9 carousel formats that sell an app
+(14 Dec 2026) https://www.instagram.com/reel/Dg9CeAmSagD/
+
+## 347 · Tools-I-use carousel
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** Show the real stack behind the work, one tool per slide.
+
+**Best used on:** Creator/founder content, agency credibility
+
+**Copy-paste prompt (replace [BRACKETS]):** Design a tools carousel for [project]: cover 'tools I built [x] with', one tool per slide with what it actually does in your workflow and a real screenshot, final slide total cost/time + CTA. Disclose affiliate links if any. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Tool list with no workflow; undisclosed sponsorship.
+
+**Source reel:** @arshan.adili — 9 carousel formats that sell an app
+(14 Dec 2026) https://www.instagram.com/reel/Dg9CeAmSagD/
+
+## 348 · How-we-built-it carousel
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** Tell the build story: problem, choices, result, timeline.
+
+**Best used on:** Case studies, product launches, portfolios
+
+**Copy-paste prompt (replace [BRACKETS]):** Design a how-we-built-it carousel for [project]: problem, constraint, key decision, build steps with real screens, result with honest numbers, timeline ('in [3] days') and CTA. Numbers must be true and attributable. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Invented metrics; story with no obstacle or decision.
+
+**Source reel:** @arshan.adili — 9 carousel formats that sell an app
+(14 Dec 2026) https://www.instagram.com/reel/Dg9CeAmSagD/

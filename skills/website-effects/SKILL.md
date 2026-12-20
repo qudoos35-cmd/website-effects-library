@@ -1,11 +1,11 @@
 ---
 name: website-effects
-description: Apply premium website effects, transitions and UX/UI polish from a library of 296 researched techniques. Use when building or improving a website, landing page, online shop or app UI and the user wants it to look expensive, add animations/transitions, fix generic AI-looking design, or asks for design polish, micro-interactions, hero effects, footers, buttons, tabs, cards or motion.
+description: Apply premium website effects, transitions and UX/UI polish from a library of 348 researched techniques. Use when building or improving a website, landing page, online shop or app UI and the user wants it to look expensive, add animations/transitions, fix generic AI-looking design, or asks for design polish, micro-interactions, hero effects, footers, buttons, tabs, cards or motion.
 ---
 
 # Website Effects Library
 
-A library of 296 website-effect and UX/UI techniques (58 with live demos), researched from Instagram Reels by @theecommguy, @charles.unemployed and @arshan.adili. Full prompts: `references/prompts.md` in this skill, or https://github.com/qudoos35-cmd/website-effects-library (live demo: https://qudoos35-cmd.github.io/website-effects-library/).
+A library of 348 website-effect and UX/UI techniques (68 with live demos), researched from Instagram Reels by @theecommguy, @charles.unemployed and @arshan.adili. Full prompts: `references/prompts.md` in this skill, or https://github.com/qudoos35-cmd/website-effects-library (live demo: https://qudoos35-cmd.github.io/website-effects-library/).
 
 ## How to use
 
