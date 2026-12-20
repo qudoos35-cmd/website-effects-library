@@ -120,3 +120,7 @@ Maintained by **[Milltide](https://www.instagram.com/milltide/)** — digital ma
 *Ship small. Learn fast. Make it feel expensive.*
 
 </div>
+
+## Contact
+
+Questions, skill licensing, or custom website work: **Qudoos.nq@gmail.com** · [milltide.com](https://milltide.com)
