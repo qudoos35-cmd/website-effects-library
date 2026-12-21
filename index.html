@@ -1001,15 +1001,84 @@ footer a{font-weight:600}
     transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
 </style>
+
+<style>
+/* ---------- Batch 6 (69-78) ---------- */
+.b6-tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);border:1px solid var(--line);border-radius:999px;padding:5px 11px;margin-bottom:10px}
+.b6-box{width:min(440px,100%);background:var(--panel2);border:1px solid var(--line2);border-radius:16px;padding:16px}
+.b6-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.b6-chip{appearance:none;cursor:pointer;font:inherit;font-weight:750;font-size:13.5px;border-radius:999px;padding:8px 14px;min-height:44px;background:var(--panel);color:var(--muted);border:1px solid var(--line2)}
+.b6-chip[aria-pressed="true"]{background:var(--teal);color:var(--teal-ink);border-color:var(--teal)}
+.b6-status{color:var(--muted);font-size:13.5px;margin:12px 0 0}
+.b6-cardimg{height:150px;border-radius:12px;display:grid;place-items:center;font-size:52px;background:linear-gradient(140deg,#0d9488,#0a2a44);transition:background .3s ease,transform .35s ease;overflow:hidden}
+.b6-cardimg.zoom{transform:scale(1.06)}
+.b6-swatch{width:44px;height:44px;border-radius:50%;border:3px solid transparent;cursor:pointer;padding:0}
+.b6-swatch[aria-pressed="true"]{border-color:var(--teal)}
+.b6-heart{appearance:none;cursor:pointer;font-size:24px;background:var(--panel);border:1px solid var(--line2);border-radius:999px;width:48px;height:48px;color:var(--muted)}
+.b6-heart.on{color:#fb7185;animation:b6pop .35s ease}
+@keyframes b6pop{40%{transform:scale(1.35)}}
+.b6-add{appearance:none;cursor:pointer;font:inherit;font-weight:800;border:0;border-radius:999px;padding:12px 20px;min-height:48px;background:var(--teal);color:var(--teal-ink);min-width:150px}
+.b6-fields{display:grid;gap:8px;margin-top:12px}
+.b6-field{background:var(--panel);border:1px solid var(--line2);border-radius:10px;padding:11px 13px;font-size:13.5px;color:var(--muted)}
+.b6-field.bad{border-color:rgba(251,113,133,.6);color:var(--red)}
+.b6-poster{border-radius:14px;padding:24px 18px;min-height:170px;display:grid;place-items:center;text-align:center;transition:background .4s ease,color .4s ease}
+.b6-poster b{font-size:24px;display:block;line-height:1.2}
+.b6-poster .cta{display:inline-block;margin-top:12px;border-radius:999px;padding:9px 18px;font-weight:800;font-size:13.5px}
+.b6-barwrap{margin-top:14px;display:grid;gap:8px;font-size:13px;color:var(--muted)}
+.b6-bar{height:18px;border-radius:6px;background:var(--teal);transition:width .45s ease;min-width:8px}
+.b6-bar.old{background:var(--red)}
+.b6-scrim{position:relative;height:190px;border-radius:14px;overflow:hidden;background:linear-gradient(180deg,#fde68a,#f9a8d4 55%,#7dd3fc)}
+.b6-scrim .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.55) 46%,rgba(0,0,0,.55))}
+.b6-scrim.eased .shade{background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.08) 48%,rgba(0,0,0,.22) 66%,rgba(0,0,0,.45) 84%,rgba(0,0,0,.65))}
+.b6-scrim p{position:absolute;left:16px;right:16px;bottom:12px;margin:0;color:#fff;font-weight:800;font-size:18px;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.b6-spec{position:relative;background:#000;color:#e5f4f2;border-radius:14px;min-height:230px;padding:16px;overflow:hidden}
+.b6-spec .orb{width:110px;height:110px;border-radius:50%;margin:8px auto;background:radial-gradient(circle at 35% 35%,#a5f3fc,#2563eb 55%,#1e1b4b);box-shadow:0 0 44px rgba(56,189,248,.55)}
+.b6-spec .serial{font-family:ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.2em;color:#7dd3fc}
+.b6-spec .fine{font-family:ui-monospace,Menlo,monospace;font-size:10.5px;line-height:1.5;color:#9db8c4;max-width:190px}
+.b6-spec .giant{font-size:34px;font-weight:850;letter-spacing:.04em;text-align:center;margin-top:8px}
+.b6-spec .coords{position:absolute;right:8px;top:44px;writing-mode:vertical-rl;font-family:ui-monospace,Menlo,monospace;font-size:10.5px;letter-spacing:.18em;color:#9db8c4}
+.b6-spec .glow{position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(0deg,rgba(249,115,22,.55),transparent);mix-blend-mode:screen;pointer-events:none}
+.b6-spec .hatch{position:absolute;left:12px;bottom:12px;width:64px;height:34px;background:repeating-linear-gradient(45deg,rgba(255,255,255,.5) 0 1px,transparent 1px 7px)}
+.b6-spec .layer{transition:opacity .35s ease}
+.b6-spec .layer.off{opacity:0}
+.b6-grain{position:relative;height:230px;border-radius:14px;overflow:hidden;background:linear-gradient(180deg,#f43f5e,#f97316 45%,#0f766e)}
+.b6-grain.plain{background:linear-gradient(180deg,#d6d3d1,#78716c)}
+.b6-grain .num8{position:absolute;left:14px;top:-26px;font-size:190px;font-weight:850;color:rgba(255,255,255,.92);line-height:1}
+.b6-grain .vert{position:absolute;right:14px;top:16px;writing-mode:vertical-rl;letter-spacing:.3em;font-weight:800;color:#fff;font-size:13px}
+.b6-grain .small{position:absolute;left:18px;bottom:14px;color:#fff;font-size:12px;font-weight:700;max-width:220px}
+.b6-grain .noise{position:absolute;inset:0;opacity:.5;background-image:radial-gradient(rgba(255,255,255,.55) .6px,transparent .7px),radial-gradient(rgba(0,0,0,.5) .6px,transparent .7px);background-size:5px 5px,7px 7px;background-position:0 0,2px 3px;pointer-events:none}
+.b6-tabs{position:relative;display:flex;background:var(--panel);border:1px solid var(--line2);border-radius:999px;padding:4px}
+.b6-tabs .hl{position:absolute;top:4px;bottom:4px;border-radius:999px;background:var(--teal);transition:left .38s cubic-bezier(.22,1,.36,1),width .38s cubic-bezier(.22,1,.36,1)}
+.b6-tabs button{position:relative;z-index:1;flex:1;appearance:none;border:0;background:transparent;font:inherit;font-weight:800;font-size:13.5px;min-height:44px;cursor:pointer;color:var(--muted);border-radius:999px}
+.b6-tabs button[aria-selected="true"]{color:var(--teal-ink)}
+.b6-fillheart{font-size:44px;background:none;border:0;cursor:pointer;color:transparent;-webkit-text-stroke:2px #fb7185;position:relative;line-height:1;padding:6px}
+.b6-fillheart .fill{position:absolute;left:6px;top:6px;color:#fb7185;-webkit-text-stroke:0;clip-path:inset(100% 0 0 0);transition:clip-path .45s ease}
+.b6-fillheart.on .fill{clip-path:inset(0 0 0 0)}
+.b6-listrow{display:flex;justify-content:space-between;align-items:center;background:var(--panel);border:1px solid var(--line2);border-radius:10px;padding:11px 13px;font-size:13.5px;margin-top:8px;transition:all .35s ease;transform-origin:top}
+.b6-listrow.fold{opacity:0;transform:rotateX(70deg) scaleY(.2);height:0;padding-top:0;padding-bottom:0;margin-top:0;border-width:0;overflow:hidden}
+.b6-phone{background:var(--panel);border:1px solid var(--line2);border-radius:16px;padding:14px;text-align:left}
+.b6-phone .before{text-align:center}
+.b6-phone .gradbtn{display:inline-block;background:linear-gradient(90deg,#7c3aed,#db2777);color:#fff;border-radius:999px;padding:10px 20px;font-weight:800;font-size:13.5px}
+.b6-phone h4{margin:0 0 4px;font-size:16px}
+.b6-phone p{margin:0;color:var(--muted);font-size:13.5px}
+.b6-nav{display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line2);border-radius:12px;padding:10px 12px}
+.b6-nav .logo{font-weight:850;margin-right:auto}
+.b6-drawer{display:none;margin-top:10px;background:var(--panel);border:1px solid var(--line2);border-radius:12px;padding:12px;font-size:13.5px}
+.b6-drawer.open{display:block}
+.b6-drawer .grp{color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.1em;margin:8px 0 4px}
+.b6-checks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.b6-check{display:flex;gap:8px;align-items:center;font-size:13px;font-weight:700;background:var(--panel);border:1px solid var(--line2);border-radius:10px;padding:10px;min-height:44px;cursor:pointer}
+@media (max-width:520px){.b6-checks{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="wrap">
 
   <header class="hero">
     <div class="hero-main">
-      <span class="kicker"><span class="dot"></span> Live playground · 68 demos · Batch 5 added · 348 prompts from 40 Reels</span>
+      <span class="kicker"><span class="dot"></span> Live playground · 78 demos · Batch 6 added · 412 prompts from 50 Reels</span>
       <h1>Feel the effect.<br>Then <span class="hl">steal the prompt.</span></h1>
-      <p class="lede">68 live effects distilled from 348 prompts across 40 Reels by @theecommguy, @charles.unemployed and @arshan.adili — running live on this page, not screenshots. Try each one with your finger or cursor, and when one fits a client site, copy its ready-made prompt straight into your AI builder.</p>
+      <p class="lede">78 live effects distilled from 412 prompts across 50 Reels by @theecommguy, @charles.unemployed and @arshan.adili — running live on this page, not screenshots. Try each one with your finger or cursor, and when one fits a client site, copy its ready-made prompt straight into your AI builder.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#transitions">Start trying ↓</a>
         <button class="btn btn-ghost" id="headerTheme" type="button" aria-label="Toggle light and dark theme">☀️&nbsp; Switch theme</button>
@@ -1034,7 +1103,8 @@ footer a{font-weight:600}
     <a href="#batch3-charles">Batch 3 · Charles · 10</a>
     <a href="#batch3-arshan">Batch 3 · Arshan · 6</a>
     <a href="#batch4">Batch 4 · 10</a>
-    <a href="#batch5">Batch 5 · New · 10</a>
+    <a href="#batch5">Batch 5 · 10</a>
+    <a href="#batch6">Batch 6 · New · 10</a>
   </nav>
 
   <!-- ================= TRANSITIONS ================= -->
@@ -2292,6 +2362,159 @@ footer a{font-weight:600}
     </div>
   </section>
 
+  <section id="batch6">
+    <div class="sec-head">
+      <h2>Batch 6 — 10 more Reels</h2>
+      <p>Effects 69–78, from the 21 Dec 2026 research round: rows 349–412 of the prompt sheet (412 prompts, 50 Reels total).</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top"><span class="num">69</span><h3>Product-card transitions</h3>
+          <button class="copy-btn" type="button" data-copy="productcardtransitions">Copy prompt</button></div>
+        <span class="b6-tag" style="margin-top:10px">@theecommguy · Batch 6</span>
+        <p class="desc">Swatch switch, hover zoom, wishlist heart pop and a button that morphs while loading — the small shop-card moves that feel expensive.</p>
+        <div class="stage"><div class="b6-box"><div class="b6-cardimg" id="b6CardImg" aria-hidden="true">👕</div>
+<div class="b6-row" style="margin-top:14px" role="group" aria-label="Colour">
+<button class="b6-swatch" type="button" data-b6swatch="Teal" data-bg="linear-gradient(140deg,#0d9488,#0a2a44)" style="background:#0d9488" aria-pressed="true" aria-label="Teal"></button>
+<button class="b6-swatch" type="button" data-b6swatch="Coral" data-bg="linear-gradient(140deg,#fb7185,#7f1d1d)" style="background:#fb7185" aria-pressed="false" aria-label="Coral"></button>
+<button class="b6-swatch" type="button" data-b6swatch="Butter" data-bg="linear-gradient(140deg,#fde68a,#b45309)" style="background:#fde68a" aria-pressed="false" aria-label="Butter"></button>
+<span id="b6SwatchName" style="font-weight:750;font-size:13.5px">Colour: Teal</span>
+<button class="b6-heart" id="b6Heart" type="button" aria-pressed="false" aria-label="Save to wishlist" style="margin-left:auto">♥</button></div>
+<div class="b6-row" style="margin-top:12px"><button class="b6-add" id="b6Add" type="button">Add to cart</button>
+<span class="b6-status" id="b6CardStatus" aria-live="polite" style="margin:0">Hover the image to zoom.</span></div></div></div>
+        <div class="controls"><span class="try"><b>Try:</b> pick a swatch, tap the heart, add to cart</span></div>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">70</span><h3>Guest checkout, not forced accounts</h3>
+          <button class="copy-btn" type="button" data-copy="guestcheckout">Copy prompt</button></div>
+        <span class="b6-tag" style="margin-top:10px">@theecommguy · Batch 6</span>
+        <p class="desc">Forcing account creation before payment abandons carts. Guest checkout plus one optional email opt-in collects the same email with none of the friction.</p>
+        <div class="stage"><div class="b6-box"><div class="b6-row" role="group" aria-label="Checkout type">
+<button class="b6-chip" type="button" data-b6checkout="forced" aria-pressed="true">Forced account</button>
+<button class="b6-chip" type="button" data-b6checkout="guest" aria-pressed="false">Guest checkout</button></div>
+<div class="b6-fields" id="b6Fields"></div>
+<p class="b6-status" id="b6CheckoutStatus" aria-live="polite"></p></div></div>
+        <div class="controls"><span class="try"><b>Try:</b> switch between the two checkouts</span></div>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">71</span><h3>Four colour combinations</h3>
+          <button class="copy-btn" type="button" data-copy="palettepicker">Copy prompt</button></div>
+        <span class="b6-tag" style="margin-top:10px">@theecommguy · Batch 6</span>
+        <p class="desc">Tomato/sage/butter, sky/ink/coral, espresso/cream/cherry, marigold/cocoa/eucalyptus — four palettes that already work together.</p>
+        <div class="stage"><div class="b6-box"><div class="b6-poster" id="b6PalettePoster"><div><b id="b6PaletteTitle">Sunday Market</b>
+<span id="b6PaletteSub" style="font-size:13.5px;opacity:.85">Fresh, warm, friendly</span><br>
+<span class="cta" id="b6PaletteCta">Shop now</span></div></div>
+<div class="b6-row" style="margin-top:14px" id="b6Palettes" role="group" aria-label="Palettes"></div></div></div>
+        <div class="controls"><span class="try"><b>Try:</b> tap each palette</span></div>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">72</span><h3>Image formats that load fast</h3>
+          <button class="copy-btn" type="button" data-copy="imageformats">Copy prompt</button></div>
+        <span class="b6-tag" style="margin-top:10px">@theecommguy · Batch 6</span>
+        <p class="desc">WebP for everyday photos, AVIF for hero banners, SVG for logos and icons — and never SVG for a photograph.</p>
+        <div class="stage"><div class="b6-box"><div class="b6-row" role="group" aria-label="Image format" id="b6Formats"></div>
+<div class="b6-barwrap"><span id="b6FmtOldLabel">PNG photo — 1.8 MB</span><div class="b6-bar old" id="b6FmtOld" style="width:100%"></div>
+<span id="b6FmtNewLabel">WebP — 0.6 MB</span><div class="b6-bar" id="b6FmtNew" style="width:33%"></div></div>
+<p class="b6-status" id="b6FmtStatus" aria-live="polite"></p></div></div>
+        <div class="controls"><span class="try"><b>Try:</b> compare the four formats</span></div>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">73</span><h3>Eased gradient scrim</h3>
+          <button class="copy-btn" type="button" data-copy="easedscrim">Copy prompt</button></div>
+        <span class="b6-tag" style="margin-top:10px">@charles.unemployed · Batch 6</span>
+        <p class="desc">Never let a gradient end on a hard line. Ease the scrim so it fades slower and slower — readable text, invisible edge.</p>
+        <div class="stage"><div class="b6-box"><div class="b6-scrim" id="b6Scrim"><div class="shade"></div>
+<p>White text over a bright photo</p></div>
+<div class="b6-row" style="margin-top:14px" role="group" aria-label="Scrim type">
+<button class="b6-chip" type="button" data-b6scrim="straight" aria-pressed="true">Straight gradient</button>
+<button class="b6-chip" type="button" data-b6scrim="eased" aria-pressed="false">Eased gradient</button></div>
+<p class="b6-status" id="b6ScrimStatus" aria-live="polite">See the hard line where the scrim stops?</p></div></div>
+        <div class="controls"><span class="try"><b>Try:</b> toggle straight vs eased</span></div>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">74</span><h3>Tech-spec poster</h3>
+          <button class="copy-btn" type="button" data-copy="techspecposter">Copy prompt</button></div>
+        <span class="b6-tag" style="margin-top:10px">@charles.unemployed · Batch 6</span>
+        <p class="desc">Subject masked on black, a serial number, fine print, giant title, edge coordinates, light from below and hatch marks.</p>
+        <div class="stage"><div class="b6-box"><div class="b6-spec">
+<div class="serial layer" data-layer="serial">NO. 042 · SPECIMEN</div>
+<div class="orb" aria-hidden="true"></div>
+<div class="fine layer" data-layer="fine">FINE PRINT — real specs only, set small and deliberate, readable when zoomed.</div>
+<div class="giant">THE REMNANT</div>
+<div class="coords layer" data-layer="coords">25.2048° N · 55.2708° E</div>
+<div class="glow layer" data-layer="glow"></div><div class="hatch layer" data-layer="hatch"></div></div>
+<div class="b6-checks">
+<label class="b6-check"><input type="checkbox" data-b6layer="serial" checked> Serial number</label>
+<label class="b6-check"><input type="checkbox" data-b6layer="fine" checked> Fine print</label>
+<label class="b6-check"><input type="checkbox" data-b6layer="coords" checked> Edge coordinates</label>
+<label class="b6-check"><input type="checkbox" data-b6layer="glow" checked> Light from below</label>
+<label class="b6-check"><input type="checkbox" data-b6layer="hatch" checked> Hatch marks</label></div></div></div>
+        <div class="controls"><span class="try"><b>Try:</b> switch the poster layers off and on</span></div>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">75</span><h3>Grainy gradient poster</h3>
+          <button class="copy-btn" type="button" data-copy="grainygradient">Copy prompt</button></div>
+        <span class="b6-tag" style="margin-top:10px">@charles.unemployed · Batch 6</span>
+        <p class="desc">One blurred black shape, gradient-mapped into a sunset, a giant numeral, vertical type and grain over everything.</p>
+        <div class="stage"><div class="b6-box"><div class="b6-grain" id="b6Grain">
+<div class="num8" aria-hidden="true">8</div><div class="vert">08 · CLUB NIGHT</div>
+<div class="small">Type sits under the glow; the digit sinks toward the small print.</div>
+<div class="noise" id="b6Noise"></div></div>
+<div class="b6-row" style="margin-top:14px">
+<button class="b6-chip" type="button" id="b6GrainMap" aria-pressed="true">Gradient map</button>
+<button class="b6-chip" type="button" id="b6GrainNoise" aria-pressed="true">Grain</button></div>
+<p class="b6-status" id="b6GrainStatus" aria-live="polite">Blurred greys, mapped to colour, grain hides the banding.</p></div></div>
+        <div class="controls"><span class="try"><b>Try:</b> toggle the gradient map and grain</span></div>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">76</span><h3>App transitions sampler</h3>
+          <button class="copy-btn" type="button" data-copy="apptransitions">Copy prompt</button></div>
+        <span class="b6-tag" style="margin-top:10px">@arshan.adili · Batch 6</span>
+        <p class="desc">Tab highlight that stretches as it slides, a heart that fills like a glass, and a deleted row that folds away.</p>
+        <div class="stage"><div class="b6-box"><div class="b6-tabs" id="b6Tabs" role="tablist" aria-label="Demo tabs"><span class="hl" id="b6TabHl"></span>
+<button type="button" role="tab" aria-selected="true">Home</button>
+<button type="button" role="tab" aria-selected="false">Orders</button>
+<button type="button" role="tab" aria-selected="false">Profile</button></div>
+<div class="b6-row" style="margin-top:16px;justify-content:space-between">
+<button class="b6-fillheart" id="b6FillHeart" type="button" aria-pressed="false" aria-label="Like">♥<span class="fill" aria-hidden="true">♥</span></button>
+<span class="b6-status" style="margin:0" id="b6AppStatus" aria-live="polite">Tap the heart — it fills like a glass.</span></div>
+<div id="b6Rows">
+<div class="b6-listrow"><span>Order #1042 — Logo pack</span><button class="b6-chip" type="button" data-b6delete>Delete</button></div>
+<div class="b6-listrow"><span>Order #1043 — ATS CV</span><button class="b6-chip" type="button" data-b6delete>Delete</button></div>
+</div>
+<p class="b6-status" id="b6RowStatus" aria-live="polite"></p></div></div>
+        <div class="controls"><span class="try"><b>Try:</b> slide the tabs, fill the heart, delete a row</span></div>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">77</span><h3>Unslop your app screen</h3>
+          <button class="copy-btn" type="button" data-copy="unslopapp">Copy prompt</button></div>
+        <span class="b6-tag" style="margin-top:10px">@arshan.adili · Batch 6</span>
+        <p class="desc">Left-align, one icon set, real names, black-and-white first, no gradients behind text — 18 small rules that stop an app looking AI-made.</p>
+        <div class="stage"><div class="b6-box"><div class="b6-phone" id="b6Phone"></div>
+<div class="b6-row" style="margin-top:14px" role="group" aria-label="Before or after">
+<button class="b6-chip" type="button" data-b6unslop="before" aria-pressed="true">AI-made</button>
+<button class="b6-chip" type="button" data-b6unslop="after" aria-pressed="false">Unslopped</button></div>
+<p class="b6-status" id="b6UnslopStatus" aria-live="polite"></p></div></div>
+        <div class="controls"><span class="try"><b>Try:</b> flip between AI-made and unslopped</span></div>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="num">78</span><h3>Menu icon is a junk drawer</h3>
+          <button class="copy-btn" type="button" data-copy="menuicon">Copy prompt</button></div>
+        <span class="b6-tag" style="margin-top:10px">@arshan.adili · Batch 6</span>
+        <p class="desc">The hamburger menu was invented in 1981 for miscellaneous leftovers. Your main action never belongs inside it.</p>
+        <div class="stage"><div class="b6-box"><div class="b6-nav"><span class="logo">MILLTIDE</span>
+<button class="b6-add" id="b6NavCta" type="button" style="min-width:0;padding:10px 16px;min-height:44px">Start a project</button>
+<button class="b6-chip" id="b6MenuBtn" type="button" aria-expanded="false" aria-controls="b6Drawer">☰ Menu</button></div>
+<div class="b6-drawer" id="b6Drawer">
+<div class="grp">Services</div><div>Social media · Logo design · Wedding cards</div>
+<div class="grp">Company</div><div>About · Pricing · Contact</div>
+<div class="grp">Support</div><div>WhatsApp · Email</div></div>
+<p class="b6-status" id="b6MenuStatus" aria-live="polite">Main action visible. The drawer holds the leftovers — grouped.</p></div></div>
+        <div class="controls"><span class="try"><b>Try:</b> open the menu — notice what is NOT in it</span></div>
+      </article>
+    </div>
+  </section>
+
   <footer>
     <div class="foot-grid">
       <div>
@@ -2311,6 +2534,7 @@ footer a{font-weight:600}
         </ul>
         <p style="margin-top:12px"><b>Batch 4 (demos 49–58)</b> comes from 10 more Reels by the same three creators — @theecommguy, @charles.unemployed and @arshan.adili — taking the library to <b>296 prompts from 30 Reels</b> (rows 219–296).</p>
         <p style="margin-top:12px"><b>Batch 5 (demos 59–68)</b> adds 10 more Reels from the same three creators (20 Dec 2026 round), taking the library to <b>348 prompts from 40 Reels</b> (new rows 297–348).</p>
+        <p style="margin-top:12px"><b>Batch 6 (demos 69–78)</b> adds 10 more Reels from the same three creators (21 Dec 2026 round), taking the library to <b>412 prompts from 50 Reels</b> (new rows 349–412).</p>
       </div>
       <div>
         <h3>Before you ship an effect</h3>
@@ -2405,7 +2629,17 @@ proximity:"Re-space [layout] by meaning: pull related lines into tight groups (s
 optical:"Optically centre [icon/button content]: if it looks bottom-heavy or off-centre despite equal padding, nudge by 1-3px (e.g. less top padding) until it looks balanced. Document the nudge as a token so it is consistent, and re-check at 2x zoom. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
 readabletable:"Restyle [table]: remove vertical lines and heavy row borders, keep generous row padding and one subtle header divider. Rows must still scan across easily — use alignment and spacing, not boxes. Test with real long names/amounts. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
 a11yqa:"Test [app/site] with Reduce Motion on: replace slides/springs/parallax with instant or simple fades, keep every state change understandable without movement, and never gate content behind an animation finishing. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
-carouselformats:"Design a carousel for [offer]: cover promises the outcome, then one numbered step per slide ([5] steps, big numerals, one screenshot/example each), final slide recaps + one CTA. Keep type large enough to read on a phone feed. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged."
+carouselformats:"Design a carousel for [offer]: cover promises the outcome, then one numbered step per slide ([5] steps, big numerals, one screenshot/example each), final slide recaps + one CTA. Keep type large enough to read on a phone feed. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
+productcardtransitions:"Upgrade the product cards in [shop]: hover/focus swaps to a second photo (250ms cross-fade, same crop), quick view expands from the card without leaving the listing, colour swatches cross-fade the image and name the selected colour, hover zoom follows the cursor for material detail, the wishlist heart pops when saved, add-to-cart flies the thumbnail into the cart badge, and the button morphs in place while loading so nobody taps twice. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
+guestcheckout:"Fix [checkout]: never force account creation before payment. Default to guest checkout (email, address, pay), collect marketing emails with one optional unticked opt-in checkbox shown at checkout only, and offer account creation after the order, pre-filled. In your platform settings, turn OFF 'require customers to sign in before checkout', then place a full guest test order on a phone. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
+palettepicker:"Restyle [page/brand] using one of these proven palettes \u2014 tomato+sage+butter (warm market/cafe), sky+ink navy+coral (sporty, high contrast), espresso+cream+cherry (premium coffee/club), or marigold+cocoa+eucalyptus (botanical/wedding). Background from the lightest colour, text from the darkest, the loudest colour reserved for the one primary CTA and small accents. Check contrast on every pairing and show hero + button + card before rolling out. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
+imageformats:"Fix image formats in [site]: everyday photos as WebP (~quality 80, display size, 2x retina), large hero banners as AVIF with WebP/JPEG fallback and per-breakpoint crops, logos/icons/simple illustrations as cleaned SVG. Never wrap a photograph in SVG or ship photo PNGs. Set width/height on every image, preload the hero, and report before/after image weight per page. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
+easedscrim:"Behind text on [hero/card image], replace the straight linear scrim with an eased multi-stop gradient (e.g. rgba(0,0,0,.65) at 0%, .45 at 35%, .22 at 60%, .08 at 82%, 0 at 100%) so the fade decelerates and no hard line shows where it ends. Test white text against the brightest part of the photo until it passes 4.5:1 without darkening the whole image. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
+techspecposter:"Build a tech-spec poster/hero for [subject]: subject masked out floating on pure black, a mono-spaced serial/code label, real fine-print spec blocks, one giant display title anchored at the bottom, small coordinate/date labels running around the frame edges, an orange-red glow lighting it from below (screen blend so type picks up the light), and a subtle hatch-mark texture in one corner. All specs/coordinates must be real. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
+grainygradient:"Build a grainy-gradient poster/hero for [event/page]: start from one black shape heavily blurred over a light base, gradient-map the greys (shadows deep teal/navy, highlights warm red-orange), anchor it with one giant meaningful numeral, set a short type strip vertically along one edge, place secondary type inside the brightest glow, sink one digit into the small-print block, and finish with fine grain over everything so no banding shows. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
+apptransitions:"Add these app transitions to [app]: tab highlight that stretches as it slides (front edge first), skeletons matching the real layout that morph into content, search icon that unrolls into the field, like heart that fills from the bottom like a glass, dark mode spreading from the switch, cards that lift when dragged, stacked avatars that fan out, notifications that pile up, carousel side cards shrinking behind the centre, and deleted rows that fold away with Undo. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
+unslopapp:"Unslop [app/screen] with these rules: left-align text, one icon set only, real names and photos, no placeholder text, design black-and-white first and add colour last, one-line titles, one-or-two-word labels, equal spacing on a 4/8/12/16/24 scale, fewer divider lines, long names wrap never overlap, no gradients behind text, one card style everywhere, same photo crop shape, status bar matching the screen, buttons staying above the keyboard, settings grouped with headers, human-readable dates, a pressed state on every button, and a real app icon (not a letter in a gradient square). Show before/after. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.",
+menuicon:"Fix [navigation]: the main action ([Book/Order/Sign up]) stays visible at all times \u2014 never inside the hamburger menu, which is only for miscellaneous secondary items. Label the menu button with the word 'Menu', group the drawer's contents under headings (Services, Company, Support) with contact pinned at the bottom, and support aria-expanded/Esc/focus return. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged."
 };
 document.querySelectorAll("[data-copy]").forEach(function(btn){
   on(btn,"click",function(){
@@ -4020,6 +4254,218 @@ function replayClass(el,cls){
       $("b5SlideBody").textContent=f[1];
     });
     wrap.appendChild(b);
+  });
+})();
+
+
+/* ============ Batch 6 · 69 product card ============ */
+(function(){
+  var img=$("b6CardImg"); if(!img)return;
+  document.querySelectorAll("[data-b6swatch]").forEach(function(b){
+    on(b,"click",function(){
+      document.querySelectorAll("[data-b6swatch]").forEach(function(x){x.setAttribute("aria-pressed","false")});
+      b.setAttribute("aria-pressed","true");
+      img.style.background=b.getAttribute("data-bg");
+      $("b6SwatchName").textContent="Colour: "+b.getAttribute("data-b6swatch");
+    });
+  });
+  on(img,"mouseenter",function(){img.classList.add("zoom")});
+  on(img,"mouseleave",function(){img.classList.remove("zoom")});
+  var heart=$("b6Heart");
+  on(heart,"click",function(){
+    var onState=heart.classList.toggle("on");
+    heart.setAttribute("aria-pressed",String(onState));
+    $("b6CardStatus").textContent=onState?"Saved to wishlist — feel the pop?":"Removed from wishlist.";
+  });
+  var add=$("b6Add"),busy=false;
+  on(add,"click",function(){
+    if(busy)return;busy=true;add.disabled=true;add.textContent="Adding…";
+    setTimeout(function(){
+      add.textContent="✓ Added to cart";
+      $("b6CardStatus").textContent="Button morphed in place — no double taps.";
+      setTimeout(function(){add.textContent="Add to cart";add.disabled=false;busy=false},1500);
+    },reduced?80:750);
+  });
+})();
+/* ============ Batch 6 · 70 guest checkout ============ */
+(function(){
+  var host=$("b6Fields"); if(!host)return;
+  var data={
+    forced:{fields:[["Email",""],["Create a password","bad"],["Confirm password","bad"],["Full name",""],["Address",""],["Card details",""]],
+      status:"6 fields, a password invented under pressure — this is where carts get abandoned."},
+    guest:{fields:[["Email",""],["Address",""],["Card details",""],["☐ Email me offers (optional)",""]],
+      status:"Pay first. One optional checkbox still collects the email — account offered after the order."}
+  };
+  function set(k){
+    document.querySelectorAll("[data-b6checkout]").forEach(function(b){
+      b.setAttribute("aria-pressed",String(b.getAttribute("data-b6checkout")===k))});
+    host.innerHTML=data[k].fields.map(function(f){
+      return '<div class="b6-field'+(f[1]?" "+f[1]:"")+'">'+f[0]+'</div>'}).join("");
+    $("b6CheckoutStatus").textContent=data[k].status;
+  }
+  document.querySelectorAll("[data-b6checkout]").forEach(function(b){
+    on(b,"click",function(){set(b.getAttribute("data-b6checkout"))})});
+  set("forced");
+})();
+/* ============ Batch 6 · 71 palettes ============ */
+(function(){
+  var wrap=$("b6Palettes"); if(!wrap)return;
+  var pals=[
+    ["Tomato · Sage · Butter","#f7ead2","#3f4a3a","#d64533","#ffffff","Sunday Market","Fresh, warm, friendly"],
+    ["Sky · Ink · Coral","#dceffb","#0a2a44","#ff6b57","#ffffff","Full Send Cycling","Sporty, confident, clear"],
+    ["Espresso · Cream · Cherry","#f6efe6","#3b2416","#b91c2e","#ffffff","Coffee Club","Premium and warm"],
+    ["Marigold · Cocoa · Eucalyptus","#f3efe4","#4a3220","#e8a317","#3a2a12","Botanical Studio","Golden, calm, organic"]];
+  pals.forEach(function(p,i){
+    var b=document.createElement("button");
+    b.type="button";b.className="b6-chip";b.textContent=p[0];
+    b.setAttribute("aria-pressed",String(i===0));
+    on(b,"click",function(){
+      wrap.querySelectorAll(".b6-chip").forEach(function(x){x.setAttribute("aria-pressed","false")});
+      b.setAttribute("aria-pressed","true");
+      var poster=$("b6PalettePoster");
+      poster.style.background=p[1];poster.style.color=p[2];
+      $("b6PaletteTitle").textContent=p[5];
+      $("b6PaletteSub").textContent=p[6];
+      var cta=$("b6PaletteCta");cta.style.background=p[3];cta.style.color=p[4];
+    });
+    wrap.appendChild(b);
+  });
+  wrap.querySelector(".b6-chip").click();
+})();
+/* ============ Batch 6 · 72 image formats ============ */
+(function(){
+  var wrap=$("b6Formats"); if(!wrap)return;
+  var fmts=[
+    ["WebP","PNG photo — 1.8 MB",100,"WebP — 0.6 MB",33,"Everyday photos: same quality, about a third of the size."],
+    ["AVIF hero","JPEG hero — 1.8 MB",100,"AVIF hero — 340 KB",19,"Large hero banners: AVIF squeezes hardest. Always keep a fallback."],
+    ["SVG logo","PNG logo — 180 KB",60,"SVG logo — 12 KB",6,"Logos, icons, simple illustrations: razor sharp at a few KB."],
+    ["SVG photo ✕","JPEG photo — 350 KB",25,"SVG-wrapped photo — 5.8 MB",100,"Never wrap a photograph in SVG — huge file, worse quality."]];
+  fmts.forEach(function(f,i){
+    var b=document.createElement("button");
+    b.type="button";b.className="b6-chip";b.textContent=f[0];
+    b.setAttribute("aria-pressed",String(i===0));
+    on(b,"click",function(){
+      wrap.querySelectorAll(".b6-chip").forEach(function(x){x.setAttribute("aria-pressed","false")});
+      b.setAttribute("aria-pressed","true");
+      $("b6FmtOldLabel").textContent=f[1];$("b6FmtOld").style.width=f[2]+"%";
+      $("b6FmtNewLabel").textContent=f[3];$("b6FmtNew").style.width=f[4]+"%";
+      $("b6FmtStatus").textContent=f[5];
+    });
+    wrap.appendChild(b);
+  });
+  wrap.querySelector(".b6-chip").click();
+})();
+/* ============ Batch 6 · 73 eased scrim ============ */
+(function(){
+  var scrim=$("b6Scrim"); if(!scrim)return;
+  document.querySelectorAll("[data-b6scrim]").forEach(function(b){
+    on(b,"click",function(){
+      var eased=b.getAttribute("data-b6scrim")==="eased";
+      document.querySelectorAll("[data-b6scrim]").forEach(function(x){x.setAttribute("aria-pressed","false")});
+      b.setAttribute("aria-pressed","true");
+      scrim.classList.toggle("eased",eased);
+      $("b6ScrimStatus").textContent=eased?
+        "Same readability — but where does the scrim end? You can't tell.":
+        "See the hard line where the scrim stops?";
+    });
+  });
+})();
+/* ============ Batch 6 · 74 tech-spec layers ============ */
+(function(){
+  document.querySelectorAll("[data-b6layer]").forEach(function(box){
+    on(box,"change",function(){
+      var el=document.querySelector('[data-layer="'+box.getAttribute("data-b6layer")+'"]');
+      if(el)el.classList.toggle("off",!box.checked);
+    });
+  });
+})();
+/* ============ Batch 6 · 75 grainy gradient ============ */
+(function(){
+  var g=$("b6Grain"); if(!g)return;
+  var map=$("b6GrainMap"),noise=$("b6GrainNoise");
+  on(map,"click",function(){
+    var onState=map.getAttribute("aria-pressed")!=="true";
+    map.setAttribute("aria-pressed",String(onState));
+    g.classList.toggle("plain",!onState);
+    $("b6GrainStatus").textContent=onState?
+      "Blurred greys, mapped to colour, grain hides the banding.":
+      "Without the map: just blurred grey clouds — the canvas underneath.";
+  });
+  on(noise,"click",function(){
+    var onState=noise.getAttribute("aria-pressed")!=="true";
+    noise.setAttribute("aria-pressed",String(onState));
+    $("b6Noise").style.display=onState?"":"none";
+    $("b6GrainStatus").textContent=onState?
+      "Grain on: banding disappears, print texture appears.":
+      "Grain off: watch the gradient bands show through.";
+  });
+})();
+/* ============ Batch 6 · 76 app transitions ============ */
+(function(){
+  var tabs=$("b6Tabs"); if(!tabs)return;
+  var hl=$("b6TabHl"),btns=tabs.querySelectorAll("button");
+  function place(b){hl.style.left=b.offsetLeft+"px";hl.style.width=b.offsetWidth+"px"}
+  btns.forEach(function(b){
+    on(b,"click",function(){
+      btns.forEach(function(x){x.setAttribute("aria-selected","false")});
+      b.setAttribute("aria-selected","true");place(b);
+      $("b6AppStatus").textContent="Highlight stretched to "+b.textContent+" — front edge first.";
+    });
+  });
+  requestAnimationFrame(function(){place(btns[0])});
+  on(window,"resize",function(){place(tabs.querySelector('[aria-selected="true"]'))});
+  var heart=$("b6FillHeart");
+  on(heart,"click",function(){
+    var onState=heart.classList.toggle("on");
+    heart.setAttribute("aria-pressed",String(onState));
+    $("b6AppStatus").textContent=onState?"Filled like a glass, bottom to top.":"Drained back down.";
+  });
+  document.querySelectorAll("[data-b6delete]").forEach(function(b){
+    on(b,"click",function(){
+      var row=b.closest(".b6-listrow");
+      row.classList.add("fold");
+      $("b6RowStatus").innerHTML='Row folded away. <button type="button" class="b6-chip" id="b6Undo">Undo</button>';
+      on($("b6Undo"),"click",function(){
+        row.classList.remove("fold");
+        $("b6RowStatus").textContent="Restored — always offer Undo.";
+      });
+    });
+  });
+})();
+/* ============ Batch 6 · 77 unslop ============ */
+(function(){
+  var phone=$("b6Phone"); if(!phone)return;
+  var views={
+    before:{html:'<div class="before"><div style="font-size:34px">✨</div><h4>Welcome to Our Amazing App!</h4>'+
+      '<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.</p>'+
+      '<p style="margin:12px 0"><span class="gradbtn">Click Here To Get Started Now</span></p>'+
+      '<p>⭐⭐⭐⭐⭐ John Doe — "Great app!"</p></div>',
+      status:"Centred everything, gradient button, placeholder text, fake review. Instantly AI-made."},
+    after:{html:'<h4>Good morning, Sara</h4><p>2 orders need packing today.</p>'+
+      '<div class="b6-listrow"><span>Order #1042 — Logo pack</span><b>AED 699</b></div>'+
+      '<div class="b6-listrow"><span>Order #1043 — ATS CV</span><b>AED 149</b></div>'+
+      '<p style="margin-top:12px"><span class="b6-add" style="display:inline-block;padding:10px 18px;min-width:0">Pack orders</span></p>',
+      status:"Left-aligned, real names and numbers, one flat primary button, labels you can scan."}
+  };
+  function set(k){
+    document.querySelectorAll("[data-b6unslop]").forEach(function(b){
+      b.setAttribute("aria-pressed",String(b.getAttribute("data-b6unslop")===k))});
+    phone.innerHTML=views[k].html;
+    $("b6UnslopStatus").textContent=views[k].status;
+  }
+  document.querySelectorAll("[data-b6unslop]").forEach(function(b){
+    on(b,"click",function(){set(b.getAttribute("data-b6unslop"))})});
+  set("before");
+})();
+/* ============ Batch 6 · 78 menu drawer ============ */
+(function(){
+  var btn=$("b6MenuBtn"); if(!btn)return;
+  on(btn,"click",function(){
+    var open=$("b6Drawer").classList.toggle("open");
+    btn.setAttribute("aria-expanded",String(open));
+    $("b6MenuStatus").textContent=open?
+      "Drawer = grouped leftovers. 'Start a project' stayed visible the whole time.":
+      "Main action visible. The drawer holds the leftovers — grouped.";
   });
 })();
 
