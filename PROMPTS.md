@@ -1,4 +1,4 @@
-# Website Effects Prompt Library — 348 techniques
+# Website Effects Prompt Library — 474 techniques
 
 Copy any prompt into your AI builder (Claude, Cursor, v0...). Techniques researched from Instagram Reels by @theecommguy, @charles.unemployed and @arshan.adili; summaries and prompts written for this library.
 
@@ -6181,3 +6181,933 @@ Copy any prompt into your AI builder (Claude, Cursor, v0...). Techniques researc
 
 **Source reel:** @arshan.adili — The menu icon is a junk drawer
 (15 Dec 2026) https://www.instagram.com/reel/Dg--RVqS2Tf/
+
+## 413 · Convert text PDFs to Markdown first
+
+**Category:** @theecommguy — AI workflow
+
+**What it does (plain English):** Text-only PDFs sent to an AI assistant also carry a picture of every page; Markdown keeps the words and drops the page images, which the creator says can cut token use heavily.
+
+**Best used on:** AI uploads, document Q&A, research briefs
+
+**Copy-paste prompt (replace [BRACKETS]):** Before uploading [document] to [AI assistant], convert text-led PDFs to Markdown (.md) first so the model receives the words without a rendered picture of every page. Keep the original PDF filename and page references in the Markdown header so answers can still cite pages. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Scanned PDFs with no text layer need OCR first; do not claim an exact token saving you have not measured.
+
+**Source reel:** @theecommguy — Convert PDFs to Markdown before uploading to Claude
+(21 Dec 2026) https://www.instagram.com/reel/DhOf_cnie1g/
+
+## 414 · Keep the PDF when charts carry the meaning
+
+**Category:** @theecommguy — AI workflow
+
+**What it does (plain English):** The exception to Markdown-first: if charts or tables are the point, the original PDF preserves what plain text loses.
+
+**Best used on:** Reports, financial statements, data packs
+
+**Copy-paste prompt (replace [BRACKETS]):** For [document], decide per file: text-led documents go to [AI assistant] as Markdown, but documents whose charts, diagrams or complex tables carry the meaning stay as PDF. State which route you chose and why before analysing. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Flattening a chart into loose numbers; losing table row/column relationships.
+
+**Source reel:** @theecommguy — Convert PDFs to Markdown before uploading to Claude
+(21 Dec 2026) https://www.instagram.com/reel/DhOf_cnie1g/
+
+## 415 · Preserve structure in the Markdown conversion
+
+**Category:** @theecommguy — AI workflow
+
+**What it does (plain English):** A good conversion keeps headings, lists and simple tables readable instead of dumping one wall of text.
+
+**Best used on:** Long PDFs, manuals, contracts, briefs
+
+**Copy-paste prompt (replace [BRACKETS]):** Convert [PDF] to Markdown preserving heading levels, ordered/unordered lists, links and simple tables as Markdown tables; strip repeated headers, footers and page numbers, and flag any page where text extraction looks empty or garbled instead of silently dropping it. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Silent missing pages; header/footer text repeated into every section.
+
+**Source reel:** @theecommguy — Convert PDFs to Markdown before uploading to Claude
+(21 Dec 2026) https://www.instagram.com/reel/DhOf_cnie1g/
+
+## 416 · Give vertical video a full pane, not dead bars
+
+**Category:** @theecommguy — Foldable / responsive
+
+**What it does (plain English):** On a foldable screen, a phone-shaped video leaves dead space left and right; give the video one full pane instead.
+
+**Best used on:** Foldable phones, tablets, video feeds
+
+**Copy-paste prompt (replace [BRACKETS]):** On wide/foldable viewports, lay out [video feed] as panes instead of centring a phone-shaped column with dead bars: the video fills one pane at full height, and the second pane carries controls and metadata. Fall back to the single-column phone layout below [breakpoint]. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Stretching or cropping the video to fill; controls overlapping the picture.
+
+**Source reel:** @theecommguy — Foldable-screen layout for vertical video
+(12 Dec 2026) https://www.instagram.com/reel/Dg3RPH-tKsz/
+
+## 417 · Move video actions to a side rail
+
+**Category:** @theecommguy — Foldable / responsive
+
+**What it does (plain English):** Like, comment and share belong in the side panel on a foldable, not floating over the video.
+
+**Best used on:** Video apps, reels/shorts clones, media players
+
+**Copy-paste prompt (replace [BRACKETS]):** In [video player] on wide screens, move like/comment/share/save into a labelled side rail beside the video with counts and 44px targets, keeping the video itself clean. On narrow screens return to the overlay rail. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Icon-only buttons with no labels; rail stealing width from the video on small screens.
+
+**Source reel:** @theecommguy — Foldable-screen layout for vertical video
+(12 Dec 2026) https://www.instagram.com/reel/Dg3RPH-tKsz/
+
+## 418 · Put account info opposite the video
+
+**Category:** @theecommguy — Foldable / responsive
+
+**What it does (plain English):** Creator name, follow button and caption are hard to read over video; the opposite pane makes them legible.
+
+**Best used on:** Video feeds, live streams, product video
+
+**Copy-paste prompt (replace [BRACKETS]):** In [video feed] wide layout, put creator identity, follow button, caption and key data in the pane opposite the video at full contrast, instead of overlaying small white text on moving picture. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Caption truncating with no expand; follow button far from the creator name.
+
+**Source reel:** @theecommguy — Foldable-screen layout for vertical video
+(12 Dec 2026) https://www.instagram.com/reel/Dg3RPH-tKsz/
+
+## 419 · Swipe prev/next from the side panel
+
+**Category:** @theecommguy — Foldable / responsive
+
+**What it does (plain English):** Navigation between clips can live in the side panel so the video pane never needs gesture hints.
+
+**Best used on:** Video feeds, galleries, story viewers
+
+**Copy-paste prompt (replace [BRACKETS]):** Add previous/next navigation for [feed] in the side panel (buttons plus swipe on the panel), showing the next item's title/thumbnail, while the video pane keeps only play/pause. Keyboard arrows do the same on desktop. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Auto-advancing with no way back; gestures that fight with scrolling.
+
+**Source reel:** @theecommguy — Foldable-screen layout for vertical video
+(12 Dec 2026) https://www.instagram.com/reel/Dg3RPH-tKsz/
+
+## 420 · Lighting code: direct nighttime flash
+
+**Category:** @theecommguy — Thumbnails / lighting
+
+**What it does (plain English):** One slash-code in an image prompt relights the same thumbnail as hard flash-lit subject against a dark night background, without changing the subject or layout.
+
+**Best used on:** YouTube thumbnails, cover art, poster variants
+
+**Copy-paste prompt (replace [BRACKETS]):** Relight [thumbnail/cover image] by adding the code /directnighttimeflash to the image prompt: keep the subject, pose, text and composition identical and change only the lighting to hard flash-lit subject against a dark night background. Generate it beside the original so the two can be compared at small size. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** The code also changing faces, text or layout; judging the result only at full size instead of thumbnail size.
+
+**Source reel:** @theecommguy — Lighting codes for thumbnails
+(1 Nov 2026) https://www.instagram.com/reel/DfNRnGzCs5h/
+
+## 421 · Lighting code: cyberpunk neon
+
+**Category:** @theecommguy — Thumbnails / lighting
+
+**What it does (plain English):** One slash-code in an image prompt relights the same thumbnail as neon cyan/magenta glow over a dark scene, without changing the subject or layout.
+
+**Best used on:** YouTube thumbnails, cover art, poster variants
+
+**Copy-paste prompt (replace [BRACKETS]):** Relight [thumbnail/cover image] by adding the code /cyberpunkneon to the image prompt: keep the subject, pose, text and composition identical and change only the lighting to neon cyan/magenta glow over a dark scene. Generate it beside the original so the two can be compared at small size. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** The code also changing faces, text or layout; judging the result only at full size instead of thumbnail size.
+
+**Source reel:** @theecommguy — Lighting codes for thumbnails
+(1 Nov 2026) https://www.instagram.com/reel/DfNRnGzCs5h/
+
+## 422 · Lighting code: emerald green sci-fi
+
+**Category:** @theecommguy — Thumbnails / lighting
+
+**What it does (plain English):** One slash-code in an image prompt relights the same thumbnail as emerald-green science-fiction light wash, without changing the subject or layout.
+
+**Best used on:** YouTube thumbnails, cover art, poster variants
+
+**Copy-paste prompt (replace [BRACKETS]):** Relight [thumbnail/cover image] by adding the code /emeraldgreenscifi to the image prompt: keep the subject, pose, text and composition identical and change only the lighting to emerald-green science-fiction light wash. Generate it beside the original so the two can be compared at small size. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** The code also changing faces, text or layout; judging the result only at full size instead of thumbnail size.
+
+**Source reel:** @theecommguy — Lighting codes for thumbnails
+(1 Nov 2026) https://www.instagram.com/reel/DfNRnGzCs5h/
+
+## 423 · Lighting code: cinematic blue moonlight
+
+**Category:** @theecommguy — Thumbnails / lighting
+
+**What it does (plain English):** One slash-code in an image prompt relights the same thumbnail as cool blue moonlit cinematic grade, without changing the subject or layout.
+
+**Best used on:** YouTube thumbnails, cover art, poster variants
+
+**Copy-paste prompt (replace [BRACKETS]):** Relight [thumbnail/cover image] by adding the code /cinematicbluemoonlight to the image prompt: keep the subject, pose, text and composition identical and change only the lighting to cool blue moonlit cinematic grade. Generate it beside the original so the two can be compared at small size. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** The code also changing faces, text or layout; judging the result only at full size instead of thumbnail size.
+
+**Source reel:** @theecommguy — Lighting codes for thumbnails
+(1 Nov 2026) https://www.instagram.com/reel/DfNRnGzCs5h/
+
+## 424 · Lighting code: red emergency light
+
+**Category:** @theecommguy — Thumbnails / lighting
+
+**What it does (plain English):** One slash-code in an image prompt relights the same thumbnail as urgent red emergency-light wash, without changing the subject or layout.
+
+**Best used on:** YouTube thumbnails, cover art, poster variants
+
+**Copy-paste prompt (replace [BRACKETS]):** Relight [thumbnail/cover image] by adding the code /redemergencylight to the image prompt: keep the subject, pose, text and composition identical and change only the lighting to urgent red emergency-light wash. Generate it beside the original so the two can be compared at small size. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** The code also changing faces, text or layout; judging the result only at full size instead of thumbnail size.
+
+**Source reel:** @theecommguy — Lighting codes for thumbnails
+(1 Nov 2026) https://www.instagram.com/reel/DfNRnGzCs5h/
+
+## 425 · Lighting code: bright cinematic day
+
+**Category:** @theecommguy — Thumbnails / lighting
+
+**What it does (plain English):** One slash-code in an image prompt relights the same thumbnail as bright, clean cinematic daylight, without changing the subject or layout.
+
+**Best used on:** YouTube thumbnails, cover art, poster variants
+
+**Copy-paste prompt (replace [BRACKETS]):** Relight [thumbnail/cover image] by adding the code /brightcinematicday to the image prompt: keep the subject, pose, text and composition identical and change only the lighting to bright, clean cinematic daylight. Generate it beside the original so the two can be compared at small size. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** The code also changing faces, text or layout; judging the result only at full size instead of thumbnail size.
+
+**Source reel:** @theecommguy — Lighting codes for thumbnails
+(1 Nov 2026) https://www.instagram.com/reel/DfNRnGzCs5h/
+
+## 426 · Lighting code: moonlight and shadow
+
+**Category:** @theecommguy — Thumbnails / lighting
+
+**What it does (plain English):** One slash-code in an image prompt relights the same thumbnail as soft moonlight with deep shadows, without changing the subject or layout.
+
+**Best used on:** YouTube thumbnails, cover art, poster variants
+
+**Copy-paste prompt (replace [BRACKETS]):** Relight [thumbnail/cover image] by adding the code /moonlightshadow to the image prompt: keep the subject, pose, text and composition identical and change only the lighting to soft moonlight with deep shadows. Generate it beside the original so the two can be compared at small size. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** The code also changing faces, text or layout; judging the result only at full size instead of thumbnail size.
+
+**Source reel:** @theecommguy — Lighting codes for thumbnails
+(1 Nov 2026) https://www.instagram.com/reel/DfNRnGzCs5h/
+
+## 427 · Lighting code: violet-magenta fantasy
+
+**Category:** @theecommguy — Thumbnails / lighting
+
+**What it does (plain English):** One slash-code in an image prompt relights the same thumbnail as violet and magenta fantasy glow, without changing the subject or layout.
+
+**Best used on:** YouTube thumbnails, cover art, poster variants
+
+**Copy-paste prompt (replace [BRACKETS]):** Relight [thumbnail/cover image] by adding the code /violetmagentafantasy to the image prompt: keep the subject, pose, text and composition identical and change only the lighting to violet and magenta fantasy glow. Generate it beside the original so the two can be compared at small size. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** The code also changing faces, text or layout; judging the result only at full size instead of thumbnail size.
+
+**Source reel:** @theecommguy — Lighting codes for thumbnails
+(1 Nov 2026) https://www.instagram.com/reel/DfNRnGzCs5h/
+
+## 428 · Keep an /original control version
+
+**Category:** @theecommguy — Thumbnails / lighting
+
+**What it does (plain English):** Every relit variant needs the untouched original beside it, or you cannot tell whether the code helped.
+
+**Best used on:** Thumbnail tests, A/B covers, poster variants
+
+**Copy-paste prompt (replace [BRACKETS]):** When generating lighting variants of [thumbnail], always include an /original control with no lighting code, same crop and text, and compare all versions shrunk to phone-feed size before choosing. Note: the source Reel showed eight codes plus /original on screen; ten further codes were offered by comment and are not included here. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Picking the prettiest full-size version that reads worst small; no control to compare against.
+
+**Source reel:** @theecommguy — Lighting codes for thumbnails
+(1 Nov 2026) https://www.instagram.com/reel/DfNRnGzCs5h/
+
+## 429 · Anti-thumbnail: contradict the obvious belief
+
+**Category:** @theecommguy — Thumbnails / hooks
+
+**What it does (plain English):** A cover that argues against what the viewer already believes creates a question only the click can answer.
+
+**Best used on:** YouTube covers, blog headers, social posts
+
+**Copy-paste prompt (replace [BRACKETS]):** Design an anti-thumbnail for [video/post]: state the opposite of the audience's common belief about [topic] in three words or fewer, with one clear subject and no extra text. The content must genuinely explore that contradiction in the first minute, or do not use it. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Clickbait the content never pays off; contradiction so vague nobody feels challenged.
+
+**Source reel:** @theecommguy — The anti-thumbnail hook
+(31 Oct 2026) https://www.instagram.com/reel/DfKn4bniIqB/
+
+## 430 · Negate the healthy habit
+
+**Category:** @theecommguy — Thumbnails / hooks
+
+**What it does (plain English):** Telling a health audience not to do the obviously healthy thing stops the scroll because it feels wrong.
+
+**Best used on:** Health, fitness and habit content covers
+
+**Copy-paste prompt (replace [BRACKETS]):** For [health/fitness content], build the cover around negating the habit everyone assumes is good (big 'DON'T' over the familiar healthy subject), then make the content explain the nuance honestly. Keep the subject instantly recognisable at small size. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Implying medical advice you do not give; shock wording with no substance behind it.
+
+**Source reel:** @theecommguy — The anti-thumbnail hook
+(31 Oct 2026) https://www.instagram.com/reel/DfKn4bniIqB/
+
+## 431 · Absurd-price contrast
+
+**Category:** @theecommguy — Thumbnails / hooks
+
+**What it does (plain English):** A luxury subject with an impossibly low price tag is a visual contradiction people click to resolve.
+
+**Best used on:** Challenge videos, property, product content
+
+**Copy-paste prompt (replace [BRACKETS]):** For [content], pair the most valuable-looking subject in frame with an absurdly low price or value label, large and legible, and make the content actually test or explain that number. One subject, one number, nothing else competing. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Fake prices presented as real offers; clutter that hides the number.
+
+**Source reel:** @theecommguy — The anti-thumbnail hook
+(31 Oct 2026) https://www.instagram.com/reel/DfKn4bniIqB/
+
+## 432 · Negate the training rule
+
+**Category:** @theecommguy — Thumbnails / hooks
+
+**What it does (plain English):** 'Stretch does not equal growth' works because it attacks a rule the audience follows daily.
+
+**Best used on:** Fitness, productivity and how-to covers
+
+**Copy-paste prompt (replace [BRACKETS]):** For [how-to content], write the cover as '[familiar practice] ≠ [promised result]' with the practice shown in the image, and structure the content to prove, qualify or refute it with evidence. Keep the equation readable in under a second. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Attacking a rule your content secretly agrees with; tiny equation text.
+
+**Source reel:** @theecommguy — The anti-thumbnail hook
+(31 Oct 2026) https://www.instagram.com/reel/DfKn4bniIqB/
+
+## 433 · Argue against your own metric
+
+**Category:** @theecommguy — Thumbnails / hooks
+
+**What it does (plain English):** A conversion expert saying conversion rate does not matter is credible precisely because it argues against their own job.
+
+**Best used on:** Expert-led content, agency and SaaS covers
+
+**Copy-paste prompt (replace [BRACKETS]):** For [expert content], build the cover around the metric your audience obsesses over, declared not to matter, with you as the subject; then explain what matters instead and when the metric still counts. The tension must come from your real expertise, not a borrowed claim. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Contrarian for its own sake; no alternative metric offered inside.
+
+**Source reel:** @theecommguy — The anti-thumbnail hook
+(31 Oct 2026) https://www.instagram.com/reel/DfKn4bniIqB/
+
+## 434 · Block the poster layout first
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Editorial brutalism starts as empty blocks: decide where everything sits before placing a single image.
+
+**Best used on:** Posters, gig flyers, editorial covers
+
+**Copy-paste prompt (replace [BRACKETS]):** Design [poster] by blocking the layout first: draw the grid of empty rectangles for image, title, date and small print on a plain canvas, balance the blocks, and only then drop content in. Keep the block edges visible in the final piece as part of the brutalist look. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Decorating before the layout works; blocks that align to nothing.
+
+**Source reel:** @charles.unemployed — Editorial brutalism poster from CC0 statues
+(21 Dec 2026) https://www.instagram.com/reel/DhOBer5xlLs/
+
+## 435 · Rotate the date to the edge
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** A date rotated vertically along the edge reads as design, not information dumped in a corner.
+
+**Best used on:** Posters, event flyers, covers
+
+**Copy-paste prompt (replace [BRACKETS]):** On [poster], set the date rotated 90 degrees along one edge in a strong grotesque, sized to the height of its block, so it frames the composition. Keep one unrotated copy of the date in the small print for anyone who needs to read it fast. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Rotated text as the only place essential details appear.
+
+**Source reel:** @charles.unemployed — Editorial brutalism poster from CC0 statues
+(21 Dec 2026) https://www.instagram.com/reel/DhOBer5xlLs/
+
+## 436 · Stack one word twice
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Repeating the headline word in a stack turns type into architecture.
+
+**Best used on:** Posters, album art, editorial design
+
+**Copy-paste prompt (replace [BRACKETS]):** On [poster], stack the single headline word [WORD] twice (or more) in tight leading so the repeats form one solid block of type, aligned to the same edge as the image blocks. No other headline competes with it. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Stacking a long phrase; loose leading that breaks the block.
+
+**Source reel:** @charles.unemployed — Editorial brutalism poster from CC0 statues
+(21 Dec 2026) https://www.instagram.com/reel/DhOBer5xlLs/
+
+## 437 · Use CC0 museum statues as free imagery
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Classical marble statues photographed by museums and released as CC0 give a poster museum-grade imagery for free.
+
+**Best used on:** Posters, editorial, brand campaigns
+
+**Copy-paste prompt (replace [BRACKETS]):** Source imagery for [poster] from museum open-access collections (CC0 public-domain photos, e.g. classical sculpture), verify the licence on each image's own page before use, and credit the museum in the small print even when not required. Mix one hero statue with smaller busts as supporting blocks. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Assuming every museum photo is CC0; using a restricted image because a search result said free.
+
+**Source reel:** @charles.unemployed — Editorial brutalism poster from CC0 statues
+(21 Dec 2026) https://www.instagram.com/reel/DhOBer5xlLs/
+
+## 438 · Repeat letters down the edge
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** A single letter repeated down the margin becomes a rhythm and a frame.
+
+**Best used on:** Posters, zines, editorial covers
+
+**Copy-paste prompt (replace [BRACKETS]):** On [poster], repeat one letter from the headline down the side edge at even intervals as a typographic border, same weight as the headline, cropped by the trim if needed. Keep it quiet enough that the headline still wins. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Border letters louder than the title; uneven spacing that looks accidental.
+
+**Source reel:** @charles.unemployed — Editorial brutalism poster from CC0 statues
+(21 Dec 2026) https://www.instagram.com/reel/DhOBer5xlLs/
+
+## 439 · Invert the blocks to black
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Inverting the whole composition to a black background at the end is what makes editorial brutalism feel finished.
+
+**Best used on:** Posters, dark editorial, gig flyers
+
+**Copy-paste prompt (replace [BRACKETS]):** Finish [poster] by inverting the blocked composition: white canvas becomes black, type flips to white, images keep their tones inside their blocks. Check every block still reads after inversion and adjust image exposure, not the layout. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Inverting images into negatives by accident; grey type vanishing on black.
+
+**Source reel:** @charles.unemployed — Editorial brutalism poster from CC0 statues
+(21 Dec 2026) https://www.instagram.com/reel/DhOBer5xlLs/
+
+## 440 · Finish with small print
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Tiny credits and details in the margins signal a designed object, not a generated one.
+
+**Best used on:** Posters, flyers, editorial design
+
+**Copy-paste prompt (replace [BRACKETS]):** Add small print to [poster]: credits, venue/URL and image sources in 8-10pt type tucked into margin blocks, aligned to the same grid as the big elements. It should reward close looking without competing at distance. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Fake credits or invented details; small print that is actually essential information.
+
+**Source reel:** @charles.unemployed — Editorial brutalism poster from CC0 statues
+(21 Dec 2026) https://www.instagram.com/reel/DhOBer5xlLs/
+
+## 441 · Drop IMPORTANT boosters, set effort instead
+
+**Category:** @charles.unemployed — AI prompting
+
+**What it does (plain English):** Shouting IMPORTANT in caps at an AI model is a booster that modern models do not need; use the effort/reasoning setting instead. (Creator attributes this list to Anthropic.)
+
+**Best used on:** AI prompts, CLAUDE.md, agent instructions
+
+**Copy-paste prompt (replace [BRACKETS]):** Rewrite [prompt/instructions] removing caps-lock boosters like IMPORTANT/MUST TRY HARDER; state the requirement plainly once and, where the tool offers it, set the effort/reasoning level for the task instead. Keep genuine hard constraints, worded calmly. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Removing real safety or format constraints along with the shouting.
+
+**Source reel:** @charles.unemployed — Seven AI prompting anti-patterns
+(21 Dec 2026) https://www.instagram.com/reel/DhOBMhDxIVE/
+
+## 442 · Specify the end result, skip verification rituals
+
+**Category:** @charles.unemployed — AI prompting
+
+**What it does (plain English):** Telling a model to double-check its work adds ritual; describing exactly what done looks like works better.
+
+**Best used on:** AI prompts, agent tasks, briefs
+
+**Copy-paste prompt (replace [BRACKETS]):** Rewrite [prompt] to specify the end result precisely (format, length, acceptance criteria, examples of good output) and delete instructions to double-check, re-read or verify its own work. Judge the output against the criteria you wrote. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Vague criteria that make 'done' unjudgeable.
+
+**Source reel:** @charles.unemployed — Seven AI prompting anti-patterns
+(21 Dec 2026) https://www.instagram.com/reel/DhOBMhDxIVE/
+
+## 443 · Cut think-step-by-step scaffolds
+
+**Category:** @charles.unemployed — AI prompting
+
+**What it does (plain English):** Reasoning scaffolds made sense for older models; current models reason internally, so the scaffold is dead weight.
+
+**Best used on:** AI prompts, system prompts, CLAUDE.md
+
+**Copy-paste prompt (replace [BRACKETS]):** Remove 'think step by step' and similar reasoning scaffolds from [prompt/instructions] for current reasoning models; replace them with the actual decision criteria and constraints the reasoning should apply. Keep explicit steps only where the order of operations itself matters. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Removing step order where sequence genuinely matters, e.g. migrations.
+
+**Source reel:** @charles.unemployed — Seven AI prompting anti-patterns
+(21 Dec 2026) https://www.instagram.com/reel/DhOBMhDxIVE/
+
+## 444 · Review once at the end, not every step
+
+**Category:** @charles.unemployed — AI prompting
+
+**What it does (plain English):** Having a second model review every tool call nearly doubled cost in the test the creator cites; review the final output instead.
+
+**Best used on:** Agent workflows, AI pipelines, code review
+
+**Copy-paste prompt (replace [BRACKETS]):** In [agent workflow], remove per-step reviewer checks and instead review the final output once against written acceptance criteria, with a fix loop only if it fails. Log the review result so failures are visible. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** No review at all on irreversible actions; criteria nobody wrote down.
+
+**Source reel:** @charles.unemployed — Seven AI prompting anti-patterns
+(21 Dec 2026) https://www.instagram.com/reel/DhOBMhDxIVE/
+
+## 445 · Let the model choose sub-agents
+
+**Category:** @charles.unemployed — AI prompting
+
+**What it does (plain English):** Forcing research into a sub-agent cost about 55% more in the cited test; let the model decide when delegation pays.
+
+**Best used on:** Agent workflows, research tasks, CLAUDE.md
+
+**Copy-paste prompt (replace [BRACKETS]):** In [instructions], stop mandating sub-agents for named steps; describe the goal, budget and what a good result looks like, and let the model decide whether to delegate. Require a short summary of what was delegated and found. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Delegation with no summary back; cost claims repeated as universal facts.
+
+**Source reel:** @charles.unemployed — Seven AI prompting anti-patterns
+(21 Dec 2026) https://www.instagram.com/reel/DhOBMhDxIVE/
+
+## 446 · Budget tokens generously upfront
+
+**Category:** @charles.unemployed — AI prompting
+
+**What it does (plain English):** A too-tight token budget truncates output mid-thought; a sufficient budget set upfront is cheaper than retries.
+
+**Best used on:** AI prompts, API calls, agent tasks
+
+**Copy-paste prompt (replace [BRACKETS]):** For [AI task], set a token/output budget with comfortable headroom for the longest acceptable answer, and instruct the model to be concise within it rather than squeezing the budget until answers truncate. Measure actual usage before tightening. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Unbounded budgets on loops; paying for rambling instead of asking for brevity.
+
+**Source reel:** @charles.unemployed — Seven AI prompting anti-patterns
+(21 Dec 2026) https://www.instagram.com/reel/DhOBMhDxIVE/
+
+## 447 · Give reasons with fixed rules
+
+**Category:** @charles.unemployed — AI prompting
+
+**What it does (plain English):** A blanket rule like 'avoid comments' gets followed even when it harms; the reason lets the model judge exceptions.
+
+**Best used on:** CLAUDE.md, style guides, agent rules
+
+**Copy-paste prompt (replace [BRACKETS]):** Rewrite each fixed rule in [instructions] as rule plus reason ('avoid code comments because they rot; comment only non-obvious why'), so the model can apply the intent in edge cases instead of obeying blindly. Delete rules whose reason nobody can state. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Reasons so long the rule is lost; exceptions swallowing the rule.
+
+**Source reel:** @charles.unemployed — Seven AI prompting anti-patterns
+(21 Dec 2026) https://www.instagram.com/reel/DhOBMhDxIVE/
+
+## 448 · Paper layer on top
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Starting a poster with a paper texture layer makes everything after it feel printed, not pasted.
+
+**Best used on:** Posters, editorial, social graphics
+
+**Copy-paste prompt (replace [BRACKETS]):** Build [poster] on a paper-texture base layer first, then place photo and type above it so grain and off-white tone unify the piece. Keep the texture subtle enough that body text stays readable. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Texture over text reducing contrast; fake ageing that fights the subject.
+
+**Source reel:** @charles.unemployed — Halftone poem poster
+(20 Dec 2026) https://www.instagram.com/reel/DhLlZLVxGcj/
+
+## 449 · Crop in tight
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** A tight crop removes context and forces the subject to carry the poster.
+
+**Best used on:** Posters, covers, hero images
+
+**Copy-paste prompt (replace [BRACKETS]):** Crop [photo] in tight for [poster] so the subject fills the frame edge to edge, cutting background that adds no story. Check the crop still works at thumbnail size and leaves room for the headline block. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Cropping out the detail the headline refers to; awkward partial faces.
+
+**Source reel:** @charles.unemployed — Halftone poem poster
+(20 Dec 2026) https://www.instagram.com/reel/DhLlZLVxGcj/
+
+## 450 · Halftone fade into paper
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Fading the photo into halftone dots lets it dissolve into the paper instead of ending at a hard rectangle.
+
+**Best used on:** Posters, editorial, album art
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply a halftone fade to [photo] in [poster]: dots grow coarser toward the edges until the image dissolves into the paper layer, keeping the subject's focal area solid. Preview in print size, where halftone can moire. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Halftone over faces at coarse settings; moire when printed small.
+
+**Source reel:** @charles.unemployed — Halftone poem poster
+(20 Dec 2026) https://www.instagram.com/reel/DhLlZLVxGcj/
+
+## 451 · Poem behind the subject
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Small poem text set behind the subject rewards a second look and fills negative space with meaning.
+
+**Best used on:** Posters, book covers, editorial
+
+**Copy-paste prompt (replace [BRACKETS]):** Set a short original poem or line of text in [poster] behind the subject, small and evenly spaced, masked so the subject sits in front of the words. The poem must be yours or licensed, and readable when zoomed. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Using copyrighted lyrics/poems; text fighting the subject's silhouette.
+
+**Source reel:** @charles.unemployed — Halftone poem poster
+(20 Dec 2026) https://www.instagram.com/reel/DhLlZLVxGcj/
+
+## 452 · One giant headline word behind
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** A single huge serif word behind the subject is the poster's whole hierarchy in one move.
+
+**Best used on:** Posters, covers, campaign graphics
+
+**Copy-paste prompt (replace [BRACKETS]):** Set one giant word [WORD] in a serif across [poster] behind the subject, sized to bleed off both edges, with the subject overlapping it. Everything else on the poster stays small. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Giant word plus giant everything; word hidden so completely it reads as shapes.
+
+**Source reel:** @charles.unemployed — Halftone poem poster
+(20 Dec 2026) https://www.instagram.com/reel/DhLlZLVxGcj/
+
+## 453 · Keep the original photo in the corner
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Showing the untouched original small in a corner proves the transformation and adds a documentary feel.
+
+**Best used on:** Posters, before/after graphics, tutorials
+
+**Copy-paste prompt (replace [BRACKETS]):** Place the original unedited [photo] small in one corner of [poster] with a thin border, while the treated version carries the composition. Label it only if the contrast is not obvious. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Corner original competing with the main image; border styling from another era.
+
+**Source reel:** @charles.unemployed — Halftone poem poster
+(20 Dec 2026) https://www.instagram.com/reel/DhLlZLVxGcj/
+
+## 454 · Reposition subjects, golden-hour grade
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Moving the subjects within the frame and grading toward golden hour turns a snapshot into a composed poster.
+
+**Best used on:** Posters, photo graphics, covers
+
+**Copy-paste prompt (replace [BRACKETS]):** Reposition the subjects in [photo] for [poster] so their shapes create a deliberate negative-space form between them, then grade the whole piece toward warm golden-hour light. Keep skin/feather tones believable after the grade. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Cut-out edges showing; orange grade that destroys whites.
+
+**Source reel:** @charles.unemployed — Halftone poem poster
+(20 Dec 2026) https://www.instagram.com/reel/DhLlZLVxGcj/
+
+## 455 · Name it right: splash screen
+
+**Category:** @arshan.adili — App UI / components
+
+**What it does (plain English):** The brief branded screen shown while an app loads.
+
+**Best used on:** app launch, PWA start, loading states
+
+**Copy-paste prompt (replace [BRACKETS]):** Design the splash screen for [app]: logo mark centred on the brand background, shown only while real loading happens, handing off to content without a flash or layout jump. Never fake a delay to show it longer. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Splash screens that delay usable content; logo stretching on tall screens.
+
+**Source reel:** @arshan.adili — 12 app parts by name, part 3
+(21 Dec 2026) https://www.instagram.com/reel/DhPRz3py1Ea/
+
+## 456 · Name it right: navigation bar
+
+**Category:** @arshan.adili — App UI / components
+
+**What it does (plain English):** The top bar holding title and primary actions for the current screen.
+
+**Best used on:** app screens, mobile web headers
+
+**Copy-paste prompt (replace [BRACKETS]):** Build the navigation bar for [screen]: current title left or centred consistently, back action where needed, at most two actions on the right, all with 44px targets and visible focus. It stays fixed while content scrolls under it with a hairline separator. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Five competing icons; title truncating with no tooltip.
+
+**Source reel:** @arshan.adili — 12 app parts by name, part 3
+(21 Dec 2026) https://www.instagram.com/reel/DhPRz3py1Ea/
+
+## 457 · Name it right: lightbox
+
+**Category:** @arshan.adili — App UI / components
+
+**What it does (plain English):** A full-screen overlay that isolates one image or item for close viewing.
+
+**Best used on:** galleries, product photos, portfolios
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a lightbox to [gallery]: tapping an image opens it full-screen over a dimmed backdrop with close, prev/next, caption and keyboard support (arrows, Esc, focus trap and return). Swipe works on touch and the page behind does not scroll. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Lightbox with no keyboard exit; images larger than the viewport with no zoom/pan.
+
+**Source reel:** @arshan.adili — 12 app parts by name, part 3
+(21 Dec 2026) https://www.instagram.com/reel/DhPRz3py1Ea/
+
+## 458 · Name it right: toolbar
+
+**Category:** @arshan.adili — App UI / components
+
+**What it does (plain English):** A compact row of actions for the current context, distinct from main navigation.
+
+**Best used on:** editors, dashboards, document apps
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a toolbar to [editor/screen] grouping the contextual actions (format, share, more) with labels or tooltips, dividers between groups, and overflow into a menu when space runs out instead of shrinking targets below 44px. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Toolbar duplicating main navigation; icon-only actions nobody can name.
+
+**Source reel:** @arshan.adili — 12 app parts by name, part 3
+(21 Dec 2026) https://www.instagram.com/reel/DhPRz3py1Ea/
+
+## 459 · Name it right: disclosure arrow
+
+**Category:** @arshan.adili — App UI / components
+
+**What it does (plain English):** The small chevron signalling a row expands to reveal more.
+
+**Best used on:** settings lists, accordions, menus
+
+**Copy-paste prompt (replace [BRACKETS]):** Add disclosure arrows to expandable rows in [list]: chevron rotates when open, the whole row is the tap target, aria-expanded reflects state, and content expands smoothly without pushing focus off screen. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Chevron that looks tappable but the row is not; state shown by colour alone.
+
+**Source reel:** @arshan.adili — 12 app parts by name, part 3
+(21 Dec 2026) https://www.instagram.com/reel/DhPRz3py1Ea/
+
+## 460 · Name it right: snackbar
+
+**Category:** @arshan.adili — App UI / components
+
+**What it does (plain English):** A brief message bar at the bottom confirming an action, often with Undo.
+
+**Best used on:** apps, dashboards, form feedback
+
+**Copy-paste prompt (replace [BRACKETS]):** Replace confirmation dialogs in [app] with snackbars: short message bottom of screen, one optional action like Undo, auto-dismiss after a few seconds, pauses on hover/focus, and never covers the primary button. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Snackbars stacking; critical errors that vanish before being read.
+
+**Source reel:** @arshan.adili — 12 app parts by name, part 3
+(21 Dec 2026) https://www.instagram.com/reel/DhPRz3py1Ea/
+
+## 461 · Name it right: inline banner
+
+**Category:** @arshan.adili — App UI / components
+
+**What it does (plain English):** A persistent message inside the page flow, not floating over it.
+
+**Best used on:** dashboards, checkout, account pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Use an inline banner in [page] for persistent states (trial ending, action needed): placed in flow above the relevant content, with icon, one-line explanation, one action and a dismiss that remembers. Colour supports the message, never carries it alone. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Banners for temporary toasts; five banners stacked at once.
+
+**Source reel:** @arshan.adili — 12 app parts by name, part 3
+(21 Dec 2026) https://www.instagram.com/reel/DhPRz3py1Ea/
+
+## 462 · Name it right: coach mark
+
+**Category:** @arshan.adili — App UI / components
+
+**What it does (plain English):** A one-time hint pointing at a feature to teach it in place.
+
+**Best used on:** onboarding, new features, empty states
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a coach mark for [feature]: dim the rest, highlight the real control, one short sentence and Got it / Skip actions, shown once and never again after dismissal. It must not block the control it teaches once dismissed. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Coach-mark tours of ten steps; hints pointing at moved elements.
+
+**Source reel:** @arshan.adili — 12 app parts by name, part 3
+(21 Dec 2026) https://www.instagram.com/reel/DhPRz3py1Ea/
+
+## 463 · Name it right: grabber
+
+**Category:** @arshan.adili — App UI / components
+
+**What it does (plain English):** The small handle signalling a sheet can be dragged.
+
+**Best used on:** bottom sheets, drawers, mobile panels
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a grabber handle to [bottom sheet]: centred pill at the top, drag to resize/dismiss with snap points, and buttons as a non-drag alternative for accessibility. The sheet announces its state to screen readers. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Drag-only dismissal; grabber that looks decorative and does nothing.
+
+**Source reel:** @arshan.adili — 12 app parts by name, part 3
+(21 Dec 2026) https://www.instagram.com/reel/DhPRz3py1Ea/
+
+## 464 · Name it right: pull-down menu
+
+**Category:** @arshan.adili — App UI / components
+
+**What it does (plain English):** A menu that drops from a button to offer a short list of choices.
+
+**Best used on:** toolbars, filters, account menus
+
+**Copy-paste prompt (replace [BRACKETS]):** Build the pull-down menu for [action]: opens below its button, items with icons and shortcuts where useful, arrow-key navigation, Esc closes and returns focus, and it flips above when space below runs out. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Menus clipped by overflow containers; hover-only opening on touch.
+
+**Source reel:** @arshan.adili — 12 app parts by name, part 3
+(21 Dec 2026) https://www.instagram.com/reel/DhPRz3py1Ea/
+
+## 465 · Name it right: share sheet
+
+**Category:** @arshan.adili — App UI / components
+
+**What it does (plain English):** The system-style panel offering ways to share content.
+
+**Best used on:** apps, articles, product pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Use a share sheet for [content]: native share where available, otherwise a sheet with copy link (with copied confirmation), email and the main messaging options, showing a preview of what will be shared. Never share without the user choosing. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Custom sheets that omit copy link; sharing different content than previewed.
+
+**Source reel:** @arshan.adili — 12 app parts by name, part 3
+(21 Dec 2026) https://www.instagram.com/reel/DhPRz3py1Ea/
+
+## 466 · Name it right: scrubber
+
+**Category:** @arshan.adili — App UI / components
+
+**What it does (plain English):** The draggable handle for moving through media or a range.
+
+**Best used on:** video/audio players, sliders, timelines
+
+**Copy-paste prompt (replace [BRACKETS]):** Build the scrubber for [player]: drag handle with time preview while scrubbing, tap-to-seek on the track, keyboard arrows for fine steps, buffered range shown differently from played range, and a 44px touch area around the handle. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Tiny handle on mobile; scrubbing that fights page scroll.
+
+**Source reel:** @arshan.adili — 12 app parts by name, part 3
+(21 Dec 2026) https://www.instagram.com/reel/DhPRz3py1Ea/
+
+## 467 · Glass tab bar blurs scrolling content
+
+**Category:** @arshan.adili — Glass Menus
+
+**What it does (plain English):** A translucent tab bar that blurs content passing underneath feels native and keeps context visible.
+
+**Best used on:** App tab bars, mobile web nav
+
+**Copy-paste prompt (replace [BRACKETS]):** Make the tab bar in [app] glass: translucent background with backdrop blur and a hairline top border, so content visibly blurs as it scrolls underneath. Selected tab stays unmistakable, and a solid fallback applies where backdrop-filter is unsupported or contrast would fail. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Blur so weak text underneath fights tab labels; no fallback on older browsers.
+
+**Source reel:** @arshan.adili — Three more glass effects
+(21 Dec 2026) https://www.instagram.com/reel/DhOY4YFSXXt/
+
+## 468 · Glass sheet over the map
+
+**Category:** @arshan.adili — Glass Menus
+
+**What it does (plain English):** A bottom sheet with a blurred map showing through keeps place context while reading details.
+
+**Best used on:** Maps, location apps, delivery tracking
+
+**Copy-paste prompt (replace [BRACKETS]):** Build the detail sheet in [map app] as glass over the map: backdrop blur, rounded top corners, grabber handle, snap points for peek/half/full, and text contrast checked against the busiest map area. Dragging never loses the selected pin. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Sheet text unreadable over dense map labels; sheet covering the pin it describes.
+
+**Source reel:** @arshan.adili — Three more glass effects
+(21 Dec 2026) https://www.instagram.com/reel/DhOY4YFSXXt/
+
+## 469 · Glass notification banner
+
+**Category:** @arshan.adili — Glass Menus
+
+**What it does (plain English):** A notification banner made of glass floats over content without feeling like a solid block.
+
+**Best used on:** App notifications, in-app alerts
+
+**Copy-paste prompt (replace [BRACKETS]):** Style the notification banner in [app] as glass: translucent blurred surface, icon, one-line message, swipe or tap to dismiss, auto-expire for non-critical notices, and solid-background fallback for reduced transparency settings. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Glass banner over bright photos with white text; notices that never expire.
+
+**Source reel:** @arshan.adili — Three more glass effects
+(21 Dec 2026) https://www.instagram.com/reel/DhOY4YFSXXt/
+
+## 470 · One number biggest
+
+**Category:** @arshan.adili — Dashboards
+
+**What it does (plain English):** A dashboard unslops when the single number that matters is the largest thing on screen.
+
+**Best used on:** Dashboards, admin panels, reports
+
+**Copy-paste prompt (replace [BRACKETS]):** Redesign [dashboard] so the one number that matters ([metric]) is by far the largest element, with its label and period beside it. Everything else is visibly subordinate. Use real data only; never invent the number. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Four equal hero numbers; biggest number being a vanity metric.
+
+**Source reel:** @arshan.adili — Unslopping a dashboard in five fixes
+(21 Dec 2026) https://www.instagram.com/reel/DhNj0jnyR0Z/
+
+## 471 · Shrink the secondary stats
+
+**Category:** @arshan.adili — Dashboards
+
+**What it does (plain English):** Supporting stats should whisper: smaller, grouped, and out of the hero number's way.
+
+**Best used on:** Dashboards, overview pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Shrink secondary stats in [dashboard] into one quiet row or group under the hero number: smaller type, muted labels, tabular figures, no individual cards competing for attention. Keep units and periods explicit. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Secondary stats in five coloured cards; numbers without periods.
+
+**Source reel:** @arshan.adili — Unslopping a dashboard in five fixes
+(21 Dec 2026) https://www.instagram.com/reel/DhNj0jnyR0Z/
+
+## 472 · Group activity by day
+
+**Category:** @arshan.adili — Dashboards
+
+**What it does (plain English):** Recent activity reads instantly when grouped under Today / Yesterday headings.
+
+**Best used on:** Dashboards, activity feeds, inboxes
+
+**Copy-paste prompt (replace [BRACKETS]):** Group the activity list in [dashboard] by day with sticky day headings (Today, Yesterday, date), each row showing who, what and amount/status right-aligned in tabular figures. Empty days do not appear. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** One endless undated list; amounts misaligned and unscannable.
+
+**Source reel:** @arshan.adili — Unslopping a dashboard in five fixes
+(21 Dec 2026) https://www.instagram.com/reel/DhNj0jnyR0Z/
+
+## 473 · Drop the welcome banner
+
+**Category:** @arshan.adili — Dashboards
+
+**What it does (plain English):** 'Welcome back' banners waste the best screen space; real content or imagery earns it instead.
+
+**Best used on:** Dashboards, home screens, portals
+
+**Copy-paste prompt (replace [BRACKETS]):** Remove the welcome banner from [dashboard] and give the space to the hero metric, urgent actions or one relevant image. Greeting, if kept, becomes one small line in the header. Nothing decorative pushes real work below the fold. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Replacing one banner with a bigger decorative banner.
+
+**Source reel:** @arshan.adili — Unslopping a dashboard in five fixes
+(21 Dec 2026) https://www.instagram.com/reel/DhNj0jnyR0Z/
+
+## 474 · Label the chart clearly
+
+**Category:** @arshan.adili — Dashboards
+
+**What it does (plain English):** A chart with labelled axes, units and period needs no legend-hunting.
+
+**Best used on:** Dashboards, reports, analytics
+
+**Copy-paste prompt (replace [BRACKETS]):** Label the chart in [dashboard] directly: title stating the metric, axis units, time period, and values on hover/tap with keyboard-accessible data table alternative. Direct-label series instead of a distant legend where possible. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Unlabelled axes; colour-only series identification.
+
+**Source reel:** @arshan.adili — Unslopping a dashboard in five fixes
+(21 Dec 2026) https://www.instagram.com/reel/DhNj0jnyR0Z/
