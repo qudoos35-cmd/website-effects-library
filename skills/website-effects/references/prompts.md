@@ -1,4 +1,4 @@
-# Website Effects Prompt Library — 474 techniques
+# Website Effects Prompt Library — 536 techniques
 
 Copy any prompt into your AI builder (Claude, Cursor, v0...). Techniques researched from Instagram Reels by @theecommguy, @charles.unemployed and @arshan.adili; summaries and prompts written for this library.
 
@@ -7111,3 +7111,933 @@ Copy any prompt into your AI builder (Claude, Cursor, v0...). Techniques researc
 
 **Source reel:** @arshan.adili — Unslopping a dashboard in five fixes
 (21 Dec 2026) https://www.instagram.com/reel/DhNj0jnyR0Z/
+
+## 475 · Prefetch on hover
+
+**Category:** @theecommguy — Loading states
+
+**What it does (plain English):** Start loading the next page when the cursor hovers a link, so the click feels instant.
+
+**Best used on:** Product grids, nav links, cards
+
+**Copy-paste prompt (replace [BRACKETS]):** Prefetch [linked page/data] on hover/focus intent (short delay, cancel if the pointer leaves), only for likely next pages and never on save-data or slow connections. The click then opens with content already there; show no spinner for prefetched pages. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Prefetching everything wastes data and server load.
+
+**Source reel:** @theecommguy — Loading states
+(22 Dec 2026) https://www.instagram.com/reel/DhROXkSNxSZ/
+
+## 476 · Optimistic UI update
+
+**Category:** @theecommguy — Loading states
+
+**What it does (plain English):** Show the result immediately (cart count, like, saved) and let the server confirm behind the scenes.
+
+**Best used on:** Add to cart, likes, toggles, saves
+
+**Copy-paste prompt (replace [BRACKETS]):** Make [action] optimistic in [component]: update the UI instantly, send the request in the background, and quietly roll back with a clear message if it fails. Prevent double-submits and keep the final server state as truth. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** No rollback plan leaves the UI lying after a failure.
+
+**Source reel:** @theecommguy — Loading states
+(22 Dec 2026) https://www.instagram.com/reel/DhROXkSNxSZ/
+
+## 477 · Blur-up images
+
+**Category:** @theecommguy — Loading states
+
+**What it does (plain English):** Photos start as a soft blurred placeholder and sharpen in, never a blank box.
+
+**Best used on:** Product photos, hero images, galleries
+
+**Copy-paste prompt (replace [BRACKETS]):** Load [images] blur-up: tiny blurred placeholder in the exact final aspect ratio, then cross-fade to the sharp image when decoded. Reserve dimensions so nothing shifts, lazy-load below the fold, and keep alt text present from the start. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A placeholder with the wrong aspect ratio still causes jump.
+
+**Source reel:** @theecommguy — Loading states
+(22 Dec 2026) https://www.instagram.com/reel/DhROXkSNxSZ/
+
+## 478 · Reserved space
+
+**Category:** @theecommguy — Loading states
+
+**What it does (plain English):** Every element has its spot saved before it loads, so the page never jumps.
+
+**Best used on:** Cards, banners, embeds, prices
+
+**Copy-paste prompt (replace [BRACKETS]):** Reserve space for [late-loading element] with fixed aspect-ratio/min-height matching the final content, including buttons and price rows. Test with slow 4G throttling: nothing below may move when it arrives. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Reserving too much leaves a permanent hole if it fails.
+
+**Source reel:** @theecommguy — Loading states
+(22 Dec 2026) https://www.instagram.com/reel/DhROXkSNxSZ/
+
+## 479 · No white flash between pages
+
+**Category:** @theecommguy — Loading states
+
+**What it does (plain English):** Pages cross-fade instead of flashing a blank white screen in between.
+
+**Best used on:** Multi-page sites, page transitions
+
+**Copy-paste prompt (replace [BRACKETS]):** Remove the white flash between [pages]: keep the current page visible until the next is ready, then a short 200-300ms cross-fade (View Transitions where supported, instant fallback). Background colour must match the theme so dark pages never flash white. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Holding the old page too long feels like a frozen click.
+
+**Source reel:** @theecommguy — Loading states
+(22 Dec 2026) https://www.instagram.com/reel/DhROXkSNxSZ/
+
+## 480 · Streaming results
+
+**Category:** @theecommguy — Loading states
+
+**What it does (plain English):** Search results appear one by one as they are found, not after the slowest one.
+
+**Best used on:** Search, filters, AI answers
+
+**Copy-paste prompt (replace [BRACKETS]):** Stream [results] into [list] as each arrives, with a live count ('3 found so far') and stable ordering once shown. Announce completion politely for screen readers and keep already-shown items clickable while more load. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Items reshuffling as new ones arrive makes clicking impossible.
+
+**Source reel:** @theecommguy — Loading states
+(22 Dec 2026) https://www.instagram.com/reel/DhROXkSNxSZ/
+
+## 481 · Honest progress
+
+**Category:** @theecommguy — Loading states
+
+**What it does (plain English):** A real percentage with named stages, so people know how much is left.
+
+**Best used on:** Uploads, exports, imports, checkout steps
+
+**Copy-paste prompt (replace [BRACKETS]):** Show honest progress for [long task]: real percentage from actual bytes/steps, named stages (Uploading, Processing, Done), and an estimate only if it is reliable. Never fake a bar that stalls at 90%. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A fake percentage that jumps backwards destroys trust.
+
+**Source reel:** @theecommguy — Loading states
+(22 Dec 2026) https://www.instagram.com/reel/DhROXkSNxSZ/
+
+## 482 · Preload the next batch
+
+**Category:** @theecommguy — Loading states
+
+**What it does (plain English):** Fetch the next set of products before the user reaches the bottom; scroll never stops.
+
+**Best used on:** Infinite scroll, product grids, feeds
+
+**Copy-paste prompt (replace [BRACKETS]):** Preload the next batch for [grid/feed] when the user is about one screen from the end, append without moving scroll position, and keep a reachable footer/end state. Pause preloading on save-data and cap total loaded items on low-memory phones. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Endless preload with no footer traps users from contact links.
+
+**Source reel:** @theecommguy — Loading states
+(22 Dec 2026) https://www.instagram.com/reel/DhROXkSNxSZ/
+
+## 483 · Auto-retry countdown
+
+**Category:** @theecommguy — Loading states
+
+**What it does (plain English):** When the connection drops, the site reconnects itself with a visible countdown.
+
+**Best used on:** Live data, dashboards, checkout
+
+**Copy-paste prompt (replace [BRACKETS]):** Handle connection loss in [component]: show a calm 'Reconnecting in 3…' countdown, retry automatically with backoff, preserve anything the user typed, and confirm 'Back online' briefly. Never lose a form to a dropped connection. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Retry storms hammering the server every second.
+
+**Source reel:** @theecommguy — Loading states
+(22 Dec 2026) https://www.instagram.com/reel/DhROXkSNxSZ/
+
+## 484 · Leave and get notified
+
+**Category:** @theecommguy — Loading states
+
+**What it does (plain English):** Start a long export, keep working, get pinged when it is ready.
+
+**Best used on:** Exports, reports, video processing
+
+**Copy-paste prompt (replace [BRACKETS]):** Make [long task] run in the background: user can leave the page, progress lives in a small persistent indicator, and completion sends an in-app (and optional email) notification with a download link that expires safely. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A download link with no expiry or auth leaks private data.
+
+**Source reel:** @theecommguy — Loading states
+(22 Dec 2026) https://www.instagram.com/reel/DhROXkSNxSZ/
+
+## 485 · Claim official directory listings
+
+**Category:** @theecommguy — SEO / Trust
+
+**What it does (plain English):** A listing in an official database is a high-trust signal search and AI answers can pull from.
+
+**Best used on:** Business SEO, trust signals
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit [business] for official/trusted directory listings it qualifies for (for US entities, SAM.gov entity registration was the example; check eligibility first and never register a business that does not qualify). List only accurate details and keep name, address and phone identical everywhere. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Registering where you are not eligible, or expecting a ranking guarantee.
+
+**Source reel:** @theecommguy — Free .gov backlink via SAM.gov
+(15 Nov 2026) https://www.instagram.com/reel/DfxURC0iaqo/
+
+## 486 · One consistent business identity
+
+**Category:** @theecommguy — SEO / Trust
+
+**What it does (plain English):** The same name, address and phone on every listing stops search engines doubting which is real.
+
+**Best used on:** Local SEO, listings, footer
+
+**Copy-paste prompt (replace [BRACKETS]):** Make [business] identity consistent: one exact legal/trading name, address format and phone number across site footer, contact page, maps and directories. Fix duplicates and old addresses, then re-check quarterly. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Slight variations everywhere look like different businesses.
+
+**Source reel:** @theecommguy — Free .gov backlink via SAM.gov
+(15 Nov 2026) https://www.instagram.com/reel/DfxURC0iaqo/
+
+## 487 · Verify before you claim
+
+**Category:** @theecommguy — SEO / Trust
+
+**What it does (plain English):** Eligibility and identity checks come before any official registration.
+
+**Best used on:** Registrations, verifications
+
+**Copy-paste prompt (replace [BRACKETS]):** Before claiming [official listing/verification] for [business], verify eligibility, who is authorised to register, and what public data will show. Prepare documents first, use only the official site, and record renewal dates so the listing never lapses silently. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Paying a lookalike site for a free registration.
+
+**Source reel:** @theecommguy — Free .gov backlink via SAM.gov
+(15 Nov 2026) https://www.instagram.com/reel/DfxURC0iaqo/
+
+## 488 · Connect real search data
+
+**Category:** @theecommguy — SEO / Analytics
+
+**What it does (plain English):** Diagnose traffic with actual clicks and rankings, not guesses.
+
+**Best used on:** SEO audits, AI assistants
+
+**Copy-paste prompt (replace [BRACKETS]):** Connect [AI assistant/report] to real Search Console data for [site] through an authorised connector, read-only. Start every diagnosis from actual clicks, impressions and positions by page and query; state the date range and never invent figures the data does not show. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Giving an unknown connector write access to your accounts.
+
+**Source reel:** @theecommguy — Diagnose a traffic drop with Search Console data
+(13 Nov 2026) https://www.instagram.com/reel/Dfsjq_div1a/
+
+## 489 · Almost on page one
+
+**Category:** @theecommguy — SEO / Analytics
+
+**What it does (plain English):** Pages ranking #11-13 are the cheapest wins: small fixes push them onto page one.
+
+**Best used on:** SEO quick wins
+
+**Copy-paste prompt (replace [BRACKETS]):** Find [site] pages ranking positions 8-20 for queries with real impressions, then improve exactly those: sharper title, answer the query in the first screen, internal links from strong pages. Re-measure after 2-4 weeks before changing again. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Chasing new keywords while page-two pages sit unfixed.
+
+**Source reel:** @theecommguy — Diagnose a traffic drop with Search Console data
+(13 Nov 2026) https://www.instagram.com/reel/Dfsjq_div1a/
+
+## 490 · Losing-traffic pages
+
+**Category:** @theecommguy — SEO / Analytics
+
+**What it does (plain English):** Pages whose clicks are sliding need refresh before they fall further.
+
+**Best used on:** Content refresh
+
+**Copy-paste prompt (replace [BRACKETS]):** List [site] pages with the biggest click drops versus the previous period, check intent still matches the query, refresh facts/examples/date, and merge or redirect pages that no longer earn their place. Keep URLs stable where possible. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Rewriting everything at once so nothing can be measured.
+
+**Source reel:** @theecommguy — Diagnose a traffic drop with Search Console data
+(13 Nov 2026) https://www.instagram.com/reel/Dfsjq_div1a/
+
+## 491 · Two pages, one keyword
+
+**Category:** @theecommguy — SEO / Analytics
+
+**What it does (plain English):** Two of your own pages competing for one query split the ranking between them.
+
+**Best used on:** Keyword cannibalisation
+
+**Copy-paste prompt (replace [BRACKETS]):** Find query cannibalisation on [site]: queries where two pages both rank. Pick the stronger page as the target, merge the useful content into it, redirect or retarget the other, and point internal links at the winner. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Deleting the weaker page without a redirect loses its links.
+
+**Source reel:** @theecommguy — Diagnose a traffic drop with Search Console data
+(13 Nov 2026) https://www.instagram.com/reel/Dfsjq_div1a/
+
+## 492 · A short fix list
+
+**Category:** @theecommguy — SEO / Analytics
+
+**What it does (plain English):** Turn data into a checked list: rewrite titles, merge twins, refresh old posts.
+
+**Best used on:** SEO action plans
+
+**Copy-paste prompt (replace [BRACKETS]):** Turn the [site] search-data findings into a short fix list ordered by expected gain: each item names the page, the change, and how success will be measured. Five checked-off fixes beat a 50-item report nobody does. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A long report with no order, owner or measurement.
+
+**Source reel:** @theecommguy — Diagnose a traffic drop with Search Console data
+(13 Nov 2026) https://www.instagram.com/reel/Dfsjq_div1a/
+
+## 493 · Crop to fill the frame
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Crop in until the subject fills most of the poster; empty margin is wasted impact.
+
+**Best used on:** Posters, hero images, covers
+
+**Copy-paste prompt (replace [BRACKETS]):** Crop [subject photo] so it fills most of [poster/hero], keeping the focal point off-centre with room for the title. Check the crop at phone size: subject recognisable in one glance, nothing important clipped. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Cropping so tight the subject becomes unrecognisable.
+
+**Source reel:** @charles.unemployed — Fluted glass poster
+(22 Dec 2026) https://www.instagram.com/reel/DhQo62AxUX4/
+
+## 494 · Grade the background deeper
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Push the background colour deeper so the subject and title separate cleanly.
+
+**Best used on:** Posters, product shots
+
+**Copy-paste prompt (replace [BRACKETS]):** Colour-grade [image] by deepening the background (e.g. toward deep teal) while keeping the subject natural. Keep skin/product colours believable and check title contrast on the graded result, not the original. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Grading everything, including the subject, into mud.
+
+**Source reel:** @charles.unemployed — Fluted glass poster
+(22 Dec 2026) https://www.instagram.com/reel/DhQo62AxUX4/
+
+## 495 · Thin serif giant title
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** One huge thin-serif word at the bottom anchors the whole poster.
+
+**Best used on:** Posters, editorial heroes
+
+**Copy-paste prompt (replace [BRACKETS]):** Set [title] as one giant thin-serif word anchored to the bottom of [poster], tight letter-spacing, sized to bleed near both edges. Keep it above any photo effect layer so it stays perfectly sharp. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A bold heavy font fighting a delicate photo.
+
+**Source reel:** @charles.unemployed — Fluted glass poster
+(22 Dec 2026) https://www.instagram.com/reel/DhQo62AxUX4/
+
+## 496 · Tiny corner text + number
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Small descriptive text and a number in the corners make it feel like a series.
+
+**Best used on:** Posters, series, portfolios
+
+**Copy-paste prompt (replace [BRACKETS]):** Add tiny corner details to [poster]: a one-line factual caption, the subject's proper/Latin name where relevant, and an edition number (01). Align them to the same margins as the title; keep them readable but quiet. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Invented facts in the small print.
+
+**Source reel:** @charles.unemployed — Fluted glass poster
+(22 Dec 2026) https://www.instagram.com/reel/DhQo62AxUX4/
+
+## 497 · Fluted glass over photo, not text
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Ribbed glass breaks the photo into strips like tiny lenses; text on top stays sharp.
+
+**Best used on:** Posters, hero sections, cards
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply a fluted/reeded glass effect over [photo] in [poster/hero]: vertical ribs that slice the image into offset strips while the subject stays recognisable, with the title and text layered above the glass, untouched. Provide a plain-photo fallback and never put body text under the ribs. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Putting readable text under the glass effect.
+
+**Source reel:** @charles.unemployed — Fluted glass poster
+(22 Dec 2026) https://www.instagram.com/reel/DhQo62AxUX4/
+
+## 498 · Darken everything but the sky
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Select the sky, darken the rest into silhouette, and the scene turns cinematic.
+
+**Best used on:** Posters, travel heroes
+
+**Copy-paste prompt (replace [BRACKETS]):** For [photo/poster], mask the sky and darken everything else toward silhouette, keeping one readable subject shape. Feather the mask edge so no halo shows, and keep the darkest area where the title will sit. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A hard mask edge glowing around the subject.
+
+**Source reel:** @charles.unemployed — Magic hour gradient-map poster
+(20 Dec 2026) https://www.instagram.com/reel/DhLlTFZRBPK/
+
+## 499 · Low sun + haze
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** A sun sitting on the horizon with haze sells golden hour instantly.
+
+**Best used on:** Posters, hero images
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a low sun on the horizon of [image] with soft haze/bloom around it, matched to the scene's light direction. Keep it subtle enough that foreground silhouettes stay readable. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A sun pasted where shadows say otherwise.
+
+**Source reel:** @charles.unemployed — Magic hour gradient-map poster
+(20 Dec 2026) https://www.instagram.com/reel/DhLlTFZRBPK/
+
+## 500 · Motion blur on the foreground
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Blur only the foreground (grass, crowd, street) for depth and movement.
+
+**Best used on:** Posters, editorial images
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply directional motion blur to the foreground layer of [image] only, keeping the subject and sky sharp. Blur direction must match the implied movement; check edges for smearing into the subject. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Blurring the whole image and calling it depth.
+
+**Source reel:** @charles.unemployed — Magic hour gradient-map poster
+(20 Dec 2026) https://www.instagram.com/reel/DhLlTFZRBPK/
+
+## 501 · Title repeated vertically
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** The huge title again, small and vertical along the subject, adds editorial tension.
+
+**Best used on:** Posters, covers, heroes
+
+**Copy-paste prompt (replace [BRACKETS]):** Repeat [title] vertically in small type along [subject/edge] of [poster], in a second language only if it is accurate and appropriate. Keep it clear of faces and align it to the subject's line. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Decorative foreign text that is wrong or meaningless.
+
+**Source reel:** @charles.unemployed — Magic hour gradient-map poster
+(20 Dec 2026) https://www.instagram.com/reel/DhLlTFZRBPK/
+
+## 502 · Black-to-gold gradient map
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Map shadows to black and highlights to gold for instant sunset light.
+
+**Best used on:** Posters, photo grading
+
+**Copy-paste prompt (replace [BRACKETS]):** Finish [image] with a gradient map from black through deep red to gold, so shadows stay black and highlights glow warm. Protect skin tones and check the result is not clipping to flat orange. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Mapping so hard every photo becomes the same sunset.
+
+**Source reel:** @charles.unemployed — Magic hour gradient-map poster
+(20 Dec 2026) https://www.instagram.com/reel/DhLlTFZRBPK/
+
+## 503 · Strip colour from an etching
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Remove colour from a vintage etching and the line work becomes the design.
+
+**Best used on:** Posters, botanical/editorial design
+
+**Copy-paste prompt (replace [BRACKETS]):** Start [poster] from a public-domain etching (verify licence and credit the artist): strip colour from leaves first, then flowers, until only line work remains. Keep the original file untouched as the control. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Using a copyrighted illustration because it looks old.
+
+**Source reel:** @charles.unemployed — Botanical etching foil poster
+(19 Dec 2026) https://www.instagram.com/reel/DhI2o8OR0NJ/
+
+## 504 · Deepen the cross-hatching
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Stronger hatching turns a faded etching into bold black-and-white art.
+
+**Best used on:** Posters, print design
+
+**Copy-paste prompt (replace [BRACKETS]):** Deepen the cross-hatching in [etching/poster] with contrast/curves until lines read at poster distance, without filling in fine detail. Proof at final size: lines must not merge into blobs. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Crushing detail into solid black patches.
+
+**Source reel:** @charles.unemployed — Botanical etching foil poster
+(19 Dec 2026) https://www.instagram.com/reel/DhI2o8OR0NJ/
+
+## 505 · Serif type with attribution
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Elegant serif title plus artist/date attribution makes it feel museum-grade.
+
+**Best used on:** Posters, editorial
+
+**Copy-paste prompt (replace [BRACKETS]):** Set [poster] type in a refined serif: title, artist name and date as attribution, and two or three lines of real descriptive text. Align to a strict margin grid and credit the source image honestly. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Fake attribution or invented dates.
+
+**Source reel:** @charles.unemployed — Botanical etching foil poster
+(19 Dec 2026) https://www.instagram.com/reel/DhI2o8OR0NJ/
+
+## 506 · Holographic foil on black
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Print the line art in holographic foil over black and it shifts as light moves.
+
+**Best used on:** Posters, premium cards, heroes
+
+**Copy-paste prompt (replace [BRACKETS]):** Render [line art] as holographic foil over a black background in [poster/hero]: iridescent gradient clipped to the lines, brightest where light would catch. On screen, animate the sheen only on hover/tilt and keep a static version for reduced motion. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Foil over busy colour, where it turns to noise.
+
+**Source reel:** @charles.unemployed — Botanical etching foil poster
+(19 Dec 2026) https://www.instagram.com/reel/DhI2o8OR0NJ/
+
+## 507 · Shimmer that follows light
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** A moving shimmer across foil/line art rewards tilting the phone.
+
+**Best used on:** Posters, product cards
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a light-following shimmer to [foil/metallic element]: highlight position tracks pointer or device tilt, clipped to the artwork, easing back when idle. Cap the effect so text stays readable and disable it with reduced motion. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Constant shimmer animation distracting from content.
+
+**Source reel:** @charles.unemployed — Botanical etching foil poster
+(19 Dec 2026) https://www.instagram.com/reel/DhI2o8OR0NJ/
+
+## 508 · Foreground blur
+
+**Category:** @charles.unemployed — Visual Design
+
+**What it does (plain English):** Something close to the lens loses focus and frames the sharp subject.
+
+**Best used on:** Hero photos, product shots
+
+**Copy-paste prompt (replace [BRACKETS]):** Use foreground blur in [photo/hero]: an out-of-focus element close to camera frames the sharp subject and adds depth. Keep the blurred shape away from faces/text and ensure the subject is the first thing read. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Blurred foreground covering the product.
+
+**Source reel:** @charles.unemployed — Eight blur effects by name
+(18 Dec 2026) https://www.instagram.com/reel/DhGbWxJxRZu/
+
+## 509 · Background blur
+
+**Category:** @charles.unemployed — Visual Design
+
+**What it does (plain English):** Subject sharp, everything behind soft: instant focus on what matters.
+
+**Best used on:** Portraits, product cards
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply background blur to [image]: subject tack-sharp, background softened enough to remove distractions but keep place recognisable. Mask carefully around hair/edges and keep a sharp original for detail views. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Halo edges from a sloppy mask.
+
+**Source reel:** @charles.unemployed — Eight blur effects by name
+(18 Dec 2026) https://www.instagram.com/reel/DhGbWxJxRZu/
+
+## 510 · Full-frame defocus
+
+**Category:** @charles.unemployed — Visual Design
+
+**What it does (plain English):** Nothing in focus, only shapes and colour: a pure mood background.
+
+**Best used on:** Section backgrounds, transitions
+
+**Copy-paste prompt (replace [BRACKETS]):** Use full-frame defocus for [background]: the whole image soft, only shapes and colour readable, with text contrast checked on top. Never use it where the image carries information users need. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Defocused background behind small body text.
+
+**Source reel:** @charles.unemployed — Eight blur effects by name
+(18 Dec 2026) https://www.instagram.com/reel/DhGbWxJxRZu/
+
+## 511 · Bokeh discs
+
+**Category:** @charles.unemployed — Visual Design
+
+**What it does (plain English):** Out-of-focus lights become soft discs; name it when you ask for it.
+
+**Best used on:** Night heroes, festive sections
+
+**Copy-paste prompt (replace [BRACKETS]):** Add bokeh to [night/festive image]: out-of-focus point lights rendered as soft discs of varied size, brighter away from the subject. Keep discs out of text areas and avoid fake bokeh over daylight scenes. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Uniform polka dots that look pasted on.
+
+**Source reel:** @charles.unemployed — Eight blur effects by name
+(18 Dec 2026) https://www.instagram.com/reel/DhGbWxJxRZu/
+
+## 512 · Tilt-shift miniature
+
+**Category:** @charles.unemployed — Visual Design
+
+**What it does (plain English):** One thin strip in focus makes a real scene look like a miniature set.
+
+**Best used on:** City/place imagery, playful heroes
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply tilt-shift to [scene photo]: a thin horizontal focus strip through the subject, blur increasing above and below, slight saturation lift. Best on high-angle scenes; keep any text outside the blurred zones. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Tilt-shift on a portrait, where it just looks broken.
+
+**Source reel:** @charles.unemployed — Eight blur effects by name
+(18 Dec 2026) https://www.instagram.com/reel/DhGbWxJxRZu/
+
+## 513 · Directional motion blur
+
+**Category:** @charles.unemployed — Visual Design
+
+**What it does (plain English):** Details stretch in one direction when the camera moves during the shot.
+
+**Best used on:** Action heroes, transitions
+
+**Copy-paste prompt (replace [BRACKETS]):** Add directional motion blur to [image/transition]: streaks along one consistent direction implying speed, subject core still readable. Match direction to layout movement and provide a sharp static fallback. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Blur direction fighting the scroll/reading direction.
+
+**Source reel:** @charles.unemployed — Eight blur effects by name
+(18 Dec 2026) https://www.instagram.com/reel/DhGbWxJxRZu/
+
+## 514 · Rotational motion blur
+
+**Category:** @charles.unemployed — Visual Design
+
+**What it does (plain English):** A twisting camera makes curved streaks around a centre point.
+
+**Best used on:** Posters, music/event visuals
+
+**Copy-paste prompt (replace [BRACKETS]):** Use rotational motion blur in [visual]: curved streaks sweeping around a clear centre, centre subject comparatively stable. Keep it to posters/heroes, never behind body text, and respect reduced motion if animated. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Centring the swirl on a face.
+
+**Source reel:** @charles.unemployed — Eight blur effects by name
+(18 Dec 2026) https://www.instagram.com/reel/DhGbWxJxRZu/
+
+## 515 · Zoom blur
+
+**Category:** @charles.unemployed — Visual Design
+
+**What it does (plain English):** Zooming during the shot streaks everything out from one point.
+
+**Best used on:** Heroes, video posters, transitions
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply zoom blur to [image]: streaks radiating from one focal point, centre sharp, edges stretched. Use for energy/dizziness in a hero or transition frame, with the plain image as the reduced-motion/static version. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Zoom blur on product detail users must inspect.
+
+**Source reel:** @charles.unemployed — Eight blur effects by name
+(18 Dec 2026) https://www.instagram.com/reel/DhGbWxJxRZu/
+
+## 516 · Huge heavy-serif headline
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** One enormous headline turns a screenshot into a poster.
+
+**Best used on:** Ad creatives, social posts, heroes
+
+**Copy-paste prompt (replace [BRACKETS]):** Turn [screenshot/photo] into a poster/ad: one huge heavy-serif headline (2-3 words) at the top, readable at thumbnail size. The headline must say the benefit or the moment, not the app name. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Headline so long it shrinks to unreadable.
+
+**Source reel:** @arshan.adili — Screenshot to poster in five steps
+(22 Dec 2026) https://www.instagram.com/reel/DhRsvMQuEE4/
+
+## 517 · Phone cutout over the headline
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** Cut out the phone/product and overlap the headline for depth.
+
+**Best used on:** App ads, product posts
+
+**Copy-paste prompt (replace [BRACKETS]):** Cut out [phone/product] cleanly and overlap it over the headline in [creative], breaking the text plane for depth. Keep the screen content real and legible, shadow soft and consistent. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Fake screen content that misrepresents the app.
+
+**Source reel:** @arshan.adili — Screenshot to poster in five steps
+(22 Dec 2026) https://www.instagram.com/reel/DhRsvMQuEE4/
+
+## 518 · One bold colour block
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** A single bold background colour makes the creative stop the scroll.
+
+**Best used on:** Ad creatives, posters
+
+**Copy-paste prompt (replace [BRACKETS]):** Put [creative] on one bold flat colour block chosen for contrast with the product, no gradients or patterns competing. Check the headline and product both pass contrast on that colour at phone size. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Three colours fighting for attention.
+
+**Source reel:** @arshan.adili — Screenshot to poster in five steps
+(22 Dec 2026) https://www.instagram.com/reel/DhRsvMQuEE4/
+
+## 519 · Tiny text in the corners
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** Issue number, edition and one-line descriptor in the corners = printed feel.
+
+**Best used on:** Posters, ad creatives
+
+**Copy-paste prompt (replace [BRACKETS]):** Add tiny corner text to [poster/ad]: product name, one-line descriptor, edition/issue number and price or 'Free' only if true. Align to margins, keep it factual, and let it stay quiet next to the headline. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Tiny text making claims the product cannot back.
+
+**Source reel:** @arshan.adili — Screenshot to poster in five steps
+(22 Dec 2026) https://www.instagram.com/reel/DhRsvMQuEE4/
+
+## 520 · Halftone print finish
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** A halftone texture makes a digital creative look printed.
+
+**Best used on:** Posters, ad creatives
+
+**Copy-paste prompt (replace [BRACKETS]):** Finish [creative] with a halftone print texture over photo/colour areas, dots fine enough not to dirty text. Compare at feed size: it should read as print texture, not dirt, and keep a clean version for small placements. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Halftone over small text until it is unreadable.
+
+**Source reel:** @arshan.adili — Screenshot to poster in five steps
+(22 Dec 2026) https://www.instagram.com/reel/DhRsvMQuEE4/
+
+## 521 · Start from your own problem
+
+**Category:** @arshan.adili — Launch / Conversion
+
+**What it does (plain English):** Build for a problem you personally have; you are user zero.
+
+**Best used on:** App/product launches
+
+**Copy-paste prompt (replace [BRACKETS]):** Define [product] from one problem you personally have, written in one sentence with how often it happens. If you would not use it weekly yourself, pick a different problem before building anything. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Building for an imagined user with no real pain.
+
+**Source reel:** @arshan.adili — Launch your first app in seven steps
+(21 Dec 2026) https://www.instagram.com/reel/DhPFFq4yf5J/
+
+## 522 · Find five more people
+
+**Category:** @arshan.adili — Launch / Conversion
+
+**What it does (plain English):** Five real people with the same problem beats a survey of strangers.
+
+**Best used on:** Validation
+
+**Copy-paste prompt (replace [BRACKETS]):** Find five real people who share [problem], talk to each, and note their exact words and current workaround. Build only what those five confirm; keep them as your first testers. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Friends being polite instead of honest.
+
+**Source reel:** @arshan.adili — Launch your first app in seven steps
+(21 Dec 2026) https://www.instagram.com/reel/DhPFFq4yf5J/
+
+## 523 · Smallest version, one screen
+
+**Category:** @arshan.adili — Launch / Conversion
+
+**What it does (plain English):** The first version does one job on one screen.
+
+**Best used on:** MVPs, prototypes
+
+**Copy-paste prompt (replace [BRACKETS]):** Cut [product] to the smallest version that solves the core problem on one screen: one input, one useful output. Everything else goes on a later list, not in v1. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A 'small' v1 with accounts, settings and themes.
+
+**Source reel:** @arshan.adili — Launch your first app in seven steps
+(21 Dec 2026) https://www.instagram.com/reel/DhPFFq4yf5J/
+
+## 524 · TestFlight before launch
+
+**Category:** @arshan.adili — Launch / Conversion
+
+**What it does (plain English):** Put the rough version in testers' hands before the store does.
+
+**Best used on:** App launches
+
+**Copy-paste prompt (replace [BRACKETS]):** Ship [app] to your five testers via TestFlight/closed testing first, watch them use it without instructions, and fix every place they hesitate before public release. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Explaining the app while they test, hiding the confusion.
+
+**Source reel:** @arshan.adili — Launch your first app in seven steps
+(21 Dec 2026) https://www.instagram.com/reel/DhPFFq4yf5J/
+
+## 525 · Feedback, fix, then store
+
+**Category:** @arshan.adili — Launch / Conversion
+
+**What it does (plain English):** Real feedback fixes first; store submission after.
+
+**Best used on:** App launches
+
+**Copy-paste prompt (replace [BRACKETS]):** Take tester feedback on [app], fix the top confusions, then submit to the store with screenshots showing the one core job. Keep a changelog testers can see so they feel heard. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Submitting first and learning from 1-star reviews.
+
+**Source reel:** @arshan.adili — Launch your first app in seven steps
+(21 Dec 2026) https://www.instagram.com/reel/DhPFFq4yf5J/
+
+## 526 · A video a day
+
+**Category:** @arshan.adili — Launch / Conversion
+
+**What it does (plain English):** Post one short video about it every day; consistency compounds.
+
+**Best used on:** App marketing, social
+
+**Copy-paste prompt (replace [BRACKETS]):** Post one short video a day about [product]: the problem, a fix, a tester quote, a mistake. Same hook structure, honest progress, reply to every comment. Judge after 30 posts, not 3. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Quitting after a week of low views.
+
+**Source reel:** @arshan.adili — Launch your first app in seven steps
+(21 Dec 2026) https://www.instagram.com/reel/DhPFFq4yf5J/
+
+## 527 · Winners become ads
+
+**Category:** @arshan.adili — Launch / Conversion
+
+**What it does (plain English):** After months, the best organic videos become the ads.
+
+**Best used on:** Paid ads, growth
+
+**Copy-paste prompt (replace [BRACKETS]):** After a few months of daily videos for [product], take the top organic performers and run those exact videos as ads to a wider audience. Keep the losers organic-only; never boost an unproven creative. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Paying to promote a video nobody watched free.
+
+**Source reel:** @arshan.adili — Launch your first app in seven steps
+(21 Dec 2026) https://www.instagram.com/reel/DhPFFq4yf5J/
+
+## 528 · Poll carousel
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** Ask one question with two easy answers; comments become research.
+
+**Best used on:** Social carousels
+
+**Copy-paste prompt (replace [BRACKETS]):** Make a poll carousel for [app/brand]: cover asks one specific question, two answer options people can reply with in one word, last slide shares what you will do with answers. Reply to every answer. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A poll with no follow-up post reporting results.
+
+**Source reel:** @arshan.adili — Nine more carousels that sell an app
+(20 Dec 2026) https://www.instagram.com/reel/DhLrcltS5n3/
+
+## 529 · Meme carousel
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** A relatable meme in your niche earns shares your features never will.
+
+**Best used on:** Social carousels
+
+**Copy-paste prompt (replace [BRACKETS]):** Make a meme carousel for [niche]: one painfully relatable situation your users recognise, your product only as the quiet punchline. Keep it kind, original, and on-brand enough to share. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Copying a meme format that mocks your own customers.
+
+**Source reel:** @arshan.adili — Nine more carousels that sell an app
+(20 Dec 2026) https://www.instagram.com/reel/DhLrcltS5n3/
+
+## 530 · User's own words
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** Real user quotes with names beat any copy you write.
+
+**Best used on:** Social carousels, testimonials
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a carousel from real users' own words about [product]: one quote per slide, name and a concrete detail (loads, days, savings), permission confirmed. Never edit a quote into a claim they did not make. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Invented or polished-into-fake testimonials.
+
+**Source reel:** @arshan.adili — Nine more carousels that sell an app
+(20 Dec 2026) https://www.instagram.com/reel/DhLrcltS5n3/
+
+## 531 · Behind the scenes
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** Show what you are building next; process builds trust.
+
+**Best used on:** Social carousels
+
+**Copy-paste prompt (replace [BRACKETS]):** Post a behind-the-scenes carousel for [product]: what is being built, a messy middle step, what it will fix. End with one question inviting opinions before it ships. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Only posting polished launches, never process.
+
+**Source reel:** @arshan.adili — Nine more carousels that sell an app
+(20 Dec 2026) https://www.instagram.com/reel/DhLrcltS5n3/
+
+## 532 · FAQ carousel
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** Answer the one objection everyone asks, slide by slide.
+
+**Best used on:** Social carousels
+
+**Copy-paste prompt (replace [BRACKETS]):** Make an FAQ carousel for [product]: cover names the biggest objection as a question, each slide answers one part plainly, final slide states the guarantee/policy exactly as it is. Pin it where new visitors land. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Answering easy questions and dodging the real objection.
+
+**Source reel:** @arshan.adili — Nine more carousels that sell an app
+(20 Dec 2026) https://www.instagram.com/reel/DhLrcltS5n3/
+
+## 533 · Roadmap carousel
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** NOW / NEXT / LATER makes progress visible and promises checkable.
+
+**Best used on:** Social carousels, product updates
+
+**Copy-paste prompt (replace [BRACKETS]):** Publish a roadmap carousel for [product]: NOW (shipping), NEXT (building), LATER (planned, with rough timing only if you can keep it). Update it when things slip instead of quietly deleting promises. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Dates you cannot keep, presented as commitments.
+
+**Source reel:** @arshan.adili — Nine more carousels that sell an app
+(20 Dec 2026) https://www.instagram.com/reel/DhLrcltS5n3/
+
+## 534 · Timeline carousel
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** Your story in dated steps makes a small brand feel real.
+
+**Best used on:** Social carousels, about pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Tell [brand/product] story as a timeline carousel: dated steps from the first crude version to today, one honest detail per slide. Keep dates true and end at what is next. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A timeline with gaps where the hard parts were.
+
+**Source reel:** @arshan.adili — Nine more carousels that sell an app
+(20 Dec 2026) https://www.instagram.com/reel/DhLrcltS5n3/
+
+## 535 · Glossary carousel
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** Teach the words of your craft; education earns saves.
+
+**Best used on:** Social carousels
+
+**Copy-paste prompt (replace [BRACKETS]):** Make a glossary carousel for [niche]: one term per slide, plain-English meaning, one practical example. Choose terms customers actually get wrong and keep each slide save-worthy on its own. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Jargon defined with more jargon.
+
+**Source reel:** @arshan.adili — Nine more carousels that sell an app
+(20 Dec 2026) https://www.instagram.com/reel/DhLrcltS5n3/
+
+## 536 · Hot-take carousel
+
+**Category:** @arshan.adili — Social carousels
+
+**What it does (plain English):** One strong opinion, argued honestly, starts the comments.
+
+**Best used on:** Social carousels
+
+**Copy-paste prompt (replace [BRACKETS]):** Post a hot-take carousel for [niche]: state one strong opinion on the cover, argue it with evidence over 3-4 slides, invite disagreement in the last slide. Only defend positions you genuinely hold. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Rage-bait you do not believe, for comments.
+
+**Source reel:** @arshan.adili — Nine more carousels that sell an app
+(20 Dec 2026) https://www.instagram.com/reel/DhLrcltS5n3/
