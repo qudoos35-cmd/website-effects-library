@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Website Effects Library — 98 live effects, 536 copy-paste AI prompts" width="100%"/>
+<img src="assets/banner.svg" alt="Website Effects Library — 108 live effects, 589 copy-paste AI prompts" width="100%"/>
 
 # Website Effects Library
 
-**Try 98 premium website effects live in your browser — then copy the exact prompt to build each one with an AI builder.**
+**Try 108 premium website effects live in your browser — then copy the exact prompt to build each one with an AI builder.**
 
-[![Effects](https://img.shields.io/badge/live_effects-98-0e9f8a?style=for-the-badge)](index.html)
-[![Prompts](https://img.shields.io/badge/copy--paste_prompts-536-0a2a44?style=for-the-badge)](PROMPTS.md)
+[![Effects](https://img.shields.io/badge/live_effects-108-0e9f8a?style=for-the-badge)](index.html)
+[![Prompts](https://img.shields.io/badge/copy--paste_prompts-589-0a2a44?style=for-the-badge)](PROMPTS.md)
 [![Creators](https://img.shields.io/badge/source_creators-3-2ee6c8?style=for-the-badge)](#credits)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 
-[▶ Live demo](https://qudoos35-cmd.github.io/website-effects-library/) · [📋 All 536 prompts](PROMPTS.md) · [📊 CSV version](prompts.csv) · [⭐ Credits](#credits)
+[▶ Live demo](https://qudoos35-cmd.github.io/website-effects-library/) · [📋 All 589 prompts](PROMPTS.md) · [📊 CSV version](prompts.csv) · [⭐ Credits](#credits)
 
 </div>
 
@@ -38,36 +38,36 @@ This library turns those techniques into two things you can actually use:
 
 | File | Contents |
 | --- | --- |
-| [`index.html`](index.html) | Interactive demo — 98 live effects, each with explanation + Copy prompt button |
-| [`PROMPTS.md`](PROMPTS.md) | All 536 techniques: what it does, best used on, detailed prompt, pitfalls, source |
+| [`index.html`](index.html) | Interactive demo — 108 live effects, each with explanation + Copy prompt button |
+| [`PROMPTS.md`](PROMPTS.md) | All 589 techniques: what it does, best used on, detailed prompt, pitfalls, source |
 | [`prompts.csv`](prompts.csv) | The same library as CSV for spreadsheets and filtering |
 | [`assets/`](assets/) | Banner and diagram artwork (SVG) |
 
-## The 536 prompts, by category
+## The 589 prompts, by category
 
 | Category | Count | Category | Count |
 | --- | ---: | --- | ---: |
 | Transitions | 50 | Home Screen / Typography | 3 |
-| Poster design | 41 | E-commerce pricing | 3 |
-| UX/UI Tips | 34 | Creative direction | 3 |
+| Poster design | 51 | E-commerce pricing | 3 |
+| UX/UI Tips | 37 | Creative direction | 3 |
 | Website Effects | 30 | Alignment | 3 |
-| Social carousels | 23 | Spacing | 3 |
-| Principles | 20 | Optical alignment | 3 |
+| Social carousels | 28 | Spacing | 3 |
+| Principles | 25 | Optical alignment | 3 |
 | App unslop | 19 | E-commerce / Checkout | 3 |
 | Polish | 17 | Navigation | 3 |
 | Motion Principles | 16 | AI workflow | 3 |
 | Components | 12 | SEO / Trust | 3 |
-| App UI / components | 12 | Launch / Performance | 2 |
+| App UI / components | 15 | Launch / Performance | 2 |
 | Buttons | 11 | Launch / Analytics | 2 |
 | E-commerce / Collection Pages | 10 | Layout | 2 |
-| Design Details | 10 | Unslop / Shape | 2 |
+| Design Details | 14 | Unslop / Shape | 2 |
 | Landing / Unslop | 10 | Unslop / Typography | 2 |
 | Launch / Conversion | 10 | Unslop / Effects | 2 |
 | Visual Design | 10 | Home Screen / Motion | 2 |
 | App transitions | 10 | Gradients | 2 |
 | Loading states | 10 | Launch / SEO | 1 |
 | Thumbnails / lighting | 9 | Launch / Trust | 1 |
-| Typography | 8 | Launch / Mobile UX | 1 |
+| Typography | 12 | Launch / Mobile UX | 1 |
 | Footer Design | 8 | Unslop / Colour | 1 |
 | Foldable / responsive | 8 | Unslop / Layout | 1 |
 | Accessibility QA | 8 | Unslop / Visual Design | 1 |
@@ -77,11 +77,11 @@ This library turns those techniques into two things you can actually use:
 | AI prompting | 7 | Ecommerce / Conversion | 1 |
 | Glass Menus | 6 | Ecommerce | 1 |
 | Tables | 6 | App UI / Forms | 1 |
-| Motion | 5 | App UI / Search | 1 |
+| Motion | 20 | App UI / Search | 1 |
 | Thumbnails / hooks | 5 | App UI / Components | 1 |
 | Dashboards | 5 | Home Screen / Copy | 1 |
 | SEO / Analytics | 5 | Home Screen / Imagery | 1 |
-| App UI / UX | 4 | Home Screen / Layout | 1 |
+| App UI / UX | 8 | Home Screen / Layout | 1 |
 | Colour palettes | 4 | Home Screen / Navigation | 1 |
 | Performance / Images | 4 | Home Screen / Personalization | 1 |
 | App UI / Buttons | 3 |  |  |
@@ -102,9 +102,9 @@ Techniques were researched from Instagram Reels by three creators who share thei
 
 | Creator | Prompts | Focus |
 | --- | --- | --- |
-| [@theecommguy](https://www.instagram.com/theecommguy/) — David Feldman | #1–100, #219–246, #297–316, #349–366, #413–433, #475–492 | Transitions, website effects, UX/UI & e-commerce design |
-| [@charles.unemployed](https://www.instagram.com/charles.unemployed/) — Charles Liu | #101–177, #247–269, #317–325, #367–380, #434–454, #493–515 | Design polish, high-craft transitions, animation principles |
-| [@arshan.adili](https://www.instagram.com/arshan.adili/) | #178–218, #270–348, #381–412, #455–474, #516–536 | Glass menus, app motion, components & buttons |
+| [@theecommguy](https://www.instagram.com/theecommguy/) — David Feldman | #1–100, #219–246, #297–316, #349–366, #413–433, #475–492, #537–564 | Transitions, website effects, UX/UI & e-commerce design |
+| [@charles.unemployed](https://www.instagram.com/charles.unemployed/) — Charles Liu | #101–177, #247–269, #317–325, #367–380, #434–454, #493–515, #565–577 | Design polish, high-craft transitions, animation principles |
+| [@arshan.adili](https://www.instagram.com/arshan.adili/) | #178–218, #270–348, #381–412, #455–474, #516–536, #578–589 | Glass menus, app motion, components & buttons |
 
 ## Use it as an AI skill (Claude / ChatGPT)
 

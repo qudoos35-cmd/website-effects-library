@@ -1,6 +1,6 @@
 # Website Effects Library — instructions for AI agents
 
-This repo is a library of 536 website-effect / UX/UI techniques with copy-paste prompts (`PROMPTS.md`, `prompts.csv`) and 98 live demos (`index.html`, live at https://qudoos35-cmd.github.io/website-effects-library/).
+This repo is a library of 589 website-effect / UX/UI techniques with copy-paste prompts (`PROMPTS.md`, `prompts.csv`) and 108 live demos (`index.html`, live at https://qudoos35-cmd.github.io/website-effects-library/).
 
 When a user asks you to build or improve a website, landing page, shop or app UI:
 1. Read `skills/website-effects/SKILL.md` and follow it.
