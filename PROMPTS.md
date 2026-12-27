@@ -1,4 +1,4 @@
-# Website Effects Prompt Library — 589 techniques
+# Website Effects Prompt Library — 757 techniques
 
 Copy any prompt into your AI builder (Claude, Cursor, v0...). Techniques researched from Instagram Reels by @theecommguy, @charles.unemployed and @arshan.adili; summaries and prompts written for this library.
 
@@ -8836,3 +8836,2469 @@ Copy any prompt into your AI builder (Claude, Cursor, v0...). Techniques researc
 
 **Source reel:** @arshan.adili — The IKEA effect in onboarding
 (11 Dec 2026) https://www.instagram.com/reel/Dg1ZCZZyPwl/
+
+## 590 · Drop the default purple gradient
+
+**Category:** @theecommguy — Landing / Unslop
+
+**What it does (plain English):** The purple-blue gradient is the fastest tell of a generic AI site; pick a colour that belongs to the brand.
+
+**Best used on:** Hero sections, landing pages
+
+**Copy-paste prompt (replace [BRACKETS]):** De-slop [hero]: remove the purple/blue gradient and replace it with one flat brand colour [colour] used with intent. Keep text contrast at least 4.5:1 and let the product, not the background, carry the colour story. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Swapping one stock gradient for another stock gradient.
+
+**Source reel:** @theecommguy — De-slopping a website in eight fixes
+(24 Dec 2026) https://www.instagram.com/reel/DhWbHYatVHJ/
+
+## 591 · Say what you actually sell
+
+**Category:** @theecommguy — Landing / Unslop
+
+**What it does (plain English):** A headline that names the product beats a vague journey/elevate slogan every time.
+
+**Best used on:** Hero headlines, service pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Rewrite [hero headline] to say plainly what is sold and for whom, in under eight words, with one concrete detail (ingredient, outcome or price) in the subline. Delete journey/elevate/unlock language. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Clever wordplay that a first-time visitor cannot decode.
+
+**Source reel:** @theecommguy — De-slopping a website in eight fixes
+(24 Dec 2026) https://www.instagram.com/reel/DhWbHYatVHJ/
+
+## 592 · Font with character
+
+**Category:** @theecommguy — Landing / Unslop
+
+**What it does (plain English):** The default AI font makes every site look related; a heavier, distinctive face sets the tone.
+
+**Best used on:** Brand sites, shops, portfolios
+
+**Copy-paste prompt (replace [BRACKETS]):** Replace the default font in [site] with a typeface that has character [font], heavier weights for headlines, and keep body text highly readable. Load only the weights used and check the licence. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A novelty display font used for body copy.
+
+**Source reel:** @theecommguy — De-slopping a website in eight fixes
+(24 Dec 2026) https://www.instagram.com/reel/DhWbHYatVHJ/
+
+## 593 · Show the real product
+
+**Category:** @theecommguy — Landing / Unslop
+
+**What it does (plain English):** People buy the bottle, not abstract floating artwork next to it.
+
+**Best used on:** Product heroes, service pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Replace abstract hero artwork in [section] with a large, clear photo of the real [product/work], shot or cropped so its label/detail is readable. No floating planets, blobs or generic 3D shapes. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Stock imagery that could belong to any competitor.
+
+**Source reel:** @theecommguy — De-slopping a website in eight fixes
+(24 Dec 2026) https://www.instagram.com/reel/DhWbHYatVHJ/
+
+## 594 · Break the centred layout
+
+**Category:** @theecommguy — Landing / Unslop
+
+**What it does (plain English):** Text left, product big on the right: asymmetry reads designed, centred-everything reads generated.
+
+**Best used on:** Hero sections, feature blocks
+
+**Copy-paste prompt (replace [BRACKETS]):** Rebuild [centred hero] asymmetrically: headline and copy left-aligned on one side, product image large on the other, one clear reading order. On mobile stack product first or copy first deliberately, not by accident. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Asymmetry with no alignment grid holding it together.
+
+**Source reel:** @theecommguy — De-slopping a website in eight fixes
+(24 Dec 2026) https://www.instagram.com/reel/DhWbHYatVHJ/
+
+## 595 · One clear button with price
+
+**Category:** @theecommguy — Landing / Unslop
+
+**What it does (plain English):** One button that says the action and the price outsells two vague buttons.
+
+**Best used on:** Heroes, pricing, product pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Replace the two vague buttons in [hero] with one primary button labelled with the exact action and price, e.g. [Buy a bottle, $12]. Secondary actions become quiet text links, if they survive at all. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Hiding the price until checkout to force a click.
+
+**Source reel:** @theecommguy — De-slopping a website in eight fixes
+(24 Dec 2026) https://www.instagram.com/reel/DhWbHYatVHJ/
+
+## 596 · Cut emoji feature cards
+
+**Category:** @theecommguy — Landing / Unslop
+
+**What it does (plain English):** Emoji cards say generated; showing the actual purchasable range says shop.
+
+**Best used on:** Product ranges, services, menus
+
+**Copy-paste prompt (replace [BRACKETS]):** Remove emoji feature cards from [section] and show the real [products/services] people can buy, each with name, one-line difference and price. Let the range itself be the proof. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Replacing emoji with generic icon cards that say the same nothing.
+
+**Source reel:** @theecommguy — De-slopping a website in eight fixes
+(24 Dec 2026) https://www.instagram.com/reel/DhWbHYatVHJ/
+
+## 597 · Delete fake stats
+
+**Category:** @theecommguy — Landing / Unslop
+
+**What it does (plain English):** Invented customer counts destroy trust; one true detail builds it.
+
+**Best used on:** Trust sections, about blocks
+
+**Copy-paste prompt (replace [BRACKETS]):** Delete every unverifiable stat in [section] (customer counts, ratings, percentages). Replace with true, checkable detail: ingredients, materials, process, location or years, stated plainly. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Rounding a real number up until it becomes a fake one.
+
+**Source reel:** @theecommguy — De-slopping a website in eight fixes
+(24 Dec 2026) https://www.instagram.com/reel/DhWbHYatVHJ/
+
+## 598 · Pose-only variations
+
+**Category:** @theecommguy — AI prompting
+
+**What it does (plain English):** Ask for the same pose in multiple variations to get options without losing the composition.
+
+**Best used on:** Product shots, portraits, ads
+
+**Copy-paste prompt (replace [BRACKETS]):** Edit [uploaded photo] keeping the exact pose and composition, and generate [12] variations changing only [background/outfit/lighting]. Keep the subject recognisable and check hands, text and logos in every variation. Note: slash words are prompt shorthand, not guaranteed secret codes; write the instruction in full if the shorthand is ignored. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Variations that quietly change the product itself.
+
+**Source reel:** @theecommguy — Five slash-command image-edit shorthands
+(18 Oct 2026) https://www.instagram.com/reel/DepTcB_CSUt/
+
+## 599 · Clean-background edit
+
+**Category:** @theecommguy — AI prompting
+
+**What it does (plain English):** Removing a busy background makes the subject the whole story.
+
+**Best used on:** Product photos, profile shots, thumbnails
+
+**Copy-paste prompt (replace [BRACKETS]):** Clean the background of [photo]: remove distracting elements and people, keep the subject's edges, hair and shadows natural, and place them on [plain backdrop colour]. Do not change the subject's face, clothing or product details. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Cut-out edges that glow or eat into hair.
+
+**Source reel:** @theecommguy — Five slash-command image-edit shorthands
+(18 Oct 2026) https://www.instagram.com/reel/DepTcB_CSUt/
+
+## 600 · Upscale a blurry photo
+
+**Category:** @theecommguy — AI prompting
+
+**What it does (plain English):** A sharper, clearer version of a low-resolution photo, without inventing detail.
+
+**Best used on:** Old photos, product shots, listings
+
+**Copy-paste prompt (replace [BRACKETS]):** Upscale [low-resolution photo] to [target size]: sharpen edges, reduce noise and compression artefacts, keep colours true, and do not invent text, logos or facial detail that was not in the original. Compare side by side before publishing. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** AI sharpening that hallucinates a different face or label.
+
+**Source reel:** @theecommguy — Five slash-command image-edit shorthands
+(18 Oct 2026) https://www.instagram.com/reel/DepTcB_CSUt/
+
+## 601 · Identity lock across scenes
+
+**Category:** @theecommguy — AI prompting
+
+**What it does (plain English):** Keep the same person recognisable while the scene around them changes.
+
+**Best used on:** Campaigns, thumbnails, personal brands
+
+**Copy-paste prompt (replace [BRACKETS]):** Place the person from [reference photo] into [new scene] keeping their face, age and features consistent and unchanged. Only use photos of yourself or people who consented. Check the result at full size for drift. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Using identity edits on people without their consent.
+
+**Source reel:** @theecommguy — Five slash-command image-edit shorthands
+(18 Oct 2026) https://www.instagram.com/reel/DepTcB_CSUt/
+
+## 602 · Studio-quality portrait
+
+**Category:** @theecommguy — AI prompting
+
+**What it does (plain English):** Even lighting and a clean backdrop turn a casual selfie into a professional headshot.
+
+**Best used on:** Headshots, team pages, profiles
+
+**Copy-paste prompt (replace [BRACKETS]):** Turn [casual selfie] into a studio portrait: even soft lighting, clean [backdrop], natural skin texture kept, same face and expression, professional crop. No beauty-filter smoothing and no changing features. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Over-retouching until the person no longer looks like themselves.
+
+**Source reel:** @theecommguy — Five slash-command image-edit shorthands
+(18 Oct 2026) https://www.instagram.com/reel/DepTcB_CSUt/
+
+## 603 · Keep the facts, rebuild the design
+
+**Category:** @theecommguy — Poster design
+
+**What it does (plain English):** Same business, same special, same prices: only the design was broken.
+
+**Best used on:** Shop posters, flyers, menus
+
+**Copy-paste prompt (replace [BRACKETS]):** Rebuild [AI-slop poster] from scratch keeping every fact exact: business name [name], offer [offer], prices [prices] spelled and priced exactly as supplied. Change only layout, type and imagery. Proofread every word and number at full size. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A prettier poster with a wrong price on it.
+
+**Source reel:** @theecommguy — Rebuilding an AI-slop shop poster
+(20 Oct 2026) https://www.instagram.com/reel/Deu4B0YC-1H/
+
+## 604 · Clean type hierarchy on posters
+
+**Category:** @theecommguy — Poster design
+
+**What it does (plain English):** One headline, one offer, one price: a passer-by reads it in two seconds.
+
+**Best used on:** Window posters, flyers, social posts
+
+**Copy-paste prompt (replace [BRACKETS]):** Set [poster] with a strict hierarchy: business name small at top, the special as the largest line, price second largest, details smallest. Two type sizes would be too few, five is too many; use three. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Every line the same size, so nothing is read first.
+
+**Source reel:** @theecommguy — Rebuilding an AI-slop shop poster
+(20 Oct 2026) https://www.instagram.com/reel/Deu4B0YC-1H/
+
+## 605 · Studio-look product photo
+
+**Category:** @theecommguy — Poster design
+
+**What it does (plain English):** A clean, appetising product shot on a simple surface sells the special.
+
+**Best used on:** Food posters, product flyers
+
+**Copy-paste prompt (replace [BRACKETS]):** Photograph or generate [product] as a clean studio shot: simple surface [wood/marble/slate], soft directional light, one or two garnish props maximum, product large and sharp. No clutter, no extra products, no text inside the image. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** AI food that looks glossy, melted or inedible on close look.
+
+**Source reel:** @theecommguy — Rebuilding an AI-slop shop poster
+(20 Oct 2026) https://www.instagram.com/reel/Deu4B0YC-1H/
+
+## 606 · Layout that fits the format
+
+**Category:** @theecommguy — Poster design
+
+**What it does (plain English):** A poster layout should fit its window, feed or story shape, not fight it.
+
+**Best used on:** Posters, Reels covers, flyers
+
+**Copy-paste prompt (replace [BRACKETS]):** Lay out [poster] for its exact format [window/feed/story]: safe margins on all edges, price readable from [distance/thumbnail size], nothing important cropped by the frame or platform UI. Preview at real size before printing or posting. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Designing at desktop size for a phone or a shop window.
+
+**Source reel:** @theecommguy — Rebuilding an AI-slop shop poster
+(20 Oct 2026) https://www.instagram.com/reel/Deu4B0YC-1H/
+
+## 607 · Colours 120 degrees apart
+
+**Category:** @theecommguy — Colour palettes
+
+**What it does (plain English):** Hues a third of the colour wheel apart create strong, scroll-stopping contrast.
+
+**Best used on:** Thumbnails, covers, hero graphics
+
+**Copy-paste prompt (replace [BRACKETS]):** Pick two colours about 120 degrees apart on the colour wheel for [thumbnail/hero] (for example red with blue, or yellow with blue), one dominant and one accent. Test at small size in a feed of competitors before committing. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Two loud colours at equal strength fighting each other.
+
+**Source reel:** @theecommguy — Triadic colour pairs for thumbnails
+(27 Sep 2026) https://www.instagram.com/reel/DdzGf5zCOJu/
+
+## 608 · One dominant, one accent
+
+**Category:** @theecommguy — Colour palettes
+
+**What it does (plain English):** The pair works because one colour leads and the other punctuates.
+
+**Best used on:** Thumbnails, ads, banners
+
+**Copy-paste prompt (replace [BRACKETS]):** Use [dominant colour] for most of [graphic] and [accent colour] only for the subject, price or one keyword. If everything is accent, nothing is. Keep text on the calmer colour for contrast. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Splitting the frame 50/50 between two saturated colours.
+
+**Source reel:** @theecommguy — Triadic colour pairs for thumbnails
+(27 Sep 2026) https://www.instagram.com/reel/DdzGf5zCOJu/
+
+## 609 · Hierarchy through colour contrast
+
+**Category:** @theecommguy — Colour palettes
+
+**What it does (plain English):** Contrast is not decoration: it tells the eye what to read first.
+
+**Best used on:** Thumbnails, posters, landing heroes
+
+**Copy-paste prompt (replace [BRACKETS]):** Build [graphic] so colour contrast creates the reading order: subject first, headline second, detail last. Squint-test it; if the order is unclear at arm's length, increase size or contrast difference, not decoration. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Adding outlines and shadows to fix a hierarchy colour should have solved.
+
+**Source reel:** @theecommguy — Triadic colour pairs for thumbnails
+(27 Sep 2026) https://www.instagram.com/reel/DdzGf5zCOJu/
+
+## 610 · Colour is not the only signal
+
+**Category:** @theecommguy — Colour palettes
+
+**What it does (plain English):** Colour pairs grab attention, but text and shape must still work for colour-blind viewers.
+
+**Best used on:** Thumbnails, charts, UI states
+
+**Copy-paste prompt (replace [BRACKETS]):** Check [graphic/UI] in greyscale and with a colour-blind simulator: headline, subject and any status must still read through size, position and labels, not hue alone. Adjust lightness difference if they merge. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Red-versus-green as the only difference between states.
+
+**Source reel:** @theecommguy — Triadic colour pairs for thumbnails
+(27 Sep 2026) https://www.instagram.com/reel/DdzGf5zCOJu/
+
+## 611 · Crop so the subject fills the top
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** A tight crop that fills the frame is the poster's energy source.
+
+**Best used on:** Posters, covers, hero graphics
+
+**Copy-paste prompt (replace [BRACKETS]):** Crop [photo] hard so the subject's face or key detail fills the top half of [poster], bleeding off at least one edge. No polite margins around the subject; the crop is the composition. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Cropping tight but leaving the subject small in a sea of background.
+
+**Source reel:** @charles.unemployed — Soft Power: a five-step brutalist poster recipe
+(24 Dec 2026) https://www.instagram.com/reel/DhV7YOyx_dr/
+
+## 612 · Black-and-white, contrast cranked
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Removing colour and pushing contrast makes any photo graphic and blunt.
+
+**Best used on:** Posters, editorial graphics
+
+**Copy-paste prompt (replace [BRACKETS]):** Convert [photo] to black and white and raise contrast until blacks are solid and highlights are clean, keeping midtone detail in the subject. The photo becomes a graphic shape, not a photograph. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Contrast so high the subject turns into a silhouette blob.
+
+**Source reel:** @charles.unemployed — Soft Power: a five-step brutalist poster recipe
+(24 Dec 2026) https://www.instagram.com/reel/DhV7YOyx_dr/
+
+## 613 · Huge condensed title in the corner
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Stacked, oversized condensed type in one corner balances the image.
+
+**Best used on:** Posters, covers, announcements
+
+**Copy-paste prompt (replace [BRACKETS]):** Stack the title [title] in a huge condensed font in one corner of [poster], tight leading, each word on its own line, sized to rival the image. Check spelling at full size; the title is half the artwork. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Title centred politely under the image like a caption.
+
+**Source reel:** @charles.unemployed — Soft Power: a five-step brutalist poster recipe
+(24 Dec 2026) https://www.instagram.com/reel/DhV7YOyx_dr/
+
+## 614 · Second-language title and label box
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** A translated title plus a box of tiny labels adds editorial texture.
+
+**Best used on:** Posters, album art, editorial design
+
+**Copy-paste prompt (replace [BRACKETS]):** Add [title] again in [second language] as a smaller line, plus a neat box of tiny factual labels (date, edition, category) in one corner of [poster]. Keep translations accurate and labels true; texture must not become misinformation. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Decorative foreign text that says something wrong or nonsense.
+
+**Source reel:** @charles.unemployed — Soft Power: a five-step brutalist poster recipe
+(24 Dec 2026) https://www.instagram.com/reel/DhV7YOyx_dr/
+
+## 615 · Acid background plus grain
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** One flat acid colour and film grain finish the brutalist recipe.
+
+**Best used on:** Posters, social graphics, covers
+
+**Copy-paste prompt (replace [BRACKETS]):** Finish [poster] with one flat acid background colour [lime/acid yellow] behind the black-and-white subject, then add subtle film grain over the whole piece. Keep the palette to acid colour, black and white only. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Adding a fourth colour and gradients until the bluntness is gone.
+
+**Source reel:** @charles.unemployed — Soft Power: a five-step brutalist poster recipe
+(24 Dec 2026) https://www.instagram.com/reel/DhV7YOyx_dr/
+
+## 616 · Bending photo zoom
+
+**Category:** @charles.unemployed — Motion
+
+**What it does (plain English):** A tapped photo opens with a slight bend on the way, like a physical card.
+
+**Best used on:** Galleries, product photos, portfolios
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate [photo] opening from its thumbnail with a shared-element zoom plus a subtle bend/skew mid-flight that settles flat on arrival, about 350ms ease-out. Closing reverses the path. Reduced-motion fallback is a simple fade. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Bend so strong it looks like a funhouse mirror.
+
+**Source reel:** @charles.unemployed — 10 premium UI animations
+(24 Dec 2026) https://www.instagram.com/reel/DhV7StXx1Sh/
+
+## 617 · Blurred page slide
+
+**Category:** @charles.unemployed — Motion
+
+**What it does (plain English):** The incoming page slides in with a touch of blur that sharpens as it lands.
+
+**Best used on:** App navigation, page transitions
+
+**Copy-paste prompt (replace [BRACKETS]):** Slide [new page] in over the old with a brief blur (about 8px to 0) during the move, 300ms ease-out, so the transition feels polished rather than mechanical. Keep text readable the moment it lands. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Blur lingering after arrival, making content look broken.
+
+**Source reel:** @charles.unemployed — 10 premium UI animations
+(24 Dec 2026) https://www.instagram.com/reel/DhV7StXx1Sh/
+
+## 618 · Rim-glow button
+
+**Category:** @charles.unemployed — Motion
+
+**What it does (plain English):** A soft glow travels around the premium button's edge, slowly shifting colour.
+
+**Best used on:** Upgrade CTAs, premium actions
+
+**Copy-paste prompt (replace [BRACKETS]):** Give [premium button] a rim glow: a soft light that travels around its border and slowly shifts hue, subtle enough to notice second, not first. Pause it under reduced-motion and never let it reduce label contrast. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Glow so loud the button looks like a casino sign.
+
+**Source reel:** @charles.unemployed — 10 premium UI animations
+(24 Dec 2026) https://www.instagram.com/reel/DhV7StXx1Sh/
+
+## 619 · Magnetic slider snap
+
+**Category:** @charles.unemployed — Motion
+
+**What it does (plain English):** Let go anywhere and the slider snaps to the nearest real setting.
+
+**Best used on:** Settings, quantity and price sliders
+
+**Copy-paste prompt (replace [BRACKETS]):** Make [slider] magnetic: on release it eases to the nearest valid step with a small settle, showing the snapped value clearly. Steps must be real settings, and keyboard arrows move step by step with the value announced. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Snapping to values the user did not choose and hiding it.
+
+**Source reel:** @charles.unemployed — 10 premium UI animations
+(24 Dec 2026) https://www.instagram.com/reel/DhV7StXx1Sh/
+
+## 620 · Fast-exit modal
+
+**Category:** @charles.unemployed — Motion
+
+**What it does (plain English):** Modals open quickly and close even faster; exits shorter than entrances.
+
+**Best used on:** Modals, sheets, dialogs
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate [modal] in over about 250ms ease-out and out in about 150ms, scaling from its trigger where possible. Closing must never wait for an animation to finish before the page is usable again. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A slow, floaty exit that makes the app feel stuck.
+
+**Source reel:** @charles.unemployed — 10 premium UI animations
+(24 Dec 2026) https://www.instagram.com/reel/DhV7StXx1Sh/
+
+## 621 · Word-by-word staggered fade
+
+**Category:** @charles.unemployed — Motion
+
+**What it does (plain English):** Text arriving word by word guides the eye through a short line.
+
+**Best used on:** Hero lines, onboarding, empty states
+
+**Copy-paste prompt (replace [BRACKETS]):** Fade [short headline] in word by word, 30-50ms apart, slight rise, total under 600ms, once only. Screen readers get the full line immediately, and reduced-motion shows it all at once. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Staggering whole paragraphs word by word.
+
+**Source reel:** @charles.unemployed — 10 premium UI animations
+(24 Dec 2026) https://www.instagram.com/reel/DhV7StXx1Sh/
+
+## 622 · Travelling tooltip
+
+**Category:** @charles.unemployed — Motion
+
+**What it does (plain English):** One tooltip slides between buttons instead of blinking out and in.
+
+**Best used on:** Toolbars, icon rows, editors
+
+**Copy-paste prompt (replace [BRACKETS]):** Use a single tooltip for [toolbar] that slides and resizes between hovered/focused buttons, updating its label, instead of fading out and in per button. It must work identically for keyboard focus. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Tooltip lagging behind the pointer or covering the button.
+
+**Source reel:** @charles.unemployed — 10 premium UI animations
+(24 Dec 2026) https://www.instagram.com/reel/DhV7StXx1Sh/
+
+## 623 · Dot-matrix loaders
+
+**Category:** @charles.unemployed — Motion
+
+**What it does (plain English):** The same grid of dots lights in different orders to show different states.
+
+**Best used on:** Loading states, progress, dashboards
+
+**Copy-paste prompt (replace [BRACKETS]):** Build [loader] as a dot matrix: a fixed grid where dots light in a pattern that means something (filling, sweeping, pulsing) for each state. Keep it calm, pause under reduced-motion, and pair with a text status. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Random blinking dots that read as decoration, not progress.
+
+**Source reel:** @charles.unemployed — 10 premium UI animations
+(24 Dec 2026) https://www.instagram.com/reel/DhV7StXx1Sh/
+
+## 624 · Gap-opening reorder
+
+**Category:** @charles.unemployed — Motion
+
+**What it does (plain English):** Dragging a task opens a visible gap where it will land.
+
+**Best used on:** Task lists, playlists, boards
+
+**Copy-paste prompt (replace [BRACKETS]):** When dragging in [list], open a gap at the drop position and glide other items out of the way so the landing spot is obvious before release. Support keyboard reorder with the same gap preview. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Items jumping without a gap, so users drop and hope.
+
+**Source reel:** @charles.unemployed — 10 premium UI animations
+(24 Dec 2026) https://www.instagram.com/reel/DhV7StXx1Sh/
+
+## 625 · Gravity dissolve delete
+
+**Category:** @charles.unemployed — Motion
+
+**What it does (plain English):** A deleted photo breaks apart and falls away faster and faster.
+
+**Best used on:** Photo apps, file managers, galleries
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate deleting [photo/item] as a gravity dissolve: it breaks into pieces that fall with accelerating speed and fade, under 500ms, with Undo available. Reduced-motion fallback is an instant removal plus Undo toast. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A delightful delete with no undo for a destructive action.
+
+**Source reel:** @charles.unemployed — 10 premium UI animations
+(24 Dec 2026) https://www.instagram.com/reel/DhV7StXx1Sh/
+
+## 626 · Contrast, scale and ornaments
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** To make a flat photo pop: push contrast, enlarge the subject, add small ornaments.
+
+**Best used on:** Posters, covers, social graphics
+
+**Copy-paste prompt (replace [BRACKETS]):** Restyle [photo poster] to pop: raise contrast, scale the subject up until it dominates, set the title large in one bright colour, and add a few small ornaments (stars, rules, badges) that support, not decorate randomly. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Ornaments everywhere until the subject is lost.
+
+**Source reel:** @charles.unemployed — One photo, five poster styles
+(10 Dec 2026) https://www.instagram.com/reel/Dgxg-VrRDBA/
+
+## 627 · Grainy gradient plus frosted card
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** A grainy colour gradient and a frosted-glass card make it feel current.
+
+**Best used on:** Posters, app promos, covers
+
+**Copy-paste prompt (replace [BRACKETS]):** Give [poster] a grainy gradient background in [colours], place the photo or message on a frosted-glass card with a soft border, and keep one clear headline. Grain must not reduce text contrast. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Frosted card over a busy photo with unreadable text.
+
+**Source reel:** @charles.unemployed — One photo, five poster styles
+(10 Dec 2026) https://www.instagram.com/reel/Dgxg-VrRDBA/
+
+## 628 · Cinematic moody grade
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Moody lighting plus one bright title colour reads as film poster.
+
+**Best used on:** Posters, event graphics, covers
+
+**Copy-paste prompt (replace [BRACKETS]):** Grade [photo] cinematically: deep shadows, controlled highlights, desaturated scene, and the title [title] in one bright colour as the only saturated element. Keep faces recognisable in the grade. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Crushing shadows until detail and faces disappear.
+
+**Source reel:** @charles.unemployed — One photo, five poster styles
+(10 Dec 2026) https://www.instagram.com/reel/Dgxg-VrRDBA/
+
+## 629 · Y2K chrome and sparkles
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Chrome texture, sparkles and bubbly type for a deliberate throwback.
+
+**Best used on:** Fashion, music, throwback campaigns
+
+**Copy-paste prompt (replace [BRACKETS]):** Restyle [poster] Y2K: chrome/metallic title treatment, sparkle accents, bubbly rounded type for [title], pastel-to-silver palette. Keep the subject clear and check the throwback fits the brand's buyers. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Y2K styling on a brand that needs trust and clarity.
+
+**Source reel:** @charles.unemployed — One photo, five poster styles
+(10 Dec 2026) https://www.instagram.com/reel/Dgxg-VrRDBA/
+
+## 630 · Brutalist B&W with one headline colour
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Black-and-white photo, repeated bold headline in one acid colour, bold shapes.
+
+**Best used on:** Posters, gig graphics, editorial
+
+**Copy-paste prompt (replace [BRACKETS]):** Make [poster] brutalist: photo in black and white, headline [word] repeated large in one bold colour, hard geometric shapes, small factual labels in a corner. Palette stays black, white and the one colour. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Repeating the headline until it stops being readable.
+
+**Source reel:** @charles.unemployed — One photo, five poster styles
+(10 Dec 2026) https://www.instagram.com/reel/Dgxg-VrRDBA/
+
+## 631 · Numbers that do not jiggle
+
+**Category:** @arshan.adili — Typography
+
+**What it does (plain English):** Tabular numbers keep timers and prices still while they change.
+
+**Best used on:** Timers, prices, dashboards, bids
+
+**Copy-paste prompt (replace [BRACKETS]):** Set changing numbers in [app/site] in tabular figures so digits keep fixed width and columns never jiggle as values update. Test with a live timer or price and confirm nothing shifts sideways. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Proportional digits making a countdown dance.
+
+**Source reel:** @arshan.adili — Premium text: five typography fixes
+(24 Dec 2026) https://www.instagram.com/reel/DhV76v_uHz4/
+
+## 632 · More line spacing
+
+**Category:** @arshan.adili — Typography
+
+**What it does (plain English):** A little more space between lines makes the same text feel premium.
+
+**Best used on:** App screens, articles, cards
+
+**Copy-paste prompt (replace [BRACKETS]):** Increase line-height in [text blocks] to about 1.5 for body text and 1.15-1.25 for headings, then re-check card heights and truncation. Breathing room is the upgrade; do not shrink the font to compensate. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Line spacing so loose paragraphs fall apart.
+
+**Source reel:** @arshan.adili — Premium text: five typography fixes
+(24 Dec 2026) https://www.instagram.com/reel/DhV76v_uHz4/
+
+## 633 · No long sentences in all caps
+
+**Category:** @arshan.adili — Typography
+
+**What it does (plain English):** All caps is for short labels; sentences in caps feel like shouting and read slowly.
+
+**Best used on:** App copy, banners, buttons
+
+**Copy-paste prompt (replace [BRACKETS]):** Rewrite long all-caps sentences in [app] as sentence case, reserving all caps for short labels of two or three words with slight letter-spacing. Check legal and warning text still stands out through weight and placement. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Removing emphasis from warnings that genuinely need it.
+
+**Source reel:** @arshan.adili — Premium text: five typography fixes
+(24 Dec 2026) https://www.instagram.com/reel/DhV76v_uHz4/
+
+## 634 · Sentence-case buttons
+
+**Category:** @arshan.adili — Typography
+
+**What it does (plain English):** Buttons in sentence case feel calmer and more premium than shouted caps.
+
+**Best used on:** Buttons, CTAs, dialogs
+
+**Copy-paste prompt (replace [BRACKETS]):** Set button labels in [app] in sentence case with a clear verb, e.g. [Save changes], keeping size and weight for prominence instead of capitals. Keep one primary button per screen. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Sentence case so quiet the primary action disappears.
+
+**Source reel:** @arshan.adili — Premium text: five typography fixes
+(24 Dec 2026) https://www.instagram.com/reel/DhV76v_uHz4/
+
+## 635 · Text never touches the edge
+
+**Category:** @arshan.adili — Typography
+
+**What it does (plain English):** Consistent side padding is invisible when right and cheap when missing.
+
+**Best used on:** App screens, cards, web sections
+
+**Copy-paste prompt (replace [BRACKETS]):** Give every text block in [app/site] consistent side padding of at least [16-20px] and align it to the same grid as cards and buttons. Audit at 360px width for any text touching or nearly touching the screen edge. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Padding on some screens and flush text on others.
+
+**Source reel:** @arshan.adili — Premium text: five typography fixes
+(24 Dec 2026) https://www.instagram.com/reel/DhV76v_uHz4/
+
+## 636 · Main button in thumb reach
+
+**Category:** @arshan.adili — App UI / UX
+
+**What it does (plain English):** The primary action belongs at the bottom where the thumb already is.
+
+**Best used on:** Mobile apps, checkout, forms
+
+**Copy-paste prompt (replace [BRACKETS]):** Move the main button in [mobile screen] to a sticky bottom bar within thumb reach, full-width or near it, at least 48px tall, clear of the home indicator. Secondary actions stay above or as text links. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Sticky bar covering the last form field or content.
+
+**Source reel:** @arshan.adili — 10 more app UI design tips
+(14 Dec 2026) https://www.instagram.com/reel/Dg9gpFSyS75/
+
+## 637 · Clear button labels
+
+**Category:** @arshan.adili — App UI / UX
+
+**What it does (plain English):** Say what it does: Save changes, not OK.
+
+**Best used on:** Buttons, dialogs, settings
+
+**Copy-paste prompt (replace [BRACKETS]):** Rename vague buttons in [app] to verb-plus-object labels that state the outcome, e.g. [Save changes], [Delete photo], [Send invoice]. A user should predict the result without reading surrounding text. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Labels so long they truncate on small screens.
+
+**Source reel:** @arshan.adili — 10 more app UI design tips
+(14 Dec 2026) https://www.instagram.com/reel/Dg9gpFSyS75/
+
+## 638 · One main button per screen
+
+**Category:** @arshan.adili — App UI / UX
+
+**What it does (plain English):** One obvious primary action; everything else steps back.
+
+**Best used on:** App screens, onboarding, checkout
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit [screen] so exactly one button is primary in style and position, with secondary actions as outline or text buttons. If two actions compete, split the screen or demote one. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Two filled buttons side by side, both shouting.
+
+**Source reel:** @arshan.adili — 10 more app UI design tips
+(14 Dec 2026) https://www.instagram.com/reel/Dg9gpFSyS75/
+
+## 639 · Show the step: 1 of 3
+
+**Category:** @arshan.adili — App UI / UX
+
+**What it does (plain English):** Visible progress makes multi-step flows feel shorter.
+
+**Best used on:** Onboarding, checkout, wizards
+
+**Copy-paste prompt (replace [BRACKETS]):** Show progress in [multi-step flow] as Step [1] of [3] plus a simple progress bar, updating on every step, with back navigation that keeps entered data. Never restart the count mid-flow. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Progress that goes backwards or resets without explanation.
+
+**Source reel:** @arshan.adili — 10 more app UI design tips
+(14 Dec 2026) https://www.instagram.com/reel/Dg9gpFSyS75/
+
+## 640 · Price at the bottom
+
+**Category:** @arshan.adili — App UI / UX
+
+**What it does (plain English):** Put the price where the decision is made, next to the action.
+
+**Best used on:** Product screens, booking, checkout
+
+**Copy-paste prompt (replace [BRACKETS]):** Place the total price in [screen] at the bottom beside the main action, updating live as options change, with taxes/fees included or clearly itemised. No surprise totals on the next screen. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A bottom price that excludes mandatory fees.
+
+**Source reel:** @arshan.adili — 10 more app UI design tips
+(14 Dec 2026) https://www.instagram.com/reel/Dg9gpFSyS75/
+
+## 641 · Use the familiar date picker
+
+**Category:** @arshan.adili — App UI / UX
+
+**What it does (plain English):** The platform date picker people already know beats a custom invention.
+
+**Best used on:** Booking, forms, scheduling
+
+**Copy-paste prompt (replace [BRACKETS]):** Use the native/platform date picker in [form] with sensible min/max dates and the chosen date shown in plain words after selection. Custom calendars only when the task truly needs range or availability display. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A pretty custom picker that is slower and error-prone.
+
+**Source reel:** @arshan.adili — 10 more app UI design tips
+(14 Dec 2026) https://www.instagram.com/reel/Dg9gpFSyS75/
+
+## 642 · Grey out, do not hide
+
+**Category:** @arshan.adili — App UI / UX
+
+**What it does (plain English):** Locked items shown greyed teach what exists; hidden items teach nothing.
+
+**Best used on:** Premium features, settings, menus
+
+**Copy-paste prompt (replace [BRACKETS]):** Show locked or unavailable items in [app] greyed with a short reason and, where relevant, how to unlock, instead of hiding them. Keep them non-tappable but readable, and do not grey out text below readable contrast. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Greying so faint users cannot tell what is locked.
+
+**Source reel:** @arshan.adili — 10 more app UI design tips
+(14 Dec 2026) https://www.instagram.com/reel/Dg9gpFSyS75/
+
+## 643 · Preview before posting
+
+**Category:** @arshan.adili — App UI / UX
+
+**What it does (plain English):** Let people see exactly what will go out before it goes out.
+
+**Best used on:** Posting, listings, emails
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a true preview step to [posting flow] showing the exact result as others will see it, with edit and post actions. The preview must use real data, not placeholder text. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A preview that differs from the published result.
+
+**Source reel:** @arshan.adili — 10 more app UI design tips
+(14 Dec 2026) https://www.instagram.com/reel/Dg9gpFSyS75/
+
+## 644 · Live results as they type
+
+**Category:** @arshan.adili — App UI / UX
+
+**What it does (plain English):** Results updating while typing feel instant and forgiving.
+
+**Best used on:** Search, filters, forms
+
+**Copy-paste prompt (replace [BRACKETS]):** Update [search/filter] results live as the user types, debounced briefly, with a clear count and an empty state that suggests fixes. Keep the input focused and never move it while typing. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Results flickering or the keyboard closing mid-type.
+
+**Source reel:** @arshan.adili — 10 more app UI design tips
+(14 Dec 2026) https://www.instagram.com/reel/Dg9gpFSyS75/
+
+## 645 · Whole row tappable
+
+**Category:** @arshan.adili — App UI / UX
+
+**What it does (plain English):** Make the entire row the target, not just the chevron or label.
+
+**Best used on:** Lists, settings, menus
+
+**Copy-paste prompt (replace [BRACKETS]):** Make each row in [list] fully tappable across its whole width and height (at least 48px), with a pressed state, instead of only the text or arrow. Keep destructive actions separate from the row tap. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Row tap and swipe actions triggering each other.
+
+**Source reel:** @arshan.adili — 10 more app UI design tips
+(14 Dec 2026) https://www.instagram.com/reel/Dg9gpFSyS75/
+
+## 646 · Same or clearly different
+
+**Category:** @arshan.adili — Design Details
+
+**What it does (plain English):** Two sizes that are nearly equal look like an error; make them match or separate them.
+
+**Best used on:** Type scales, icons, cards
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit [screen] for near-equal sizes: elements meant to match must match exactly, and elements meant to differ must differ clearly (at least about 25%). Fix the in-between values that read as mistakes. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Tweaking by 1-2px and calling it hierarchy.
+
+**Source reel:** @arshan.adili — Almost the same size looks like a mistake
+(12 Dec 2026) https://www.instagram.com/reel/Dg32NPfRzgl/
+
+## 647 · Headings at least 1.5x body
+
+**Category:** @arshan.adili — Design Details
+
+**What it does (plain English):** A heading only slightly bigger than body text does not read as a heading.
+
+**Best used on:** App screens, articles, dashboards
+
+**Copy-paste prompt (replace [BRACKETS]):** Set headings in [screen] to at least 1.5x the body size, or compensate with clearly heavier weight and spacing, so hierarchy is obvious at a glance. Keep the scale consistent across screens. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Giant headings that push content off small screens.
+
+**Source reel:** @arshan.adili — Almost the same size looks like a mistake
+(12 Dec 2026) https://www.instagram.com/reel/Dg32NPfRzgl/
+
+## 648 · Two greys: same or clearly apart
+
+**Category:** @arshan.adili — Design Details
+
+**What it does (plain English):** Near-identical greys look like a rendering bug; separate them or merge them.
+
+**Best used on:** UI colour systems, text hierarchy
+
+**Copy-paste prompt (replace [BRACKETS]):** Reduce [screen] to a small grey scale where each step is clearly apart (primary text, secondary text, borders/backgrounds), all meeting contrast needs. Merge greys that are almost the same. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Secondary grey so light it fails contrast on real screens.
+
+**Source reel:** @arshan.adili — Almost the same size looks like a mistake
+(12 Dec 2026) https://www.instagram.com/reel/Dg32NPfRzgl/
+
+## 649 · Two corner sizes: same or clearly different
+
+**Category:** @arshan.adili — Design Details
+
+**What it does (plain English):** Almost-matching corner radii across cards and buttons look accidental.
+
+**Best used on:** Cards, buttons, inputs, sheets
+
+**Copy-paste prompt (replace [BRACKETS]):** Standardise corner radii in [app/site]: one radius for cards, one clearly different for buttons/inputs if needed, applied everywhere. Nested elements use a smaller radius than their container by the padding amount. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Every component inventing its own radius.
+
+**Source reel:** @arshan.adili — Almost the same size looks like a mistake
+(12 Dec 2026) https://www.instagram.com/reel/Dg32NPfRzgl/
+
+## 650 · Icons same size or clearly bigger than text
+
+**Category:** @arshan.adili — Design Details
+
+**What it does (plain English):** An icon slightly larger than its label looks misaligned; match it or scale it up.
+
+**Best used on:** Menus, lists, buttons
+
+**Copy-paste prompt (replace [BRACKETS]):** Size icons next to text in [UI] either equal to the text's cap height or clearly larger with deliberate alignment, optically centred on the text line. Check every row at real size, not zoomed in. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Icons aligned to the text baseline instead of its optical centre.
+
+**Source reel:** @arshan.adili — Almost the same size looks like a mistake
+(12 Dec 2026) https://www.instagram.com/reel/Dg32NPfRzgl/
+
+## 651 · Upscale prompt, clean result
+
+**Category:** @theecommguy — AI prompting
+
+**What it does (plain English):** Asking for a clean upscale of the original photo beats flashy AI effects that scream generated.
+
+**Best used on:** Product photos, hero images
+
+**Copy-paste prompt (replace [BRACKETS]):** Edit [original product photo] with one instruction: upscale it cleanly. Keep the product, label and colours exact, sharpen detail, remove noise, and use a plain [background]. No added glow, floating objects or invented text. Compare against the original at full size before publishing. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Upscaling that quietly redesigns the product or its label.
+
+**Source reel:** @theecommguy — Brand-approved AI product visuals, not AI slop
+(25 Oct 2026) https://www.instagram.com/reel/De7_Oxqtvxs/
+
+## 652 · Studio-design product render
+
+**Category:** @theecommguy — AI prompting
+
+**What it does (plain English):** A tidy studio treatment makes a cluttered product collage look brand-approved.
+
+**Best used on:** Shop product images, ads
+
+**Copy-paste prompt (replace [BRACKETS]):** Restyle [product photo] as a studio design shot: product large and centred on a simple [surface/background], soft even light, one clear shadow, nothing else competing in frame. Keep packaging text exact and readable. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Studio look with warped labels or extra products appearing.
+
+**Source reel:** @theecommguy — Brand-approved AI product visuals, not AI slop
+(25 Oct 2026) https://www.instagram.com/reel/De7_Oxqtvxs/
+
+## 653 · Soft and elegant scene
+
+**Category:** @theecommguy — AI prompting
+
+**What it does (plain English):** A calm, soft scene suits premium products better than a busy AI collage.
+
+**Best used on:** Beauty, coffee, home and gift brands
+
+**Copy-paste prompt (replace [BRACKETS]):** Place [product] in a soft, elegant scene: muted [palette], gentle window light, generous empty space, one or two props maximum. The product stays sharp and true to colour; the mood does the selling, not effects. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Soft focus over the product itself, so it looks blurry not premium.
+
+**Source reel:** @theecommguy — Brand-approved AI product visuals, not AI slop
+(25 Oct 2026) https://www.instagram.com/reel/De7_Oxqtvxs/
+
+## 654 · Slop check before publishing
+
+**Category:** @theecommguy — AI prompting
+
+**What it does (plain English):** If the image looks generated at thumbnail size, customers feel it before they read anything.
+
+**Best used on:** All AI product imagery
+
+**Copy-paste prompt (replace [BRACKETS]):** Before publishing [AI image], run a slop check at thumbnail and full size: label text exact, hands/edges clean, no extra objects, colours true, one clear subject. If any check fails, regenerate simpler or use the original photo. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Publishing the flashiest version instead of the truest one.
+
+**Source reel:** @theecommguy — Brand-approved AI product visuals, not AI slop
+(25 Oct 2026) https://www.instagram.com/reel/De7_Oxqtvxs/
+
+## 655 · Date every time-sensitive claim
+
+**Category:** @theecommguy — SEO / AI visibility
+
+**What it does (plain English):** AI systems favour content they can place in time; undated claims get skipped.
+
+**Best used on:** Guides, pricing pages, service pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a visible date or year to every time-sensitive claim in [page] (prices, rules, statistics), and update it when the fact changes. Put the date next to the claim, not buried in a footer. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A fresh date on stale facts.
+
+**Source reel:** @theecommguy — Make content citable by AI search
+(26 Sep 2026) https://www.instagram.com/reel/DdwrlzAo5CE/
+
+## 656 · Specific numbers, not vague claims
+
+**Category:** @theecommguy — SEO / AI visibility
+
+**What it does (plain English):** Exact figures are quotable; 'many customers' is not.
+
+**Best used on:** Landing pages, case studies, FAQs
+
+**Copy-paste prompt (replace [BRACKETS]):** Replace vague claims in [page] with specific true numbers: [count], [percentage], [timeframe]. Only use numbers you can prove, and say what they cover and over what period. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Invented precision that collapses under one question.
+
+**Source reel:** @theecommguy — Make content citable by AI search
+(26 Sep 2026) https://www.instagram.com/reel/DdwrlzAo5CE/
+
+## 657 · Link the original source
+
+**Category:** @theecommguy — SEO / AI visibility
+
+**What it does (plain English):** Linking the primary source makes a fact checkable and citable.
+
+**Best used on:** Blog posts, guides, research pages
+
+**Copy-paste prompt (replace [BRACKETS]):** For every statistic or study mentioned in [page], link directly to the original source next to the claim, with the source name in the link text. Remove any stat you cannot source. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Linking a blog that links a blog that links the study.
+
+**Source reel:** @theecommguy — Make content citable by AI search
+(26 Sep 2026) https://www.instagram.com/reel/DdwrlzAo5CE/
+
+## 658 · Descriptive headings that answer
+
+**Category:** @theecommguy — SEO / AI visibility
+
+**What it does (plain English):** A heading that states the section's answer helps both readers and AI extraction.
+
+**Best used on:** Articles, service pages, help centres
+
+**Copy-paste prompt (replace [BRACKETS]):** Rewrite headings in [page] so each one descriptively states what the section covers or answers, in plain words a customer would search. Keep one H1 and a logical heading order. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Keyword-stuffed headings no human would write.
+
+**Source reel:** @theecommguy — Make content citable by AI search
+(26 Sep 2026) https://www.instagram.com/reel/DdwrlzAo5CE/
+
+## 659 · Define key terms once
+
+**Category:** @theecommguy — SEO / AI visibility
+
+**What it does (plain English):** Ambiguous terms get misquoted; a one-line definition fixes the meaning.
+
+**Best used on:** Service pages, glossaries, technical guides
+
+**Copy-paste prompt (replace [BRACKETS]):** Define each key term in [page] in one plain sentence at first use, then use it consistently. If a term has two meanings in your trade, say which one you mean. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Defining terms with more jargon.
+
+**Source reel:** @theecommguy — Make content citable by AI search
+(26 Sep 2026) https://www.instagram.com/reel/DdwrlzAo5CE/
+
+## 660 · Name real products and platforms
+
+**Category:** @theecommguy — SEO / AI visibility
+
+**What it does (plain English):** Specific names match specific questions; generic descriptions match nothing.
+
+**Best used on:** Guides, comparisons, service pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Name the actual [products/platforms/brands] in [page] instead of generic descriptions, where they are genuinely relevant. Keep comparisons fair and current, with dates. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Name-dropping tools you do not actually use.
+
+**Source reel:** @theecommguy — Make content citable by AI search
+(26 Sep 2026) https://www.instagram.com/reel/DdwrlzAo5CE/
+
+## 661 · Statistics that support the point
+
+**Category:** @theecommguy — SEO / AI visibility
+
+**What it does (plain English):** One relevant, sourced statistic per section beats a wall of claims.
+
+**Best used on:** Landing pages, articles, pitch pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Add one relevant statistic with its source to each main section of [page], placed beside the claim it supports. Cut statistics that decorate rather than prove. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Cherry-picked stats from a different market or decade.
+
+**Source reel:** @theecommguy — Make content citable by AI search
+(26 Sep 2026) https://www.instagram.com/reel/DdwrlzAo5CE/
+
+## 662 · Concise lists AI can extract
+
+**Category:** @theecommguy — SEO / AI visibility
+
+**What it does (plain English):** Short, parallel lists are easy to scan, quote and cite.
+
+**Best used on:** Guides, pricing, feature pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Turn dense paragraphs in [page] into concise lists where the content is genuinely list-shaped: parallel wording, one idea per item, no item longer than two lines. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Turning flowing explanation into bullet soup.
+
+**Source reel:** @theecommguy — Make content citable by AI search
+(26 Sep 2026) https://www.instagram.com/reel/DdwrlzAo5CE/
+
+## 663 · Find your strongest pages first
+
+**Category:** @theecommguy — SEO / AI visibility
+
+**What it does (plain English):** Your homepage and best-sellers carry the authority other pages can borrow.
+
+**Best used on:** SEO audits, shop homepages
+
+**Copy-paste prompt (replace [BRACKETS]):** List the strongest pages on [site] by traffic and links (usually the homepage and best-selling product pages). These are the pages that can pass visibility to weaker ones through internal links. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Assuming the newest page is the strongest.
+
+**Source reel:** @theecommguy — Page 2 to page 1 with homepage internal links
+(15 Oct 2026) https://www.instagram.com/reel/DeiMi9LNvyb/
+
+## 664 · Sort Search Console by position
+
+**Category:** @theecommguy — SEO / AI visibility
+
+**What it does (plain English):** Average position shows which pages are close enough to push onto page one.
+
+**Best used on:** SEO audits, content sites
+
+**Copy-paste prompt (replace [BRACKETS]):** In Google Search Console for [site], sort pages by average position and note the queries each page ranks for. Work from real position data, not guesses about what should rank. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Optimising for a query the page does not rank for at all.
+
+**Source reel:** @theecommguy — Page 2 to page 1 with homepage internal links
+(15 Oct 2026) https://www.instagram.com/reel/DeiMi9LNvyb/
+
+## 665 · Target positions 8 to 20
+
+**Category:** @theecommguy — SEO / AI visibility
+
+**What it does (plain English):** Pages at the bottom of page one or top of page two need the smallest push.
+
+**Best used on:** SEO, e-commerce category pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Shortlist [site] pages ranking around positions 8-20 for a query with real demand. These near-miss pages get internal links and small improvements before any brand-new content. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Spending effort on position 60 pages with no demand.
+
+**Source reel:** @theecommguy — Page 2 to page 1 with homepage internal links
+(15 Oct 2026) https://www.instagram.com/reel/DeiMi9LNvyb/
+
+## 666 · Link near-miss pages from the homepage
+
+**Category:** @theecommguy — SEO / AI visibility
+
+**What it does (plain English):** A relevant homepage link lends authority and discoverability to a near-miss page.
+
+**Best used on:** Homepages, category hubs
+
+**Copy-paste prompt (replace [BRACKETS]):** Add natural, relevant links from [homepage/strong page] to each near-miss page [pages], with descriptive anchor text inside real sections (shop-by, guides, featured), not a hidden link dump. Re-check positions after a few weeks. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Stuffing twenty unrelated links into the footer.
+
+**Source reel:** @theecommguy — Page 2 to page 1 with homepage internal links
+(15 Oct 2026) https://www.instagram.com/reel/DeiMi9LNvyb/
+
+## 667 · One page per person and occasion
+
+**Category:** @theecommguy — SEO / AI visibility
+
+**What it does (plain English):** A page for a specific buyer on a specific occasion matches how people actually search.
+
+**Best used on:** Gift shops, service businesses, e-commerce
+
+**Copy-paste prompt (replace [BRACKETS]):** Create a curated page on [site] for [person] + [occasion] (for example last-minute gifts, gifts for him, gifts for her) with a hand-picked selection, not the whole catalogue. One clear intent per page. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Near-duplicate pages that differ only in the title.
+
+**Source reel:** @theecommguy — Curated occasion pages that rank and get cited
+(5 Oct 2026) https://www.instagram.com/reel/DeITpVFt4u0/
+
+## 668 · Rich text around the selection
+
+**Category:** @theecommguy — SEO / AI visibility
+
+**What it does (plain English):** The words around the products are what search and AI systems read and cite.
+
+**Best used on:** Collection and gift pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Write genuinely useful text on [curated page]: who it is for, how to choose, price ranges, delivery cut-offs with dates. Keep it specific and true; update seasonal details every year. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Thin pages with twelve products and one sentence.
+
+**Source reel:** @theecommguy — Curated occasion pages that rank and get cited
+(5 Oct 2026) https://www.instagram.com/reel/DeITpVFt4u0/
+
+## 669 · Seasonal pages kept current
+
+**Category:** @theecommguy — SEO / AI visibility
+
+**What it does (plain English):** A last-minute page with last year's dates loses trust and rankings.
+
+**Best used on:** Seasonal campaigns, gift guides
+
+**Copy-paste prompt (replace [BRACKETS]):** Keep [seasonal page] live year-round at the same URL, refreshing products, prices and cut-off dates each season. Note the current year in the page where it matters. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Deleting and recreating the page every year, losing its history.
+
+**Source reel:** @theecommguy — Curated occasion pages that rank and get cited
+(5 Oct 2026) https://www.instagram.com/reel/DeITpVFt4u0/
+
+## 670 · Curated, not everything
+
+**Category:** @theecommguy — SEO / AI visibility
+
+**What it does (plain English):** A short, chosen list reads as advice; the full catalogue reads as a warehouse.
+
+**Best used on:** Gift guides, bundles, service packages
+
+**Copy-paste prompt (replace [BRACKETS]):** Curate [page] down to the strongest [8-12] options with a one-line reason for each pick. Link onward to the full range for people who want more. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Calling a page curated when it lists everything.
+
+**Source reel:** @theecommguy — Curated occasion pages that rank and get cited
+(5 Oct 2026) https://www.instagram.com/reel/DeITpVFt4u0/
+
+## 671 · Warm gradient: peach, coral, rust
+
+**Category:** @charles.unemployed — Colour palettes
+
+**What it does (plain English):** Red-to-orange blends read warm and appetising; good for food, bakery and friendly brands.
+
+**Best used on:** Brand heroes, posters, packaging
+
+**Copy-paste prompt (replace [BRACKETS]):** Build the gradient in [hero/poster] from peach #FFC6A8 through coral #FF7F5B to rust #C13B1E, blending out of a pale cream base. Keep text on the pale or rust end for contrast, never mid-coral. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Warm gradient behind white body text that fails contrast.
+
+**Source reel:** @charles.unemployed — Pick your gradient by brand feeling
+(25 Dec 2026) https://www.instagram.com/reel/DhYOXHURKHe/
+
+## 672 · Trustworthy gradient: turquoise, teal, navy
+
+**Category:** @charles.unemployed — Colour palettes
+
+**What it does (plain English):** Blues read reliable; a teal-to-navy blend suits finance, health and tech services.
+
+**Best used on:** Finance, SaaS, service heroes
+
+**Copy-paste prompt (replace [BRACKETS]):** Build the gradient in [hero] from turquoise #30D5C8 through teal #00877B to navy #002244, starting from a pale mint base. Put headlines on the navy end in white, or on the pale base in navy. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Bright turquoise everywhere until it stops feeling trustworthy.
+
+**Source reel:** @charles.unemployed — Pick your gradient by brand feeling
+(25 Dec 2026) https://www.instagram.com/reel/DhYOXHURKHe/
+
+## 673 · Expensive gradient: oatmeal, taupe, charcoal
+
+**Category:** @charles.unemployed — Colour palettes
+
+**What it does (plain English):** Muted neutrals read luxury because they refuse to shout.
+
+**Best used on:** Premium brands, hotels, fashion, portfolios
+
+**Copy-paste prompt (replace [BRACKETS]):** Build the gradient in [hero/poster] from oatmeal #E5D8C8 through taupe #A99A8C to charcoal #3A3732, on an ivory base. Pair with generous spacing and restrained type; saturation would break the effect. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Adding a bright accent colour that cheapens the palette.
+
+**Source reel:** @charles.unemployed — Pick your gradient by brand feeling
+(25 Dec 2026) https://www.instagram.com/reel/DhYOXHURKHe/
+
+## 674 · Futuristic gradient: sky, lilac, electric blue
+
+**Category:** @charles.unemployed — Colour palettes
+
+**What it does (plain English):** Saturated cool colours suit a brand selling the new.
+
+**Best used on:** Tech launches, apps, event graphics
+
+**Copy-paste prompt (replace [BRACKETS]):** Build the gradient in [hero] from sky blue #87CEEB through lilac #C8A2C8 to electric blue #2665FF, out of a pale ice base. Use it for the hero moment only, then calm neutrals for reading areas. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Futuristic gradient on every section until nothing stands out.
+
+**Source reel:** @charles.unemployed — Pick your gradient by brand feeling
+(25 Dec 2026) https://www.instagram.com/reel/DhYOXHURKHe/
+
+## 675 · Hide the action where the content starts
+
+**Category:** @charles.unemployed — App UI / UX
+
+**What it does (plain English):** New items arrive at the top, so the refresh gesture lives at the top too.
+
+**Best used on:** Feeds, inboxes, timelines
+
+**Copy-paste prompt (replace [BRACKETS]):** Place the refresh affordance in [feed] where new content appears: pull down at the top to refresh, with a visible indicator while loading. Keep a button or menu alternative for people who never learn the gesture. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Gesture-only refresh with no discoverable fallback.
+
+**Source reel:** @charles.unemployed — Pull to refresh: design lore
+(25 Dec 2026) https://www.instagram.com/reel/DhYORXMxTYp/
+
+## 676 · Remove the second step
+
+**Category:** @charles.unemployed — App UI / UX
+
+**What it does (plain English):** Pull, stop, lift, tap became just pull: deleting a step created the standard.
+
+**Best used on:** App interactions, forms, checkout
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit [flow] for two-step actions that can become one: if the first gesture already shows intent, let releasing complete it. Keep confirmation only for destructive or paid actions. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Removing confirmation from delete or payment.
+
+**Source reel:** @charles.unemployed — Pull to refresh: design lore
+(25 Dec 2026) https://www.instagram.com/reel/DhYORXMxTYp/
+
+## 677 · Design for the crowded corner
+
+**Category:** @charles.unemployed — App UI / UX
+
+**What it does (plain English):** When both top corners were taken, the solution went above the content instead.
+
+**Best used on:** Mobile headers, toolbars
+
+**Copy-paste prompt (replace [BRACKETS]):** When [mobile header] corners are full, do not squeeze in another icon. Move the action into the content flow, a bottom bar, or behind one clear menu, and test at the smallest phone width. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Five tiny icons fighting in one header row.
+
+**Source reel:** @charles.unemployed — Pull to refresh: design lore
+(25 Dec 2026) https://www.instagram.com/reel/DhYORXMxTYp/
+
+## 678 · Let habits carry the interface
+
+**Category:** @charles.unemployed — App UI / UX
+
+**What it does (plain English):** A gesture people already know needs no tutorial; borrow it instead of inventing one.
+
+**Best used on:** Apps, web apps, dashboards
+
+**Copy-paste prompt (replace [BRACKETS]):** In [app], reuse platform habits (pull to refresh, swipe back, long-press menus) exactly as users expect, with the same feedback. Spend novelty on your product, not on re-teaching basics. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A custom gesture that fights the platform one.
+
+**Source reel:** @charles.unemployed — Pull to refresh: design lore
+(25 Dec 2026) https://www.instagram.com/reel/DhYORXMxTYp/
+
+## 679 · Cybersigilism
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Sharp black sigil-like graphics: aggressive, tribal-tech energy for music and streetwear.
+
+**Best used on:** Music, fashion, gaming graphics
+
+**Copy-paste prompt (replace [BRACKETS]):** Restyle [poster/cover] as cybersigilism: sharp black sigil shapes and spiked linework on a stark ground, one subject, minimal text in a matching sharp face. Check it still reads at thumbnail size. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Sigils so dense the title disappears.
+
+**Source reel:** @charles.unemployed — 10 niche aesthetics for moodboards
+(13 Dec 2026) https://www.instagram.com/reel/Dg5T73NSS5e/
+
+## 680 · Neo-Y2K
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Blue chrome and early-2000s tech optimism, updated rather than copied.
+
+**Best used on:** Tech, fashion, throwback campaigns
+
+**Copy-paste prompt (replace [BRACKETS]):** Restyle [graphic] neo-Y2K: blue chrome shapes, glossy highlights, early-2000s interface hints, clean modern layout underneath. Keep one focal object and readable type. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Copying 2001 clutter instead of its optimism.
+
+**Source reel:** @charles.unemployed — 10 niche aesthetics for moodboards
+(13 Dec 2026) https://www.instagram.com/reel/Dg5T73NSS5e/
+
+## 681 · Hard tech
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Industrial, mechanical product renders with engineered detail.
+
+**Best used on:** Hardware, tools, industrial brands
+
+**Copy-paste prompt (replace [BRACKETS]):** Present [product] as hard tech: precise mechanical rendering, machined materials, technical labels and measurements, dark controlled background. Detail must be accurate, not decorative noise. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Fake technical labels with wrong or nonsense specs.
+
+**Source reel:** @charles.unemployed — 10 niche aesthetics for moodboards
+(13 Dec 2026) https://www.instagram.com/reel/Dg5T73NSS5e/
+
+## 682 · Webcore
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Retro desktop windows and early-web interfaces as deliberate nostalgia.
+
+**Best used on:** Internet culture, apps, editorial
+
+**Copy-paste prompt (replace [BRACKETS]):** Restyle [graphic] as webcore: retro window frames, pixel icons, old-OS chrome around modern content. Keep the actual message readable outside the nostalgia frame. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Real UI that behaves like a 1998 desktop by accident.
+
+**Source reel:** @charles.unemployed — 10 niche aesthetics for moodboards
+(13 Dec 2026) https://www.instagram.com/reel/Dg5T73NSS5e/
+
+## 683 · Space age
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Astronauts, planets and vintage stamps: optimistic retro-futurism.
+
+**Best used on:** Events, education, editorial posters
+
+**Copy-paste prompt (replace [BRACKETS]):** Restyle [poster] space-age: vintage astronaut/planet imagery, stamp-like framing, period type, limited retro palette. Credit or licence any archival imagery used. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Using copyrighted vintage art without checking rights.
+
+**Source reel:** @charles.unemployed — 10 niche aesthetics for moodboards
+(13 Dec 2026) https://www.instagram.com/reel/Dg5T73NSS5e/
+
+## 684 · Tech spec aesthetic
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Minimal technical posters: diagrams, specs and whitespace as the design.
+
+**Best used on:** Product launches, engineering brands
+
+**Copy-paste prompt (replace [BRACKETS]):** Lay out [poster/page] as a tech-spec sheet: product large, callout lines to true specifications, mono labels, generous whitespace, one accent colour. Every spec shown must be real. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Invented specifications for visual balance.
+
+**Source reel:** @charles.unemployed — 10 niche aesthetics for moodboards
+(13 Dec 2026) https://www.instagram.com/reel/Dg5T73NSS5e/
+
+## 685 · Cyber angel
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Glowing winged figures and soft light: ethereal meets digital.
+
+**Best used on:** Music, beauty, fantasy brands
+
+**Copy-paste prompt (replace [BRACKETS]):** Restyle [graphic] cyber-angel: luminous winged figure, soft glow, pale palette with one bright accent, dreamy type. Keep faces and hands clean at full size if AI-generated. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Glow so strong the subject washes out.
+
+**Source reel:** @charles.unemployed — 10 niche aesthetics for moodboards
+(13 Dec 2026) https://www.instagram.com/reel/Dg5T73NSS5e/
+
+## 686 · Heisei retro
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Cute Japanese retro objects and rooms: warm, playful nostalgia.
+
+**Best used on:** Lifestyle, stationery, youth brands
+
+**Copy-paste prompt (replace [BRACKETS]):** Restyle [graphic] Heisei-retro: cute period objects, warm film colours, playful rounded type, cosy clutter kept tidy. Borrow the mood, not another brand's characters. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Using licensed characters you do not own.
+
+**Source reel:** @charles.unemployed — 10 niche aesthetics for moodboards
+(13 Dec 2026) https://www.instagram.com/reel/Dg5T73NSS5e/
+
+## 687 · Ethereal
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Dreamy forest light and soft beams: calm, spiritual, premium.
+
+**Best used on:** Wellness, retreats, fragrance
+
+**Copy-paste prompt (replace [BRACKETS]):** Restyle [hero/poster] ethereal: soft natural light beams, misty greens or pale golds, slow spacious composition, light elegant type with strong contrast where text sits. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Pale text on pale light that nobody can read.
+
+**Source reel:** @charles.unemployed — 10 niche aesthetics for moodboards
+(13 Dec 2026) https://www.instagram.com/reel/Dg5T73NSS5e/
+
+## 688 · Shibuya punk
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Vibrant Tokyo street fashion energy: colour, layers, attitude.
+
+**Best used on:** Fashion, music, youth campaigns
+
+**Copy-paste prompt (replace [BRACKETS]):** Restyle [graphic] Shibuya-punk: saturated street colours, layered fashion imagery, bold mixed type, controlled chaos with one clear focal point. Preview at feed size before posting. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Chaos with no focal point and unreadable title.
+
+**Source reel:** @charles.unemployed — 10 niche aesthetics for moodboards
+(13 Dec 2026) https://www.instagram.com/reel/Dg5T73NSS5e/
+
+## 689 · API: asking another app
+
+**Category:** @arshan.adili — AI prompting
+
+**What it does (plain English):** An API is how your app asks another service for something, like weather or payments.
+
+**Best used on:** Working with AI builders, integrations
+
+**Copy-paste prompt (replace [BRACKETS]):** When asking [AI builder] for an integration, say: connect [app] to [service] via its API to fetch [data] when [event]. Show a loading state, an error message if the service is down, and never expose secret keys in front-end code. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Pasting a secret API key into public code.
+
+**Source reel:** @arshan.adili — Vibe coder vocab, episode 1: five words
+(25 Dec 2026) https://www.instagram.com/reel/DhYpes4SXTT/
+
+## 690 · Database: where the app keeps its stuff
+
+**Category:** @arshan.adili — AI prompting
+
+**What it does (plain English):** Records like bookings and users live in a database, not in the page.
+
+**Best used on:** App planning, AI builders
+
+**Copy-paste prompt (replace [BRACKETS]):** Tell [AI builder] exactly what [app] must store in its database: [records and fields], who can see each record, and what happens on delete. Ask for a backup/export path before launch. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Storing real customer data with no access rules.
+
+**Source reel:** @arshan.adili — Vibe coder vocab, episode 1: five words
+(25 Dec 2026) https://www.instagram.com/reel/DhYpes4SXTT/
+
+## 691 · Backend: the part nobody sees
+
+**Category:** @arshan.adili — AI prompting
+
+**What it does (plain English):** Payments, holding seats and sending emails happen behind the screen.
+
+**Best used on:** App planning, quoting app work
+
+**Copy-paste prompt (replace [BRACKETS]):** List the backend jobs for [app] separately from screens: [payments, emails, holds, permissions]. Ask [AI builder] to confirm each job runs server-side and cannot be faked from the browser. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Trusting the browser to confirm payment.
+
+**Source reel:** @arshan.adili — Vibe coder vocab, episode 1: five words
+(25 Dec 2026) https://www.instagram.com/reel/DhYpes4SXTT/
+
+## 692 · Frontend: the part they tap
+
+**Category:** @arshan.adili — AI prompting
+
+**What it does (plain English):** The frontend is every screen, button and state the user touches.
+
+**Best used on:** App planning, design briefs
+
+**Copy-paste prompt (replace [BRACKETS]):** Brief the frontend of [app] screen by screen: [screens], the one main action per screen, empty/loading/error states, and 360px mobile layout first. Screens without states are unfinished. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Designing only the happy-path screen.
+
+**Source reel:** @arshan.adili — Vibe coder vocab, episode 1: five words
+(25 Dec 2026) https://www.instagram.com/reel/DhYpes4SXTT/
+
+## 693 · Deploy: putting the latest version live
+
+**Category:** @arshan.adili — AI prompting
+
+**What it does (plain English):** Deploying publishes the built, tested version to real users.
+
+**Best used on:** App launches, website updates
+
+**Copy-paste prompt (replace [BRACKETS]):** Before deploying [app/site], run a checklist: test on a real phone, check forms and payments end to end, confirm backups, then deploy and re-check the live version. Keep the previous version restorable. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Deploying untested on a Friday night with no rollback.
+
+**Source reel:** @arshan.adili — Vibe coder vocab, episode 1: five words
+(25 Dec 2026) https://www.instagram.com/reel/DhYpes4SXTT/
+
+## 694 · Handoff: the goal
+
+**Category:** @arshan.adili — AI prompting
+
+**What it does (plain English):** One line stating what done looks like stops the next session drifting.
+
+**Best used on:** AI coding sessions, team handovers
+
+**Copy-paste prompt (replace [BRACKETS]):** Start [HANDOFF.md] with the goal in one sentence: what is being built or fixed, for whom, and what success looks like. Everything else in the file serves that line. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A handoff that is only a chat transcript dump.
+
+**Source reel:** @arshan.adili — What goes in a handoff file
+(7 Dec 2026) https://www.instagram.com/reel/DgrNQErOlhK/
+
+## 695 · Handoff: where things stand
+
+**Category:** @arshan.adili — AI prompting
+
+**What it does (plain English):** Current state, honestly stated, is what the next session actually needs.
+
+**Best used on:** AI coding sessions, project handovers
+
+**Copy-paste prompt (replace [BRACKETS]):** In [HANDOFF.md], state where things stand right now: what works, what is half-done, what is untouched, with dates. Mark guesses as guesses. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Writing 'almost done' when nothing is verified.
+
+**Source reel:** @arshan.adili — What goes in a handoff file
+(7 Dec 2026) https://www.instagram.com/reel/DgrNQErOlhK/
+
+## 696 · Handoff: files involved
+
+**Category:** @arshan.adili — AI prompting
+
+**What it does (plain English):** Naming the exact files saves the next session from searching the whole project.
+
+**Best used on:** AI coding sessions, debugging
+
+**Copy-paste prompt (replace [BRACKETS]):** List the files involved in [task] with one line each on why they matter, including config and data files. Note any file that must not be changed. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Listing folders instead of the specific files.
+
+**Source reel:** @arshan.adili — What goes in a handoff file
+(7 Dec 2026) https://www.instagram.com/reel/DgrNQErOlhK/
+
+## 697 · Handoff: what changed
+
+**Category:** @arshan.adili — AI prompting
+
+**What it does (plain English):** A short change list prevents re-doing or undoing finished work.
+
+**Best used on:** AI coding sessions, releases
+
+**Copy-paste prompt (replace [BRACKETS]):** Record what changed in [HANDOFF.md]: each change, where, and how it was verified. Separate verified changes from unverified ones. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Claiming a fix works because the code looks right.
+
+**Source reel:** @arshan.adili — What goes in a handoff file
+(7 Dec 2026) https://www.instagram.com/reel/DgrNQErOlhK/
+
+## 698 · Handoff: what failed and why
+
+**Category:** @arshan.adili — AI prompting
+
+**What it does (plain English):** Failed attempts are gold: they stop the next session repeating them.
+
+**Best used on:** AI coding sessions, debugging
+
+**Copy-paste prompt (replace [BRACKETS]):** Write what failed in [task] and why, including error messages and dead ends already tried. Add 'do not repeat' notes where a path is proven wrong. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Hiding failures to look competent.
+
+**Source reel:** @arshan.adili — What goes in a handoff file
+(7 Dec 2026) https://www.instagram.com/reel/DgrNQErOlhK/
+
+## 699 · Handoff: the next step
+
+**Category:** @arshan.adili — AI prompting
+
+**What it does (plain English):** One clear next step lets a fresh session start immediately.
+
+**Best used on:** AI coding sessions, team handovers
+
+**Copy-paste prompt (replace [BRACKETS]):** End [HANDOFF.md] with the single next step, small enough to start at once, plus how to verify it. Then a fresh chat can be told: read the handoff file and continue from the next step. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Five competing next steps with no order.
+
+**Source reel:** @arshan.adili — What goes in a handoff file
+(7 Dec 2026) https://www.instagram.com/reel/DgrNQErOlhK/
+
+## 700 · Labels above fields, never vanishing
+
+**Category:** @arshan.adili — Forms / UX
+
+**What it does (plain English):** Placeholder labels disappear when typing, and users forget what the field was.
+
+**Best used on:** Signup, checkout and contact forms
+
+**Copy-paste prompt (replace [BRACKETS]):** Rewrite [form] so every field has a permanent label above it that never disappears. Placeholders may show an example format only, never the label itself. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Grey placeholder text as the only label.
+
+**Source reel:** @arshan.adili — One of these signup forms is AI slop
+(11 Dec 2026) https://www.instagram.com/reel/Dg0gIq1SISJ/
+
+## 701 · Validate as they type
+
+**Category:** @arshan.adili — Forms / UX
+
+**What it does (plain English):** Checking each field when it is filled beats a wall of errors after submit.
+
+**Best used on:** Signup, checkout, booking forms
+
+**Copy-paste prompt (replace [BRACKETS]):** Validate each field in [form] as the user completes it: a clear tick or message beside the field, in plain words, without moving the layout. Final submit re-checks everything server-side too. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Red errors while the user is still mid-typing.
+
+**Source reel:** @arshan.adili — One of these signup forms is AI slop
+(11 Dec 2026) https://www.instagram.com/reel/Dg0gIq1SISJ/
+
+## 702 · Errors next to the field
+
+**Category:** @arshan.adili — Forms / UX
+
+**What it does (plain English):** An error at the top of the page makes users hunt for the problem.
+
+**Best used on:** All forms
+
+**Copy-paste prompt (replace [BRACKETS]):** Show each error in [form] directly beside its field, saying what is wrong and how to fix it, and move focus to the first problem on submit. Keep entered data intact. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Clearing the whole form after one mistake.
+
+**Source reel:** @arshan.adili — One of these signup forms is AI slop
+(11 Dec 2026) https://www.instagram.com/reel/Dg0gIq1SISJ/
+
+## 703 · One fix prompt for the whole form
+
+**Category:** @arshan.adili — Forms / UX
+
+**What it does (plain English):** A single precise prompt can rewrite a slop form into a usable one.
+
+**Best used on:** AI-built forms and landing pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Ask [AI builder]: rewrite my signup form so every field has a label above it that never disappears, each field is checked the moment it is filled, and errors show next to the field while people type, not after submit. Keep [fields] and the submit destination unchanged. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Asking for a prettier form instead of a usable one.
+
+**Source reel:** @arshan.adili — One of these signup forms is AI slop
+(11 Dec 2026) https://www.instagram.com/reel/Dg0gIq1SISJ/
+
+## 704 · Vault pop-up: typing turns the lock
+
+**Category:** @theecommguy — E-commerce / Pop-ups
+
+**What it does (plain English):** Each character typed rotates a vault dial; a valid email opens it onto the real offer.
+
+**Best used on:** Email capture, first-order discount
+
+**Copy-paste prompt (replace [BRACKETS]):** Build an email pop-up for [shop] shaped as a vault: every character typed in the email field rotates the dial a step, and a valid address opens the door to reveal [real offer]. Show the offer terms in plain text too, keep a clear close button, and never show it more than once per visitor. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Fake urgency or an offer that does not exist.
+
+**Source reel:** @theecommguy — Ten email pop-ups that earn the signup (26 Dec 2026) https://www.instagram.com/reel/DhbPAFVi0WA/
+
+## 705 · Melting-price pop-up
+
+**Category:** @theecommguy — E-commerce / Pop-ups
+
+**What it does (plain English):** The old price visibly melts away as the visitor types, landing on the lower real price.
+
+**Best used on:** Sale capture, product pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a pop-up for [product] where typing an email melts the [old price] down to the [real new price], digits softening and settling. State both prices as readable text, send the code by email as promised, and keep the close control obvious. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Melting to a price checkout will not honour.
+
+**Source reel:** @theecommguy — Ten email pop-ups that earn the signup (26 Dec 2026) https://www.instagram.com/reel/DhbPAFVi0WA/
+
+## 706 · Light-switch offer pop-up
+
+**Category:** @theecommguy — E-commerce / Pop-ups
+
+**What it does (plain English):** Flipping a switch lights the offer up in neon after signup.
+
+**Best used on:** Free-shipping capture, dark hero sections
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a pop-up for [shop] with a physical light switch: entering an email and flipping it lights [real offer] in neon. The switch must work by keyboard, the offer must read clearly with the glow off, and reduced-motion users get a simple fade. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Glow so strong the offer text is unreadable.
+
+**Source reel:** @theecommguy — Ten email pop-ups that earn the signup (26 Dec 2026) https://www.instagram.com/reel/DhbPAFVi0WA/
+
+## 707 · Scratch-card pop-up
+
+**Category:** @theecommguy — E-commerce / Pop-ups
+
+**What it does (plain English):** Scratching foil with finger or cursor reveals the discount before claiming it.
+
+**Best used on:** Promotions, seasonal campaigns
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a scratch-card email pop-up for [campaign]: visitors scratch the foil to reveal [real discount], then claim it with their email. Provide a tap-to-reveal alternative for keyboard and reduced-motion users, and show the expiry date in plain text. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Randomised prizes with undisclosed odds or terms.
+
+**Source reel:** @theecommguy — Ten email pop-ups that earn the signup (26 Dec 2026) https://www.instagram.com/reel/DhbPAFVi0WA/
+
+## 708 · Wax-seal private-offer pop-up
+
+**Category:** @theecommguy — E-commerce / Pop-ups
+
+**What it does (plain English):** Breaking a wax seal on an envelope reveals a private offer inside.
+
+**Best used on:** VIP lists, launches, premium brands
+
+**Copy-paste prompt (replace [BRACKETS]):** Build an envelope pop-up for [brand]: cracking the wax seal opens a private offer card, claimed with an email address. Keep the seal break under 600ms, label the button in words as well as imagery, and make closing effortless. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Calling an offer private when everyone gets it.
+
+**Source reel:** @theecommguy — Ten email pop-ups that earn the signup (26 Dec 2026) https://www.instagram.com/reel/DhbPAFVi0WA/
+
+## 709 · Golden-ticket early-access pop-up
+
+**Category:** @theecommguy — E-commerce / Pop-ups
+
+**What it does (plain English):** Dragging a golden ticket out of its slot earns early access.
+
+**Best used on:** Product drops, waitlists, launches
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a golden-ticket pop-up for [launch]: dragging the ticket out (or tapping it) opens early-access signup by email. State exactly what early access means and when, and give non-drag users an identical button. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Early access that is not actually earlier.
+
+**Source reel:** @theecommguy — Ten email pop-ups that earn the signup (26 Dec 2026) https://www.instagram.com/reel/DhbPAFVi0WA/
+
+## 710 · Mystery-gift pop-up
+
+**Category:** @theecommguy — E-commerce / Pop-ups
+
+**What it does (plain English):** Picking one gift box and entering an email blows the lid off the reward.
+
+**Best used on:** Promotions, gamified capture
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a mystery-gift pop-up for [shop]: the visitor picks one of [3] boxes, enters an email, and the lid opens on [real reward]. Every box must contain a stated real reward, with terms visible before signup. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Empty boxes or rewards smaller than implied.
+
+**Source reel:** @theecommguy — Ten email pop-ups that earn the signup (26 Dec 2026) https://www.instagram.com/reel/DhbPAFVi0WA/
+
+## 711 · Paper-plane form flight
+
+**Category:** @theecommguy — E-commerce / Pop-ups
+
+**What it does (plain English):** On send, the form folds into a paper plane and flies to an inbox icon with the code.
+
+**Best used on:** Newsletter signup, contact forms
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate the [newsletter form] success state: on send the card folds into a paper plane, flies to an inbox icon, and lands showing [code] plus a plain-text confirmation. Keep the code copyable as text and skip the flight for reduced-motion users. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Hiding the code inside the animation only.
+
+**Source reel:** @theecommguy — Ten email pop-ups that earn the signup (26 Dec 2026) https://www.instagram.com/reel/DhbPAFVi0WA/
+
+## 712 · Instant-photo developing pop-up
+
+**Category:** @theecommguy — E-commerce / Pop-ups
+
+**What it does (plain English):** Each letter typed develops a Polaroid-style photo of the new drop.
+
+**Best used on:** New-drop teasers, lookbooks
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a pop-up for [drop] where typing an email gradually develops an instant photo of the product, fully clear on a valid address. Add alt text describing the product and a text summary so nobody needs the image to decide. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Teasing a product that will not launch as shown.
+
+**Source reel:** @theecommguy — Ten email pop-ups that earn the signup (26 Dec 2026) https://www.instagram.com/reel/DhbPAFVi0WA/
+
+## 713 · Choose-your-reward slider pop-up
+
+**Category:** @theecommguy — E-commerce / Pop-ups
+
+**What it does (plain English):** A slider lets the visitor pick their reward before claiming it with email.
+
+**Best used on:** Capture where two offers compete
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a pop-up for [shop] with a slider between [offer A] and [offer B]: the visitor chooses, then claims with email. Both offers must be real, the chosen one must be the one emailed, and the slider needs keyboard arrows and a text label. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Defaulting people into the worse offer silently.
+
+**Source reel:** @theecommguy — Ten email pop-ups that earn the signup (26 Dec 2026) https://www.instagram.com/reel/DhbPAFVi0WA/
+
+## 714 · One bold instruction, full creative control
+
+**Category:** @theecommguy — AI workflow / Video
+
+**What it does (plain English):** Giving an AI editor one clear creative brief instead of micromanaging every cut.
+
+**Best used on:** AI video edits, creative experiments
+
+**Copy-paste prompt (replace [BRACKETS]):** Brief [AI editor] on [raw footage] with one bold instruction, [creative goal], plus hard limits: length, captions, brand colours, and anything that must not appear. Ask for the edit and a short list of choices it made, then review before publishing. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** No limits at all on client or brand work.
+
+**Source reel:** @theecommguy — Handing a whole video edit to Claude (23 Oct 2026) https://www.instagram.com/reel/De2sOzst03G/
+
+## 715 · Terminal-log overlay as storytelling
+
+**Category:** @theecommguy — AI workflow / Video
+
+**What it does (plain English):** A live command log in the corner shows the AI thinking while it edits.
+
+**Best used on:** Build-in-public videos, product demos
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a terminal-style overlay to [video/page] that logs each step as it happens, in short plain commands a viewer can follow. Keep it in a corner, never over faces or captions, and make the same log available as text afterwards. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Fake log lines that do not match what happened.
+
+**Source reel:** @theecommguy — Handing a whole video edit to Claude (23 Oct 2026) https://www.instagram.com/reel/De2sOzst03G/
+
+## 716 · Glitch, zoom and grade as punctuation
+
+**Category:** @theecommguy — AI workflow / Video
+
+**What it does (plain English):** Short effects mark beats in a talking video instead of decorating everything.
+
+**Best used on:** Short-form video, launch clips
+
+**Copy-paste prompt (replace [BRACKETS]):** Edit [talking video] with effects only on beats: a quick zoom on the key line, a brief glitch on the twist, a grade change for the closing section. Captions stay readable throughout and effects stop if the viewer prefers reduced motion. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Effects on every sentence until nothing stands out.
+
+**Source reel:** @theecommguy — Handing a whole video edit to Claude (23 Oct 2026) https://www.instagram.com/reel/De2sOzst03G/
+
+## 717 · Slit-scan and clone-grid moments
+
+**Category:** @theecommguy — AI workflow / Video
+
+**What it does (plain English):** One impossible visual moment makes a simple video memorable.
+
+**Best used on:** Hero videos, social clips
+
+**Copy-paste prompt (replace [BRACKETS]):** Give [video] one signature moment: a slit-scan stretch or a clone grid of the subject, held under two seconds, then back to clean footage. Use it once, keep captions clear of it, and provide a calm version for reduced-motion viewers. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Repeating the trick until it reads as a filter.
+
+**Source reel:** @theecommguy — Handing a whole video edit to Claude (23 Oct 2026) https://www.instagram.com/reel/De2sOzst03G/
+
+## 718 · Post the experiment as-is, honestly
+
+**Category:** @theecommguy — AI workflow / Video
+
+**What it does (plain English):** Publishing the AI result unchanged, labelled as an experiment, builds trust.
+
+**Best used on:** Creator content, AI experiments
+
+**Copy-paste prompt (replace [BRACKETS]):** Run [AI experiment] in public: state the rules before the result, publish the output unchanged, and label clearly what the AI made. Report what worked and what failed in plain words; never quietly fix the result and still call it untouched. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Secretly editing the result before claiming it is raw.
+
+**Source reel:** @theecommguy — Handing a whole video edit to Claude (23 Oct 2026) https://www.instagram.com/reel/De2sOzst03G/
+
+## 719 · Copy visual style onto a new product
+
+**Category:** @theecommguy — Brand visuals
+
+**What it does (plain English):** Sampling one product's colours and graphics and applying them to a plain shape keeps a range on-brand.
+
+**Best used on:** Product mockups, range extensions
+
+**Copy-paste prompt (replace [BRACKETS]):** Take the visual style of [hero product photo] — palette, label layout, typography feel — and apply it to [plain product shape] for a mockup. Keep the new product's shape and name exact, then check colours and label text at full size before showing anyone. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Copying another brand's trade dress for real products.
+
+**Source reel:** @theecommguy — Copy a brand visual style onto new products (14 Oct 2026) https://www.instagram.com/reel/DefbYxdiVod/
+
+## 720 · One style, whole product family
+
+**Category:** @theecommguy — Brand visuals
+
+**What it does (plain English):** Applying the same sampled style across several shapes previews a full range fast.
+
+**Best used on:** Range planning, pitch visuals
+
+**Copy-paste prompt (replace [BRACKETS]):** Generate [4] product mockups for [brand] from one approved style reference: same palette, label system and lighting on each shape. Line them up at one size, check they read as one family, and label every image as a concept mockup. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Presenting concept mockups as finished products.
+
+**Source reel:** @theecommguy — Copy a brand visual style onto new products (14 Oct 2026) https://www.instagram.com/reel/DefbYxdiVod/
+
+## 721 · Style reference beats describing colours
+
+**Category:** @theecommguy — Brand visuals
+
+**What it does (plain English):** Pointing at an approved image transfers brand feel better than listing hex codes.
+
+**Best used on:** AI image briefs, brand work
+
+**Copy-paste prompt (replace [BRACKETS]):** Brief [AI image tool] with [approved reference image] as the style source for [new visual], and state what must stay unchanged: product shape, name spelling, label position. Reject any result that changes the product itself, however pretty. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A reference image you do not have rights to use.
+
+**Source reel:** @theecommguy — Copy a brand visual style onto new products (14 Oct 2026) https://www.instagram.com/reel/DefbYxdiVod/
+
+## 722 · Brand-consistency check before publishing
+
+**Category:** @theecommguy — Brand visuals
+
+**What it does (plain English):** A final side-by-side check catches off-brand colours and warped labels.
+
+**Best used on:** Social posts, product launches
+
+**Copy-paste prompt (replace [BRACKETS]):** Before publishing [AI visual], place it beside [approved brand image] and check: palette match, logo and name spelling, label readability, lighting direction. Fix or regenerate anything that fails; never publish a warped label. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Checking only at thumbnail size.
+
+**Source reel:** @theecommguy — Copy a brand visual style onto new products (14 Oct 2026) https://www.instagram.com/reel/DefbYxdiVod/
+
+## 723 · Verify free-tool claims before switching
+
+**Category:** @theecommguy — AI workflow / Tools
+
+**What it does (plain English):** Headline claims about free replacements need checking against your real files and features.
+
+**Best used on:** Tool evaluations, cost cutting
+
+**Copy-paste prompt (replace [BRACKETS]):** Evaluate [free alternative] against [current paid tool] using my real files: open [sample project], test the [5] features I use weekly, export and reopen the result. Report what worked, what failed, and the true cost, with sources; do not repeat marketing claims as facts. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Switching a whole workflow on a headline claim.
+
+**Source reel:** @theecommguy — Free open-source creative-suite alternatives (10 Oct 2026) https://www.instagram.com/reel/DeVI9IViilx/
+
+## 724 · Familiar interface lowers switching cost
+
+**Category:** @theecommguy — AI workflow / Tools
+
+**What it does (plain English):** A replacement that mirrors the layout people know needs almost no retraining.
+
+**Best used on:** Tool rollouts, team software
+
+**Copy-paste prompt (replace [BRACKETS]):** When choosing [replacement tool], prefer the one whose layout matches [current tool] where my team already works: same panels, shortcuts and file formats. Pilot it on one real project and measure retraining time before rolling out. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Familiar looks hiding missing core features.
+
+**Source reel:** @theecommguy — Free open-source creative-suite alternatives (10 Oct 2026) https://www.instagram.com/reel/DeVI9IViilx/
+
+## 725 · Open-source stack audit
+
+**Category:** @theecommguy — AI workflow / Tools
+
+**What it does (plain English):** Listing every paid creative tool and its open alternative shows where money actually goes.
+
+**Best used on:** Agency costs, solo creators
+
+**Copy-paste prompt (replace [BRACKETS]):** Audit my creative stack: list each paid tool, monthly cost, features I actually use, and the best open-source alternative for each. Recommend switching only where the alternative passed a test on my own files, and total the honest saving. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Counting savings from tools you still need.
+
+**Source reel:** @theecommguy — Free open-source creative-suite alternatives (10 Oct 2026) https://www.instagram.com/reel/DeVI9IViilx/
+
+## 726 · Free office suite for client documents
+
+**Category:** @theecommguy — AI workflow / Tools
+
+**What it does (plain English):** Free document, sheet and deck tools cover most client paperwork if formats survive.
+
+**Best used on:** Proposals, invoices, reports
+
+**Copy-paste prompt (replace [BRACKETS]):** Test [free office suite] on my real [proposal/invoice/report]: open, edit, export to PDF and DOCX, and check fonts, tables and totals survive. Use it only for document types that pass, and keep the paid tool for anything that breaks. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Sending a client a document with shifted tables.
+
+**Source reel:** @theecommguy — Free open-source creative-suite alternatives (10 Oct 2026) https://www.instagram.com/reel/DeVI9IViilx/
+
+## 727 · Editorial brutalist: huge headline, tiny text
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Scale contrast between a giant headline and small labels creates the editorial brutalist look.
+
+**Best used on:** Posters, hero sections, covers
+
+**Copy-paste prompt (replace [BRACKETS]):** Design [poster/hero] in an editorial brutalist style: a huge condensed headline, tiny label text, a modular grid of boxes, and one letter breaking out of the grid. Keep body text genuinely readable and check the layout at mobile width. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Tiny text that carries essential information.
+
+**Source reel:** @charles.unemployed — Three poster aesthetics: brutalist, botanical, industrial sci-fi (26 Dec 2026) https://www.instagram.com/reel/Dha6F9mRCJw/
+
+## 728 · Modular grid of boxes
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Dividing the page into visible boxes gives brutalist layouts their structure.
+
+**Best used on:** Editorial pages, portfolios
+
+**Copy-paste prompt (replace [BRACKETS]):** Lay out [page] on a visible modular grid of boxes with hairline rules, one element per box, and deliberate empty boxes for air. Align everything to the grid except one chosen break, and keep tap targets and reading order intact. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Boxes so rigid the content cannot breathe.
+
+**Source reel:** @charles.unemployed — Three poster aesthetics: brutalist, botanical, industrial sci-fi (26 Dec 2026) https://www.instagram.com/reel/Dha6F9mRCJw/
+
+## 729 · Letters breaking out of the grid
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** One oversized letter escaping its box is the memorable move in a strict grid.
+
+**Best used on:** Posters, section headers
+
+**Copy-paste prompt (replace [BRACKETS]):** In [grid layout], let one letter of [headline] break out of its box at large scale while everything else stays aligned. Do it once per page, keep the word readable, and make sure nothing overlaps body text on mobile. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Every letter escaping until the grid means nothing.
+
+**Source reel:** @charles.unemployed — Three poster aesthetics: brutalist, botanical, industrial sci-fi (26 Dec 2026) https://www.instagram.com/reel/Dha6F9mRCJw/
+
+## 730 · Botanical: tight crop, old serif, hand-painted colour
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** A cropped botanical plate with a classic serif and hand-coloured tones reads instantly as botanical.
+
+**Best used on:** Covers, invitations, editorial
+
+**Copy-paste prompt (replace [BRACKETS]):** Design [cover/page] in a botanical style: a super tight crop of [plant image] running off the page, an old-fashioned serif for the title, and hand-painted colour tones. Use only images you have rights to, and keep title contrast strong over the artwork. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Using archive artwork without checking its licence.
+
+**Source reel:** @charles.unemployed — Three poster aesthetics: brutalist, botanical, industrial sci-fi (26 Dec 2026) https://www.instagram.com/reel/Dha6F9mRCJw/
+
+## 731 · Public-domain archive imagery
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Museum open-access collections supply real historical artwork for free, legally.
+
+**Best used on:** Posters, editorial, social graphics
+
+**Copy-paste prompt (replace [BRACKETS]):** Source [historical artwork] from a museum open-access collection, confirm its licence on the item page, and record the credit line. Build the design around the artwork's own colours instead of recolouring it into the brand palette. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Assuming old means public domain everywhere.
+
+**Source reel:** @charles.unemployed — Three poster aesthetics: brutalist, botanical, industrial sci-fi (26 Dec 2026) https://www.instagram.com/reel/Dha6F9mRCJw/
+
+## 732 · Industrial sci-fi: squared letters, hazard stripes
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Cut-corner squared type, 45-degree hazard stripes and one orange label make industrial sci-fi.
+
+**Best used on:** Tech posters, event graphics
+
+**Copy-paste prompt (replace [BRACKETS]):** Design [poster/page] in an industrial sci-fi style: squared letters with cut corners, black-and-white hazard stripes at 45 degrees as a border accent, and one orange label. Keep stripes away from body text and check contrast for every label. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Hazard stripes behind paragraphs.
+
+**Source reel:** @charles.unemployed — Three poster aesthetics: brutalist, botanical, industrial sci-fi (26 Dec 2026) https://www.instagram.com/reel/Dha6F9mRCJw/
+
+## 733 · Micrographics: tiny labels on a big photo
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Military-gear style micro labels over a motion-blurred sports photo create the micrographics look.
+
+**Best used on:** Sports posters, hero images
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a micrographics poster from [action photo]: crop the subject to fill the frame, add directional motion blur, a restrained colour grade and grain, then overlay tiny technical labels, a barcode motif and one large header number in a corner. Keep labels decorative, never carrying real information. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Tiny labels pretending to be real data.
+
+**Source reel:** @charles.unemployed — Micrographics sports poster (26 Dec 2026) https://www.instagram.com/reel/Dha6Ap7RIOU/
+
+## 734 · Motion blur implies speed
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Blurring the background along the direction of travel makes a still subject feel fast.
+
+**Best used on:** Sports and product imagery
+
+**Copy-paste prompt (replace [BRACKETS]):** Add motion blur to [photo] along the subject's direction of travel, keeping the subject's face and key product details sharp. Compare at full size; if the subject itself smears, reduce the blur. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Blurring the subject instead of the background.
+
+**Source reel:** @charles.unemployed — Micrographics sports poster (26 Dec 2026) https://www.instagram.com/reel/Dha6Ap7RIOU/
+
+## 735 · Grain and grade unify a poster
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** One colour grade plus fine grain makes photo, labels and type feel printed together.
+
+**Best used on:** Posters, covers, social graphics
+
+**Copy-paste prompt (replace [BRACKETS]):** Finish [poster] with one colour grade across photo and graphics, then fine film grain over everything at low opacity. Check skin tones and brand colours after grading, and export a version without grain for print if needed. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Grain so heavy it looks like damage.
+
+**Source reel:** @charles.unemployed — Micrographics sports poster (26 Dec 2026) https://www.instagram.com/reel/Dha6Ap7RIOU/
+
+## 736 · Double exposure: threshold then Screen
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Thresholding a portrait to black and white lets a second photo show only in the dark areas.
+
+**Best used on:** Album covers, editorial art
+
+**Copy-paste prompt (replace [BRACKETS]):** Create a double exposure from [portrait] and [second photo]: remove the portrait background, threshold it to pure black and white, place the second photo on top in Screen blend mode so it shows only in the dark hair/shadow areas. Keep the face readable at thumbnail size. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Threshold so harsh the face disappears.
+
+**Source reel:** @charles.unemployed — Double-exposure album cover in five steps (26 Dec 2026) https://www.instagram.com/reel/Dha55eHRoLS/
+
+## 737 · Gradient map recolours the composite
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** A gradient map turns the black-and-white composite into a two-colour artwork.
+
+**Best used on:** Covers, posters, duotones
+
+**Copy-paste prompt (replace [BRACKETS]):** Apply a gradient map to [black-and-white composite]: shadows to [dark colour], highlights to [light colour], midtones neutral. Check the title and subject still separate clearly, and keep an unmapped version to compare. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Gradient colours that fight the brand palette.
+
+**Source reel:** @charles.unemployed — Double-exposure album cover in five steps (26 Dec 2026) https://www.instagram.com/reel/Dha55eHRoLS/
+
+## 738 · Photocopy finish: blur plus grunge
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Slight blur and a grunge texture make clean digital art feel photocopied and raw.
+
+**Best used on:** Zines, covers, posters
+
+**Copy-paste prompt (replace [BRACKETS]):** Finish [artwork] with a slight Gaussian blur and a grunge texture at low opacity for a photocopied feel, with a typewriter-style title. Keep the title legible, and do not apply the texture over small print. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Texture over text people must read.
+
+**Source reel:** @charles.unemployed — Double-exposure album cover in five steps (26 Dec 2026) https://www.instagram.com/reel/Dha55eHRoLS/
+
+## 739 · Invert for the dark version
+
+**Category:** @charles.unemployed — Poster design
+
+**What it does (plain English):** Inverting the finished artwork gives a matching dark variant for free.
+
+**Best used on:** Cover variants, dark mode art
+
+**Copy-paste prompt (replace [BRACKETS]):** Create the dark variant of [artwork] by inverting the composite areas only, keeping the title treatment consistent. Compare both versions side by side and check neither loses the subject at small size. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Inverting brand colours into off-brand ones.
+
+**Source reel:** @charles.unemployed — Double-exposure album cover in five steps (26 Dec 2026) https://www.instagram.com/reel/Dha55eHRoLS/
+
+## 740 · Parallax layers
+
+**Category:** @arshan.adili — Website Effects
+
+**What it does (plain English):** Foreground and background moving at different speeds gives a hero depth.
+
+**Best used on:** Hero sections, storytelling pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Add parallax to [hero]: background, midground and headline move at clearly different speeds on scroll, total travel under 80px. Disable it for reduced-motion users and on low-power devices, and never let text drift over busy areas. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Parallax on every section until reading feels unstable.
+
+**Source reel:** @arshan.adili — 10 website effects AI will not add unless you ask, part 3 (26 Dec 2026) https://www.instagram.com/reel/Dha1yV5uhTb/
+
+## 741 · Scroll-driven video
+
+**Category:** @arshan.adili — Website Effects
+
+**What it does (plain English):** A video that scrubs forward as the visitor scrolls turns scrolling into playback.
+
+**Best used on:** Product stories, demos
+
+**Copy-paste prompt (replace [BRACKETS]):** Make [video] scrub with scroll through [section]: progress maps to scroll position, with a poster frame and a play button fallback. Keep the file small, pause off-screen, and give reduced-motion users the static poster plus text summary. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** A huge video file that stalls the page.
+
+**Source reel:** @arshan.adili — 10 website effects AI will not add unless you ask, part 3 (26 Dec 2026) https://www.instagram.com/reel/Dha1yV5uhTb/
+
+## 742 · Link preview on hover
+
+**Category:** @arshan.adili — Website Effects
+
+**What it does (plain English):** Hovering a link shows a small preview card of where it leads.
+
+**Best used on:** Portfolios, blogs, resource lists
+
+**Copy-paste prompt (replace [BRACKETS]):** Add hover previews to links in [list]: a small card with the destination title, one-line summary and thumbnail appears after a short delay. Keyboard focus shows the same card, touch users just follow the link, and previews never cover the link itself. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Previews that flicker or block the next link.
+
+**Source reel:** @arshan.adili — 10 website effects AI will not add unless you ask, part 3 (26 Dec 2026) https://www.instagram.com/reel/Dha1yV5uhTb/
+
+## 743 · Rising lines
+
+**Category:** @arshan.adili — Website Effects
+
+**What it does (plain English):** Text lines rising one by one into place gives a calm, premium entrance.
+
+**Best used on:** Headlines, manifestos, about pages
+
+**Copy-paste prompt (replace [BRACKETS]):** Animate [headline/paragraph] lines rising one by one with a masked reveal, 60-90ms stagger, once only. Reserve the final layout space from the first frame and show the full text immediately for reduced-motion users. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Lines rising on every scroll back up.
+
+**Source reel:** @arshan.adili — 10 website effects AI will not add unless you ask, part 3 (26 Dec 2026) https://www.instagram.com/reel/Dha1yV5uhTb/
+
+## 744 · Hero zoom-through
+
+**Category:** @arshan.adili — Website Effects
+
+**What it does (plain English):** Scrolling zooms through the hero image into the next section.
+
+**Best used on:** Campaign pages, product launches
+
+**Copy-paste prompt (replace [BRACKETS]):** Build a hero zoom for [page]: scrolling scales [hero image] up and fades into the next section, with the headline staying readable until the handover. Cap the scroll distance, keep a skip path, and use a static hero for reduced-motion users. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Zoom so long visitors feel trapped.
+
+**Source reel:** @arshan.adili — 10 website effects AI will not add unless you ask, part 3 (26 Dec 2026) https://www.instagram.com/reel/Dha1yV5uhTb/
+
+## 745 · Circle reveal
+
+**Category:** @arshan.adili — Website Effects
+
+**What it does (plain English):** An image revealed through a growing circle focuses attention on the centre.
+
+**Best used on:** Galleries, case studies, before/after
+
+**Copy-paste prompt (replace [BRACKETS]):** Reveal [image] through a circle that grows from its focal point to full frame on scroll into view, once only. Keep captions outside the mask and show the full image immediately for reduced-motion users. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Circle centred on empty space instead of the subject.
+
+**Source reel:** @arshan.adili — 10 website effects AI will not add unless you ask, part 3 (26 Dec 2026) https://www.instagram.com/reel/Dha1yV5uhTb/
+
+## 746 · Film grain overlay
+
+**Category:** @arshan.adili — Website Effects
+
+**What it does (plain English):** A subtle animated grain over the whole page adds texture and hides banding.
+
+**Best used on:** Portfolios, fashion, editorial
+
+**Copy-paste prompt (replace [BRACKETS]):** Add a film-grain overlay to [page] at very low opacity, pointer-events none, above backgrounds but below text contrast checks. Pause it for reduced-motion users and verify text contrast with the grain on. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Grain over body text reducing readability.
+
+**Source reel:** @arshan.adili — 10 website effects AI will not add unless you ask, part 3 (26 Dec 2026) https://www.instagram.com/reel/Dha1yV5uhTb/
+
+## 747 · Curved text
+
+**Category:** @arshan.adili — Website Effects
+
+**What it does (plain English):** Text bending along a curve makes badges and section dividers memorable.
+
+**Best used on:** Badges, dividers, circular logos
+
+**Copy-paste prompt (replace [BRACKETS]):** Set [short phrase] along a gentle curve in [badge/divider] using SVG text on a path, with the same phrase as accessible plain text. Keep it to a few words, check letter spacing on the curve, and test at 360px. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Long sentences bent until unreadable.
+
+**Source reel:** @arshan.adili — 10 website effects AI will not add unless you ask, part 3 (26 Dec 2026) https://www.instagram.com/reel/Dha1yV5uhTb/
+
+## 748 · Logo that becomes the menu
+
+**Category:** @arshan.adili — Website Effects
+
+**What it does (plain English):** The logo morphing into the navigation menu is a small delight with a job to do.
+
+**Best used on:** Headers, portfolio sites
+
+**Copy-paste prompt (replace [BRACKETS]):** Make the [logo] in the header morph into the menu button on scroll or tap, with the full navigation one tap away and labelled in text. Keyboard and screen-reader users get a standard labelled menu button at all times. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Hiding navigation behind an unlabelled logo.
+
+**Source reel:** @arshan.adili — 10 website effects AI will not add unless you ask, part 3 (26 Dec 2026) https://www.instagram.com/reel/Dha1yV5uhTb/
+
+## 749 · Sticky section titles
+
+**Category:** @arshan.adili — Website Effects
+
+**What it does (plain English):** Section titles that stick while their content scrolls keep readers oriented.
+
+**Best used on:** Long pages, docs, case studies
+
+**Copy-paste prompt (replace [BRACKETS]):** Make titles in [long page] sticky: each section title sticks at the top while its content scrolls beneath, then hands over to the next. Keep the sticky bar slim, never cover anchor targets, and test with the mobile browser chrome visible. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Sticky bars stacking until half the screen is headers.
+
+**Source reel:** @arshan.adili — 10 website effects AI will not add unless you ask, part 3 (26 Dec 2026) https://www.instagram.com/reel/Dha1yV5uhTb/
+
+## 750 · Voice wake word that knows your voice
+
+**Category:** @arshan.adili — AI workflow
+
+**What it does (plain English):** A wake word trained to one voice ignores the TV and other people.
+
+**Best used on:** Voice assistants, hands-free tools
+
+**Copy-paste prompt (replace [BRACKETS]):** Set up [voice assistant] with a wake word that responds only to my voice profile, and test it against TV audio and another speaker before relying on it. Keep a visible listening indicator and a physical mute, and state what audio leaves the device. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** An always-listening mic with no indicator or mute.
+
+**Source reel:** @arshan.adili — OpenUltron voice assistant and pilot mode (25 Dec 2026) https://www.instagram.com/reel/DhX_3pDulgG/
+
+## 751 · Pilot mode: AI drives the mouse
+
+**Category:** @arshan.adili — AI workflow
+
+**What it does (plain English):** An assistant that clicks and types for you needs strict guardrails, not just ability.
+
+**Best used on:** Desktop automation, accessibility
+
+**Copy-paste prompt (replace [BRACKETS]):** Use [pilot-mode assistant] only for named tasks on named apps, with a visible stop control and a log of every action taken. Never let it enter passwords, payments or send messages without my explicit confirmation each time. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Unsupervised control of banking or email.
+
+**Source reel:** @arshan.adili — OpenUltron voice assistant and pilot mode (25 Dec 2026) https://www.instagram.com/reel/DhX_3pDulgG/
+
+## 752 · Let the coding agent install it
+
+**Category:** @arshan.adili — AI workflow
+
+**What it does (plain English):** A coding agent can install and configure open-source tools from the repo instructions.
+
+**Best used on:** Developer tools, open-source apps
+
+**Copy-paste prompt (replace [BRACKETS]):** Ask [coding agent] to install [open-source tool] from its official repository: read the README first, list every command before running it, and verify the result with a simple test. Stop and report if the repo asks for credentials or unusual permissions. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Running install scripts from an unverified copy.
+
+**Source reel:** @arshan.adili — OpenUltron voice assistant and pilot mode (25 Dec 2026) https://www.instagram.com/reel/DhX_3pDulgG/
+
+## 753 · Open-source assistant, verify before trusting
+
+**Category:** @arshan.adili — AI workflow
+
+**What it does (plain English):** Free and open source still needs a check of who maintains it and what it accesses.
+
+**Best used on:** AI tools, privacy-sensitive work
+
+**Copy-paste prompt (replace [BRACKETS]):** Before using [open-source AI tool], check the repository: maintainer, recent commits, licence, what data it sends where, and whether it works offline. Summarise the risks in plain words and recommend use only for tasks matching that risk level. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Treating open source as automatically safe.
+
+**Source reel:** @arshan.adili — OpenUltron voice assistant and pilot mode (25 Dec 2026) https://www.instagram.com/reel/DhX_3pDulgG/
+
+## 754 · AI Fluency certificate, Anthropic
+
+**Category:** @arshan.adili — AI workflow
+
+**What it does (plain English):** A short structured course beats random videos for learning to work with AI.
+
+**Best used on:** Skills, CV building
+
+**Copy-paste prompt (replace [BRACKETS]):** Plan my week to finish Anthropic's AI Fluency course (about 3-4 hours, 14 lessons): schedule the sessions, take notes on the framework, and apply one idea to a real task the same day. Verify current course details on the official site before starting. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Collecting certificates without applying anything.
+
+**Source reel:** @arshan.adili — Four free AI certificates to finish this week (20 Dec 2026) https://www.instagram.com/reel/DhMm8iVIEYM/
+
+## 755 · AI Foundations, OpenAI Academy
+
+**Category:** @arshan.adili — AI workflow
+
+**What it does (plain English):** A one-hour foundations course gives shared vocabulary for AI work.
+
+**Best used on:** Skills, team onboarding
+
+**Copy-paste prompt (replace [BRACKETS]):** Complete OpenAI Academy's AI Foundations (about 1 hour) and write a one-page summary of the terms my team should use the same way. Verify the current syllabus and certificate terms on the official site first. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Assuming a badge equals job-ready skill.
+
+**Source reel:** @arshan.adili — Four free AI certificates to finish this week (20 Dec 2026) https://www.instagram.com/reel/DhMm8iVIEYM/
+
+## 756 · Introduction to Generative AI, Google
+
+**Category:** @arshan.adili — AI workflow
+
+**What it does (plain English):** A 45-minute introductory course is a low-cost way to test interest before deeper study.
+
+**Best used on:** Skills, career exploration
+
+**Copy-paste prompt (replace [BRACKETS]):** Complete Google's Introduction to Generative AI (about 45 minutes), note three ideas I can use in my current work, and decide from that whether deeper study is worth it. Verify current details on the official site before starting. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Spending weeks on courses with no use case.
+
+**Source reel:** @arshan.adili — Four free AI certificates to finish this week (20 Dec 2026) https://www.instagram.com/reel/DhMm8iVIEYM/
+
+## 757 · AI Fundamentals, IBM SkillsBuild
+
+**Category:** @arshan.adili — AI workflow
+
+**What it does (plain English):** A longer intermediate credential suits people who want depth, not just a badge.
+
+**Best used on:** Skills, CV building
+
+**Copy-paste prompt (replace [BRACKETS]):** Plan IBM SkillsBuild AI Fundamentals (around 10 hours, intermediate) across two weeks with practice tasks, not just videos. Verify current duration, level and credential terms on the official site, and finish with one small project using what I learned. Timing: 150-400ms ease-out/spring for micro-interactions, never linear or bouncy. No layout shift, never block clicks/reading, visible keyboard focus, tap targets at least 44px, test at 360px, and respect prefers-reduced-motion with an instant/simple fallback. Apply to [component] only; keep the rest unchanged.
+
+**Watch out for:** Starting the longest course first and quitting.
+
+**Source reel:** @arshan.adili — Four free AI certificates to finish this week (20 Dec 2026) https://www.instagram.com/reel/DhMm8iVIEYM/

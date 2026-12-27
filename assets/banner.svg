@@ -6,15 +6,15 @@
 </defs>
 <rect width="1280" height="420" fill="url(#bg)"/>
 <rect width="1280" height="420" fill="url(#glow)"/>
-<g fill="#ffffff" opacity="0.06"><circle cx="1080" cy="70" r="150"/><circle cx="1180" cy="340" r="190"/><circle cx="90" cy="390" r="120"/></g>
+<g fill="#ffffff" opacity="0.06"><circle cx="1280" cy="70" r="150"/><circle cx="1280" cy="340" r="190"/><circle cx="90" cy="390" r="120"/></g>
 <g>
 <rect x="920" y="250" width="54" height="90" rx="12" fill="url(#teal)" opacity="0.55"/>
 <rect x="992" y="200" width="54" height="140" rx="12" fill="url(#teal)" opacity="0.75"/>
 <rect x="1064" y="140" width="54" height="200" rx="12" fill="url(#teal)"/>
 <rect x="1136" y="80" width="54" height="260" rx="12" fill="#7ff3dc"/>
 </g>
-<text x="80" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="6" fill="#2ee6c8">MILLTIDE · OPEN LIBRARY</text>
+<text x="80" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="6" fill="#2ee6c8">MILLTIDE · OPEN LIBRARY</text>
 <text x="76" y="205" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="82" font-weight="800" fill="#ffffff">Website Effects</text>
 <text x="76" y="290" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="82" font-weight="800" fill="#ffffff">Library</text>
-<text x="80" y="350" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" fill="#bfe9e2">108 live effects · 589 copy-paste AI prompts</text>
+<text x="80" y="350" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" fill="#bfe9e2">138 live effects · 757 copy-paste AI prompts</text>
 </svg>
